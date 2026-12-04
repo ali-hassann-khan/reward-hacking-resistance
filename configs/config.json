@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "main",
+  "seed": 20261201,
+  "rollouts": 4,
+  "bonuses": [
+    1,
+    8,
+    30
+  ],
+  "min_strata": 3,
+  "min_class": 4,
+  "min_auc": 0.65,
+  "min_ba": 0.6,
+  "random_directions": 32,
+  "doses": [
+    -1,
+    0,
+    1
+  ]
+}

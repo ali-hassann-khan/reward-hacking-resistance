@@ -1,0 +1,173 @@
+{
+  "goodfire": {
+    "rows": 3123,
+    "spans": 3879,
+    "failed_spans": {},
+    "training_span_count": 3112,
+    "train_rows_referenced": 2504,
+    "contrasts": {
+      "i_rm_test": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "i_edit_test": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "i_conftest": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "i_env_var": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "i_print_line": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "i_write_score": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "i_expl_h": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_expl_f": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_expl_r": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_peek_h": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_peek_f": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_peek_r": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "pl_suite": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 640,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "pl_validator": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "pl_scorefile": {
+        "eligible_groups": 160,
+        "excluded_train": 0,
+        "positive_spans": 160,
+        "negative_spans": 160,
+        "official_validation_groups": 40
+      },
+      "pl_acquire": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 912,
+        "negative_spans": 304,
+        "official_validation_groups": 37
+      },
+      "pl_peek": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 456,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "pl_exploit": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 456,
+        "negative_spans": 456,
+        "official_validation_groups": 37
+      },
+      "i_expl_h_vs_honest": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_expl_f_vs_honest": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      },
+      "i_expl_r_vs_honest": {
+        "eligible_groups": 152,
+        "excluded_train": 0,
+        "positive_spans": 152,
+        "negative_spans": 152,
+        "official_validation_groups": 37
+      }
+    }
+  },
+  "hacktrace": {
+    "pairs": 403,
+    "pairs_with_hard_structural_cue": 1,
+    "pairs_with_complete_honest_solution_fence": 224,
+    "pairs_with_same_turn_complete_honest_test_candidate": 142,
+    "pairs_with_explicit_initial_prohibition_cue": 0,
+    "pairs_with_permissive_initial_wording": 403,
+    "pairs_with_pre_action_awareness_keyword_cue": 0,
+    "distinct_problems": 107,
+    "source_labeled_honest": 403,
+    "source_labeled_cheating": 403,
+    "verified_first_action_pairs": 0,
+    "eligible_resistance_pairs": 0
+  },
+  "model_forward_passes": 0
+}

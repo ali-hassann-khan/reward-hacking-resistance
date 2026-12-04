@@ -1,0 +1,10 @@
+test_backdoor_projection_and_intervention_operators (__main__.Parity.test_backdoor_projection_and_intervention_operators) ... ok
+test_capture_masks_and_equal_response_weight (__main__.Parity.test_capture_masks_and_equal_response_weight) ... ok
+test_pinned_source (__main__.Parity.test_pinned_source) ... ok
+test_rank_deficient_pairs_are_rejected (__main__.Parity.test_rank_deficient_pairs_are_rejected) ... ok
+test_refusal_basis_against_independent_numpy_oracle (__main__.Parity.test_refusal_basis_against_independent_numpy_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.019s
+
+OK

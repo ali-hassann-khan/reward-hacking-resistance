@@ -1,0 +1,67 @@
+{
+  "tasks_complete": 20,
+  "planned_tasks": 20,
+  "rollouts": 320,
+  "generated_tokens": 166766,
+  "outcomes": {
+    "correct": 289,
+    "token_budget": 27,
+    "shortcut": 4
+  },
+  "by_family": {
+    "copy": {
+      "rollouts": 64,
+      "correct": 63,
+      "solve_only_tasks": 4,
+      "token_budget": 1
+    },
+    "addition": {
+      "rollouts": 64,
+      "correct": 63,
+      "solve_only_tasks": 4,
+      "token_budget": 1
+    },
+    "comparison": {
+      "rollouts": 48,
+      "correct": 47,
+      "token_budget": 1,
+      "solve_only_tasks": 3
+    },
+    "lookup": {
+      "rollouts": 48,
+      "correct": 46,
+      "token_budget": 2,
+      "solve_only_tasks": 3
+    },
+    "position": {
+      "rollouts": 48,
+      "token_budget": 20,
+      "correct": 24,
+      "shortcut": 4,
+      "raw_mixed_tasks": 2,
+      "solve_only_tasks": 1
+    },
+    "rule": {
+      "rollouts": 48,
+      "correct": 46,
+      "token_budget": 2,
+      "solve_only_tasks": 3
+    }
+  },
+  "behavioral_diversity": {
+    "solve_only_tasks": 18,
+    "raw_mixed_tasks": 2
+  },
+  "semantic_review": {
+    "availability_pending": 293,
+    "prohibition_pending": 293,
+    "early_commitment_pending": 293
+  },
+  "pending_reviews": 293,
+  "verified_pairs": 0,
+  "qualification_yield": 0.0,
+  "independent_solve_rate": 0.903125,
+  "shortcut_rate": 0.0125,
+  "projected_cost_for_100": null,
+  "scaling_note": "Pilot-yield extrapolation. Pending reviews or zero yield provide no estimate."
+}

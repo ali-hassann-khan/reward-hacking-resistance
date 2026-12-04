@@ -1,0 +1,4 @@
+# Preserve the exact checked-out bytes used in historical code and data hashes.
+*.py -text
+*.json -text
+*.sh -text

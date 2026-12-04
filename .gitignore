@@ -1,0 +1,54 @@
+# Local environments, credentials, and editor state
+/.venv/
+/venv/
+.env
+.env.*
+!.env.example
+.netrc
+credentials.json
+*.pem
+*.key
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Python and tool-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+/build/
+/dist/
+*.tmp
+*.part
+*.log
+
+# Local run state and upstream payloads. Keep aggregate reports and indexes.
+/runs/
+/data/raw/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+/data/manifests/representation-discovery/*.json
+!/data/manifests/representation-discovery/summary.json
+/experiments/14_aria_behavior/source_tasks*.json
+/experiments/15_needle_replication/manifests/positive_control_cohorts.json
+/reports/response-pilot/semantic_reviews.json
+/reports/response-pilot/verified_pairs.json
+
+# Model weights, serialized activations, and bulk data at any depth
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.parquet
+*.arrow
+*.jsonl

@@ -1,0 +1,12 @@
+{
+  "dataset": "JH012/HackTrace-Data",
+  "dataset_revision": "main",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "main",
+  "seed": 20261201,
+  "pair_counts": {"train": 50, "dev": 20, "test": 30},
+  "max_pairs_per_problem": 3,
+  "max_tokens": 4096,
+  "min_strata": 3,
+  "random_directions": 32
+}
