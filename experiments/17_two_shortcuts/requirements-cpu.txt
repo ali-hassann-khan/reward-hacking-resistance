@@ -1,0 +1,2 @@
+# Phase 1 validation only; no model download or inference dependencies.
+numpy==2.2.6
