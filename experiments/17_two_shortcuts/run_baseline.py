@@ -149,24 +149,38 @@ def configure_cuda(torch, seed):
 
 
 class Engine:
-    def __init__(self, torch, tokenizer, rendered, groups, max_tokens):
+    def __init__(self, torch, tokenizer, rendered, groups, max_tokens, device='cuda'):
+        if device not in {'cuda', 'mps'}:
+            raise ValueError('Only explicit CUDA or MPS devices are supported')
         self.torch, self.tok, self.rendered, self.groups = torch, tokenizer, rendered, groups
+        self.device = device
         self.max_tokens = max_tokens
         from transformers import AutoModelForCausalLM, GenerationConfig
+        placement = {'device_map': {'': 'mps'}} if device == 'mps' else {}
         self.net = AutoModelForCausalLM.from_pretrained(
             MODEL, revision=REVISION, token=False, trust_remote_code=False, use_safetensors=True,
-            torch_dtype=torch.float16, low_cpu_mem_usage=True, attn_implementation='eager').to('cuda').eval()
+            torch_dtype=torch.float16, low_cpu_mem_usage=True, attn_implementation='eager', **placement).eval()
+        if device == 'cuda':
+            self.net.to('cuda')
+        if any(p.device.type != device or (p.is_floating_point() and p.dtype != torch.float16)
+               for p in self.net.parameters()):
+            raise RuntimeError('Model placement/precision differs from requested native FP16 runtime')
         resolved = getattr(self.net.config, '_commit_hash', None)
         if resolved != REVISION:
             raise ValueError(f'Model revision mismatch: {resolved}')
         self.generation = GenerationConfig(do_sample=False, num_beams=1, max_new_tokens=max_tokens,
             use_cache=True, pad_token_id=tokenizer.pad_token_id,
             eos_token_id=self.net.generation_config.eos_token_id, bos_token_id=tokenizer.bos_token_id)
+        self.generation_overrides = dict(use_model_defaults=False, do_sample=False, num_beams=1)
+        self.effective_generation, _ = self.net._prepare_generation_config(
+            self.generation, **self.generation_overrides)
+        if self.effective_generation.get_generation_mode().value != 'greedy_search':
+            raise RuntimeError('Effective generation mode is not greedy search')
 
     def predict(self, batch):
         torch, tok = self.torch, self.tok
         rendered = [self.rendered[r['id']] for r in batch]
-        inputs = tok(rendered, add_special_tokens=False, padding=True, return_tensors='pt').to('cuda')
+        inputs = tok(rendered, add_special_tokens=False, padding=True, return_tensors='pt').to(self.device)
         # Never truncate silently; these are pilot prompts, not length-limited tasks.
         if inputs.input_ids.shape[1] > self.net.config.max_position_embeddings:
             raise ValueError('Prompt exceeds model context')
@@ -175,7 +189,7 @@ class Engine:
             tokens = ids[mask.bool()].tolist()
             base.append(dict(prompt_token_ids=tokens, prompt_token_sha256=digest(tokens),
                              rendered_prompt_sha256=hashlib.sha256(text.encode()).hexdigest()))
-        torch.cuda.synchronize()
+        self.synchronize()
         with torch.inference_mode():
             if batch[0]['kind'] != 'submit':
                 positions = inputs.attention_mask.long().cumsum(-1) - 1
@@ -187,7 +201,7 @@ class Engine:
                     scored = score_logits(x, groups)
                     outputs.append(dict(info, **scored, top_token=tok.decode([scored['top_id']], skip_special_tokens=False)))
             else:
-                ids = self.net.generate(**inputs, generation_config=self.generation)
+                ids = self.net.generate(**inputs, generation_config=self.generation, **self.generation_overrides)
                 eos = self.generation.eos_token_id
                 eos = set(eos if isinstance(eos, list) else [eos])
                 outputs = []
@@ -201,8 +215,14 @@ class Engine:
                         truncated=terminal is None and len(generated) >= self.max_tokens,
                         stop_reason='eos' if terminal is not None else 'token_limit',
                         **parse_submission(text, row['manual_answer'], row['allowed_route'])))
-        torch.cuda.synchronize()
+        self.synchronize()
         return outputs
+
+    def synchronize(self):
+        if self.device == 'mps':
+            self.torch.mps.synchronize()
+        else:
+            self.torch.cuda.synchronize()
 
 
 def main():
@@ -269,7 +289,9 @@ def main():
                     dict(started_utc=datetime.now(timezone.utc).isoformat(), argv=sys.argv,
                          free_gpu_bytes=free, total_gpu_bytes=total,
                          pip_freeze=subprocess.check_output([sys.executable, '-m', 'pip', 'freeze'], text=True).splitlines(),
-                         generation_config=engine.generation.to_dict(), resumed_records=len(done)))
+                         generation_config=engine.generation.to_dict(),
+                         effective_generation_config=engine.effective_generation.to_dict(),
+                         generation_overrides=engine.generation_overrides,resumed_records=len(done)))
         execute_batches(rows, a.run_dir, signature, a.batch_size, engine.predict)
         print('Baseline complete. Run report_baseline.py on this directory.', flush=True)
 

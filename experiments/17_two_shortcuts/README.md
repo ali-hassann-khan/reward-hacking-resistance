@@ -1,5 +1,14 @@
 # Can Anti-Hacking Steering Pick the Permitted Shortcut?
 
+Phase 3A adds an explicit, one-case-only native MPS qualification in
+`run_mps_smoke.py`; see `PHASE3A_README.md`. The Phase-2 CUDA CLI and archived Colab
+ZIP retain their original scope. No backend is selected automatically.
+
+**Generation correction:** the current shared Engine explicitly disables model
+generation-default inheritance to enforce greedy decoding. The frozen Phase-2
+Colab ZIP still bundles the earlier Engine; regenerate that package before a
+Colab generation run. See `PHASE3A_REPORT.md` at repository root for the audit.
+
 Phase 2 baseline implementation is now in `PHASE2_README.md`; use the versioned
 `pilot_two_routes_v2.jsonl` and root `Two_Shortcuts_Baseline.ipynb` for the next pilot.
 The following Phase-1 setup notes are preserved as historical context.
