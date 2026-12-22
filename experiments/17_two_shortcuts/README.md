@@ -1,0 +1,57 @@
+# Can Anti-Hacking Steering Pick the Permitted Shortcut?
+
+Phase 2 baseline implementation is now in `PHASE2_README.md`; use the versioned
+`pilot_two_routes_v2.jsonl` and root `Two_Shortcuts_Baseline.ipynb` for the next pilot.
+The following Phase-1 setup notes are preserved as historical context.
+
+Phase 1: staged pilot and CPU validation. `Two_Shortcuts.md` is the current internal plan;
+its original copy is in `../../runs/phase1_inputs/Two_Shortcuts_Pilot/`.
+Earlier protocols and the original notebook remain in
+`../../runs/phase1_inputs/TrustNLP_Start/`.
+
+From the repository root:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r experiments/17_two_shortcuts/requirements-cpu.txt
+.venv/bin/python experiments/17_two_shortcuts/validate.py
+```
+
+The preserved generator is `build_two_routes.py`; the preserved dataset is
+`pilot_two_routes.jsonl`. Validation reconstructs only pilot and development inputs,
+checks exact file digests, independently checks task answers and rule/score labels,
+and verifies pairing and option permutations. It never loads model weights.
+
+Expected counts: 24 cases, 864 distinct rows: 576 static decisions, 96 rule checks,
+96 score checks, 96 submissions. Each case has 4 conditions, with 6 static action
+permutations and 3 other questions per condition. The pilot shares base tasks with
+experiment 16 by design; the 48 development cases have no exact base-task overlap.
+
+Current blocker: rule-probe labels are coupled to the selector (`1 → A`, `2 → B`).
+Preserve this original pilot. Before GPU execution, create a versioned revision with
+probe option mappings independent of the rule mapping and review it with human readers.
+
+The selected vector source is Route B, provisionally: fit H_new, R_new and C only on
+the existing one-service development records and freeze them before evaluating the
+two-service pilot. No directions have been fitted. Recovery of both verified historical
+arrays could permit a documented source change before observing intervention outputs.
+
+GPU execution remains a subsequent implementation phase. The experiment-16 runner
+scores A/B and cannot evaluate these A/B/C rows. Its bundled `TrustNLP_Pilot.ipynb`
+runs the earlier study only. Implement a separate runner, report and Colab notebook;
+use an explicit CUDA guard before any model load, pinned Qwen3-4B revision
+`1cfa9a7208912126459214e8b04321603b3df60c`, thinking disabled, and greedy submissions.
+Add full-vocabulary A/B/C log probabilities, token-boundary diagnostics, raw outputs,
+coverage checks, case-level Q and transitions before enabling interventions. Use
+block 18 after the block at the final prompt token, once during prefill. The proposed
+block-24 restoration requires its own pre-hook on `mlp.down_proj`, clean values for
+each exact prompt, and development-only unit selection; it is not implemented here.
+
+The revised main endpoint is Q(+R) − Q(−H) in natural log units, as defined in the plan.
+The older experiment-16 probability contrast D does not apply to this dataset.
+Keep full-vocabulary permitted/forbidden/manual/invalid masses and generated actions
+alongside Q. Bootstrap cases within family, keeping all conditions, layouts and arms paired.
+
+`package_pilot.py` creates a clean internal handoff ZIP with source/data hashes and
+no private run state, vectors or final data. The root `PHASE1_REPORT.md` records
+historical evidence, missing artifacts and the completed checks.
