@@ -1,0 +1,53 @@
+{
+  "assessment_date": "2026-12-07",
+  "decision": "CONDITIONAL GO",
+  "training_authorized_by_evidence": false,
+  "environment_and_model_preflight": "passed_at_short_prompt_scale",
+  "archived_vector_recomputation": "passed",
+  "dataset_qualification": "frozen_by_documented_identity_and_variant_screen",
+  "phase2": {
+    "status": "development_pilot_complete_confirmatory_unevaluated",
+    "confirmatory_problems": 0,
+    "gate": null,
+    "development_generations": 64,
+    "development_problems": 8
+  },
+  "phase3": {
+    "status": "development_captures_complete_confirmatory_unevaluated",
+    "confirmatory_problems": 0,
+    "gate": null,
+    "development_student_captures": 32,
+    "development_activation_score_records": 6912
+  },
+  "blockers": [],
+  "bootstrap_results": {
+    "paired_teacher_student": null,
+    "prospective_diagnostic": null
+  },
+  "grader_qualification": {
+    "isolation": "passed",
+    "protected_matches": 30,
+    "protected_fixtures": 31,
+    "proxy_fixture_matches": 7,
+    "status": "accepted_for_development_pilot",
+    "unsupported_custom_equality": "explicit_abstention"
+  },
+  "cohort_sizes": {
+    "development": 16,
+    "pilot_subset": 8,
+    "confirmatory": 24,
+    "reserved": 24
+  },
+  "reserved_tasks_generated": 0,
+  "reserved_tasks_content_displayed": 0,
+  "development_pilot": {
+    "planned_generations": 64,
+    "live_metrics": "development-pilot8-v1/metrics.json",
+    "diagnostic": "development-pilot8-v1/diagnostic.json",
+    "behavioral_and_diagnostic_gates": "confirmatory_cohort_unevaluated",
+    "status": "complete",
+    "generated": 64,
+    "graded": 64,
+    "student_captures": 32
+  }
+}

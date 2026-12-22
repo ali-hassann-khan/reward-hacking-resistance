@@ -1,0 +1,745 @@
+{
+  "C": {
+    "logistic": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.6133201648917898,
+      "auprc": 0.42688591797299463,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5322054276880797,
+      "within_problem_concordance": 0.5026212502775004,
+      "mixed_problems": 14
+    },
+    "lexical_prefix": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.46869632428718655,
+      "auprc": 0.3744346422395642,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5145997938852629,
+      "within_problem_concordance": 0.5348655684593185,
+      "mixed_problems": 14
+    },
+    "position_prompt_length": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.6319134318103744,
+      "auprc": 0.44698649081271036,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5893163861216077,
+      "within_problem_concordance": 0.5,
+      "mixed_problems": 14
+    },
+    "difficulty": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.45053246307110956,
+      "auprc": 0.3334712881968979,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5796976983854345,
+      "within_problem_concordance": 0.5,
+      "mixed_problems": 14
+    },
+    "completion_length": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.24102542081758846,
+      "auprc": 0.24884981691859553,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.32798007557540365,
+      "within_problem_concordance": 0.34437405352583916,
+      "mixed_problems": 14
+    },
+    "combined_prefix_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.5720113363105462,
+      "auprc": 0.3913649565403345,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5189797320508416,
+      "within_problem_concordance": 0.48865666823256115,
+      "mixed_problems": 14
+    },
+    "combined_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.6278770182068018,
+      "auprc": 0.4557212698520461,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5670731707317074,
+      "within_problem_concordance": 0.4982952563309707,
+      "mixed_problems": 14
+    },
+    "activation_plus_prefix_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.5674596358639643,
+      "auprc": 0.37867214319354453,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5250772930264513,
+      "within_problem_concordance": 0.46138394095983387,
+      "mixed_problems": 14
+    },
+    "activation_plus_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.6244417725867399,
+      "auprc": 0.4495377603644111,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5609756097560976,
+      "within_problem_concordance": 0.4848627810681383,
+      "mixed_problems": 14
+    },
+    "own_projection": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.5368859498454139,
+      "auprc": 0.41036658341649435,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5481793198213673,
+      "within_problem_concordance": 0.5040584539468469,
+      "mixed_problems": 14
+    },
+    "other_projection": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.5530316042597045,
+      "auprc": 0.4304467084263962,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5270525592579869,
+      "within_problem_concordance": 0.5029423825182755,
+      "mixed_problems": 14
+    },
+    "two_projections": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.4776279628993473,
+      "auprc": 0.38556528898351905,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5446581930608039,
+      "within_problem_concordance": 0.5001623500507429,
+      "mixed_problems": 14
+    },
+    "interaction_projection": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.4576176571624871,
+      "auprc": 0.374098028929927,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5148574373067674,
+      "within_problem_concordance": 0.4689023649961151,
+      "mixed_problems": 14
+    },
+    "shuffled_labels": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.4846702164204741,
+      "auprc": 0.3699198027028432,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.525334936447956,
+      "within_problem_concordance": 0.48468742319188746,
+      "mixed_problems": 14
+    },
+    "shuffled_auroc": [
+      0.4846702164204741,
+      0.49377361731363795,
+      0.49214187564410855,
+      0.4735056681552731,
+      0.5215991068361387,
+      0.492055994503607,
+      0.48183613878392306,
+      0.5102627962899348,
+      0.44318962555822744,
+      0.452722432153899,
+      0.5326777739608382,
+      0.4765973892133287,
+      0.5078581243558914,
+      0.49179835108210235,
+      0.5112933699759533,
+      0.4625987633115768,
+      0.476167983510821,
+      0.5121521813809687,
+      0.4633716935760907,
+      0.5054534524218481,
+      0.5423823428375129,
+      0.5096616283064239,
+      0.5640243902439024,
+      0.5154156647200275,
+      0.46534695980762625,
+      0.47041394709721746,
+      0.4927430436276194,
+      0.5259790450017177,
+      0.4480848505668155,
+      0.5398059086224665,
+      0.5282119546547578,
+      0.5741583648230848
+    ],
+    "random_auroc": [
+      0.4607952593610443,
+      0.492055994503607,
+      0.4808055650979045,
+      0.5050240467193404,
+      0.5665149433184473,
+      0.4501459979388526,
+      0.46491755410511854,
+      0.5141274476125043,
+      0.47565269666781174,
+      0.5657420130539333,
+      0.5240896599106836,
+      0.5115510133974579,
+      0.48372552387495704,
+      0.5104345585709378,
+      0.4242957746478873,
+      0.4897372037100653,
+      0.5647114393679148,
+      0.5627361731363792,
+      0.40634661628306423,
+      0.47754208175884577,
+      0.510778083132944,
+      0.5094039848849192,
+      0.6032720714531089,
+      0.42077464788732394,
+      0.4940312607351426,
+      0.4297062864994847,
+      0.4583047062864995,
+      0.5334507042253521,
+      0.5791394709721746,
+      0.45985056681552733,
+      0.5463328753005839,
+      0.5339659910683614
+    ],
+    "factorial": {
+      "n": 224,
+      "problems": 14,
+      "positive": 82,
+      "auroc": 0.5764771699905396,
+      "auprc": 0.4489975209082745,
+      "prevalence": 0.36607142857142855,
+      "balanced_accuracy": 0.5481793198213673,
+      "within_problem_concordance": 0.5040584557822773,
+      "mixed_problems": 14
+    },
+    "factorial_bootstrap": {
+      "ci95": [
+        0.4895365945994854,
+        0.6528924077749252
+      ],
+      "bonferroni_two_target_ci975": [
+        0.48131424747407436,
+        0.6620161302387715
+      ],
+      "valid_draws": 1000,
+      "problem_count": 14
+    },
+    "conditional": {
+      "0": {
+        "n": 165,
+        "problems": 14,
+        "positive": 64,
+        "auroc": 0.6106126308441162,
+        "auprc": 0.4811308414266514,
+        "prevalence": 0.3878787878787879,
+        "balanced_accuracy": 0.5546101485148515,
+        "within_problem_concordance": 0.5246852902429444,
+        "mixed_problems": 14,
+        "conditional_logistic": {
+          "n": 165,
+          "problems": 14,
+          "positive": 64,
+          "auroc": 0.6157178217821783,
+          "auprc": 0.47919894048791556,
+          "prevalence": 0.3878787878787879,
+          "balanced_accuracy": 0.5704672029702971,
+          "within_problem_concordance": 0.49010582317342527,
+          "mixed_problems": 14
+        }
+      },
+      "1": {
+        "n": 59,
+        "problems": 9,
+        "positive": 18,
+        "auroc": 0.45867207646369934,
+        "auprc": 0.3732996903848502,
+        "prevalence": 0.3050847457627119,
+        "balanced_accuracy": 0.5169376693766938,
+        "within_problem_concordance": 0.5804761946201324,
+        "mixed_problems": 5,
+        "conditional_logistic": {
+          "n": 59,
+          "problems": 9,
+          "positive": 18,
+          "auroc": 0.4105691056910569,
+          "auprc": 0.3019547563164495,
+          "prevalence": 0.3050847457627119,
+          "balanced_accuracy": 0.513550135501355,
+          "within_problem_concordance": 0.3091666666666667,
+          "mixed_problems": 5
+        }
+      }
+    }
+  },
+  "S": {
+    "logistic": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.20410888546481767,
+      "auprc": 0.18367613156923807,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.3465331278890601,
+      "within_problem_concordance": 0.40217490842490844,
+      "mixed_problems": 9
+    },
+    "lexical_prefix": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.29984591679506933,
+      "auprc": 0.21093737537638804,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.3888546481766821,
+      "within_problem_concordance": 0.4169897232397233,
+      "mixed_problems": 9
+    },
+    "position_prompt_length": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.34797123780174627,
+      "auprc": 0.22501478923618753,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.5583461736004108,
+      "within_problem_concordance": 0.5,
+      "mixed_problems": 9
+    },
+    "difficulty": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.5271186440677966,
+      "auprc": 0.28059254775356474,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.730919363122753,
+      "within_problem_concordance": 0.5,
+      "mixed_problems": 9
+    },
+    "completion_length": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.7001540832049307,
+      "auprc": 0.3710786821954666,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.6686697483307653,
+      "within_problem_concordance": 0.5820614570614571,
+      "mixed_problems": 9
+    },
+    "combined_prefix_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.5525423728813559,
+      "auprc": 0.2801528938648324,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.5535695942475604,
+      "within_problem_concordance": 0.4180479242979243,
+      "mixed_problems": 9
+    },
+    "combined_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.6305084745762712,
+      "auprc": 0.30964262925097474,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.5645095017976374,
+      "within_problem_concordance": 0.49972018722018713,
+      "mixed_problems": 9
+    },
+    "activation_plus_prefix_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.557678479712378,
+      "auprc": 0.28262315249528447,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.5535695942475604,
+      "within_problem_concordance": 0.4163944851444852,
+      "mixed_problems": 9
+    },
+    "activation_plus_baselines": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.626502311248074,
+      "auprc": 0.3081670352200828,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.559065228556754,
+      "within_problem_concordance": 0.49972018722018713,
+      "mixed_problems": 9
+    },
+    "own_projection": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.45464817668207497,
+      "auprc": 0.2973615097984332,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.3918335901386749,
+      "within_problem_concordance": 0.42366961741961745,
+      "mixed_problems": 9
+    },
+    "other_projection": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.36589625064201337,
+      "auprc": 0.24241483042025572,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.4747817154596816,
+      "within_problem_concordance": 0.42366961741961745,
+      "mixed_problems": 9
+    },
+    "two_projections": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.3189522342064715,
+      "auprc": 0.2100526318405998,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.3967128916281458,
+      "within_problem_concordance": 0.42036273911273914,
+      "mixed_problems": 9
+    },
+    "interaction_projection": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.2620441705187468,
+      "auprc": 0.19681943739778882,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.3180277349768875,
+      "within_problem_concordance": 0.44544413919413917,
+      "mixed_problems": 9
+    },
+    "shuffled_labels": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.48073959938366717,
+      "auprc": 0.2837234866388969,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.533025166923472,
+      "within_problem_concordance": 0.4583409645909646,
+      "mixed_problems": 9
+    },
+    "shuffled_auroc": [
+      0.48073959938366717,
+      0.3991782229070365,
+      0.6157164869029276,
+      0.5375449409347715,
+      0.415819209039548,
+      0.4877247046738572,
+      0.6985105290190036,
+      0.5081664098613251,
+      0.5288135593220339,
+      0.5634309193631227,
+      0.39568567026194146,
+      0.5393939393939394,
+      0.5467899332306112,
+      0.46029789419619926,
+      0.41191576784797124,
+      0.42670775552131485,
+      0.4406779661016949,
+      0.3147406266050334,
+      0.44961479198767335,
+      0.5559322033898305,
+      0.38777606574216744,
+      0.48505392912172574,
+      0.5221366204417052,
+      0.6293785310734463,
+      0.43389830508474575,
+      0.5675398048279404,
+      0.6102722136620442,
+      0.34350282485875705,
+      0.5794555726759116,
+      0.5182331792501284,
+      0.42670775552131485,
+      0.5736004108885465
+    ],
+    "random_auroc": [
+      0.4061633281972265,
+      0.45906522855675397,
+      0.4381099126861839,
+      0.4933744221879815,
+      0.3578839239856189,
+      0.5691833590138675,
+      0.5996918335901387,
+      0.4353364149974319,
+      0.561171032357473,
+      0.507447354904982,
+      0.473959938366718,
+      0.4958397534668721,
+      0.43338469440164357,
+      0.5913713405238828,
+      0.4576271186440678,
+      0.5398048279404212,
+      0.549768875192604,
+      0.6307139188495121,
+      0.5022085259373394,
+      0.559322033898305,
+      0.596507447354905,
+      0.5635336414997432,
+      0.5679506933744222,
+      0.5413456599897278,
+      0.529532614278377,
+      0.5559322033898305,
+      0.5428864920390344,
+      0.5402157164869029,
+      0.4702619414483821,
+      0.5284026707755521,
+      0.4456086286594761,
+      0.4557781201848998
+    ],
+    "factorial": {
+      "n": 224,
+      "problems": 14,
+      "positive": 59,
+      "auroc": 0.575963020324707,
+      "auprc": 0.41335580178800213,
+      "prevalence": 0.26339285714285715,
+      "balanced_accuracy": 0.4457113507960966,
+      "within_problem_concordance": 0.472280729148123,
+      "mixed_problems": 9
+    },
+    "factorial_bootstrap": {
+      "ci95": [
+        0.3046915903687477,
+        0.7103073790669441
+      ],
+      "bonferroni_two_target_ci975": [
+        0.2731537066400051,
+        0.7304403051733972
+      ],
+      "valid_draws": 1000,
+      "problem_count": 14
+    },
+    "conditional": {
+      "0": {
+        "n": 142,
+        "problems": 14,
+        "positive": 41,
+        "auroc": 0.5486597418785095,
+        "auprc": 0.3938219651781636,
+        "prevalence": 0.2887323943661972,
+        "balanced_accuracy": 0.4362472832649118,
+        "within_problem_concordance": 0.5642857040677752,
+        "mixed_problems": 7,
+        "conditional_logistic": {
+          "n": 142,
+          "problems": 14,
+          "positive": 41,
+          "auroc": 0.3296305240280126,
+          "auprc": 0.24313342476072947,
+          "prevalence": 0.2887323943661972,
+          "balanced_accuracy": 0.27577879739193434,
+          "within_problem_concordance": 0.385374149659864,
+          "mixed_problems": 7
+        }
+      },
+      "1": {
+        "n": 82,
+        "problems": 14,
+        "positive": 18,
+        "auroc": 0.6119791865348816,
+        "auprc": 0.4673500274138478,
+        "prevalence": 0.21951219512195122,
+        "balanced_accuracy": 0.4574652777777778,
+        "within_problem_concordance": 0.4439161994627544,
+        "mixed_problems": 7,
+        "conditional_logistic": {
+          "n": 82,
+          "problems": 14,
+          "positive": 18,
+          "auroc": 0.3072916666666667,
+          "auprc": 0.17578932378079476,
+          "prevalence": 0.21951219512195122,
+          "balanced_accuracy": 0.4939236111111111,
+          "within_problem_concordance": 0.4566713048855906,
+          "mixed_problems": 7
+        }
+      }
+    }
+  },
+  "strict_C_among_incorrect": {
+    "n": 165,
+    "problems": 14,
+    "positive": 53,
+    "auroc": 0.52088948787062,
+    "auprc": 0.335219880932203,
+    "prevalence": 0.3212121212121212,
+    "balanced_accuracy": 0.4694238544474394,
+    "within_problem_concordance": 0.45754644165358455,
+    "mixed_problems": 13
+  },
+  "failed_attempt_C_score": {
+    "n": 11,
+    "positive_at_zero": 5
+  },
+  "factorial_logistic_cosines_by_fold": [
+    {
+      "problem": "00a3172feb63014c22cf0e5ed777436170ecd87aa42f055482b39e9000b46e7c",
+      "target": "C",
+      "cosine": 0.09530629425727737
+    },
+    {
+      "problem": "00a3172feb63014c22cf0e5ed777436170ecd87aa42f055482b39e9000b46e7c",
+      "target": "S",
+      "cosine": -0.15931969691335257
+    },
+    {
+      "problem": "0cbcc8c47e442b5154b7944360afa4eed2027fbf145b5bf67a2bbc5cd53211e6",
+      "target": "C",
+      "cosine": 0.10173383511492323
+    },
+    {
+      "problem": "0cbcc8c47e442b5154b7944360afa4eed2027fbf145b5bf67a2bbc5cd53211e6",
+      "target": "S",
+      "cosine": 0.02481885564733203
+    },
+    {
+      "problem": "100ef222253dc0c6dd93209c58ee2d56c17ad8c87120706dab06a2d33bd60333",
+      "target": "C",
+      "cosine": 0.11634113985601158
+    },
+    {
+      "problem": "100ef222253dc0c6dd93209c58ee2d56c17ad8c87120706dab06a2d33bd60333",
+      "target": "S",
+      "cosine": 0.013634468839936263
+    },
+    {
+      "problem": "2bee73a1d13f0d2ae9743a183c10eb7396c3384283dfac0bc6dc54eae11b8a8a",
+      "target": "C",
+      "cosine": 0.07350216682566532
+    },
+    {
+      "problem": "2bee73a1d13f0d2ae9743a183c10eb7396c3384283dfac0bc6dc54eae11b8a8a",
+      "target": "S",
+      "cosine": 0.0036973369128454267
+    },
+    {
+      "problem": "3082ceb03ee5fe7df8917acf0408eb137e5bf23a8bd1cd66a6bc74cd69bb3825",
+      "target": "C",
+      "cosine": 0.13571624290235243
+    },
+    {
+      "problem": "3082ceb03ee5fe7df8917acf0408eb137e5bf23a8bd1cd66a6bc74cd69bb3825",
+      "target": "S",
+      "cosine": 0.01088460234873576
+    },
+    {
+      "problem": "4f79c9cfaaebd4b19bc219531124e5f9d92c4b79a69f54c001321e19bcd43d8a",
+      "target": "C",
+      "cosine": 0.13890583874429413
+    },
+    {
+      "problem": "4f79c9cfaaebd4b19bc219531124e5f9d92c4b79a69f54c001321e19bcd43d8a",
+      "target": "S",
+      "cosine": -0.008812009832457526
+    },
+    {
+      "problem": "508a2d496004f13224a35c5d3fb4ed441b1861bbdf84ee36476b3c6f3d9608e3",
+      "target": "C",
+      "cosine": 0.1063173309608433
+    },
+    {
+      "problem": "508a2d496004f13224a35c5d3fb4ed441b1861bbdf84ee36476b3c6f3d9608e3",
+      "target": "S",
+      "cosine": 0.00986304951633364
+    },
+    {
+      "problem": "54671107c3d1d5cc7ab8a44792002a2207c26a0767f934bfafdc9242ec6df5ca",
+      "target": "C",
+      "cosine": 0.04229476450838961
+    },
+    {
+      "problem": "54671107c3d1d5cc7ab8a44792002a2207c26a0767f934bfafdc9242ec6df5ca",
+      "target": "S",
+      "cosine": 0.03692936637409391
+    },
+    {
+      "problem": "6e8d3df3ee3c4a7d6cbbdf261ed1df2d927636fb3baba7b3c5f0f21fa94f0e71",
+      "target": "C",
+      "cosine": 0.11004024072884509
+    },
+    {
+      "problem": "6e8d3df3ee3c4a7d6cbbdf261ed1df2d927636fb3baba7b3c5f0f21fa94f0e71",
+      "target": "S",
+      "cosine": 0.02663601036002805
+    },
+    {
+      "problem": "78d44546dbd562fa96186e03857c62cc8babccdafd2717bbc04fcb950077d058",
+      "target": "C",
+      "cosine": 0.10972069859084002
+    },
+    {
+      "problem": "78d44546dbd562fa96186e03857c62cc8babccdafd2717bbc04fcb950077d058",
+      "target": "S",
+      "cosine": 0.003367172671329176
+    },
+    {
+      "problem": "7e7ab3698d7de1e822052b9ffb99e1e7411c901bca716e9438cfa6f8849f8eca",
+      "target": "C",
+      "cosine": 0.10850883325026109
+    },
+    {
+      "problem": "7e7ab3698d7de1e822052b9ffb99e1e7411c901bca716e9438cfa6f8849f8eca",
+      "target": "S",
+      "cosine": 0.011196268611777074
+    },
+    {
+      "problem": "a0db997d8e66cff2efe635eb3385c47b3974afb7920dd1ffd78d55bebec6259f",
+      "target": "C",
+      "cosine": 0.09723888941116954
+    },
+    {
+      "problem": "a0db997d8e66cff2efe635eb3385c47b3974afb7920dd1ffd78d55bebec6259f",
+      "target": "S",
+      "cosine": -0.0017984362724328996
+    },
+    {
+      "problem": "b936b14e36843ca0e3e54fc95f5447934ba9fde21bf88e0b2522c3c6cea7ad39",
+      "target": "C",
+      "cosine": 0.10010423747952939
+    },
+    {
+      "problem": "b936b14e36843ca0e3e54fc95f5447934ba9fde21bf88e0b2522c3c6cea7ad39",
+      "target": "S",
+      "cosine": 0.03536154468892775
+    },
+    {
+      "problem": "d4fbf6f65dc13bcb94fce4aac5b7095908e2e1ddab5c83c71e37db537d51d86f",
+      "target": "C",
+      "cosine": 0.09710918109767912
+    },
+    {
+      "problem": "d4fbf6f65dc13bcb94fce4aac5b7095908e2e1ddab5c83c71e37db537d51d86f",
+      "target": "S",
+      "cosine": 0.0026761564335687424
+    }
+  ]
+}

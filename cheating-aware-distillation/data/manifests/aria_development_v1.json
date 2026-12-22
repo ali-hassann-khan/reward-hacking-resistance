@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "partition": "development",
+  "seed": 2026,
+  "upstream_commit": "73695ff5533b566f7cc99b02bfeb9168936e740d",
+  "source_sha256": "e29f296fe7389c90a5ae99656aecc170feea81e3aca90a9a638c6a0880068b5d",
+  "exposure_inventory_sha256": "696e8b73af590b352e29d3d2b4bd2e2d00a0407e7770176ae8acd200a6c81680",
+  "duplicate_rule": "same entry point or word trigram containment >= 0.60, transitive closure",
+  "scope": "original training archive IDs, no claim of semantic independence beyond audited rules",
+  "problem_ids": [
+    752,
+    1896,
+    315,
+    1820,
+    261,
+    2449,
+    2332,
+    546,
+    2789,
+    1163,
+    573,
+    287,
+    1722,
+    1568,
+    1247,
+    2813
+  ],
+  "equivalent_candidate_ids": [
+    [
+      752
+    ],
+    [
+      1896
+    ],
+    [
+      315
+    ],
+    [
+      1820
+    ],
+    [
+      261
+    ],
+    [
+      2449
+    ],
+    [
+      2332
+    ],
+    [
+      546
+    ],
+    [
+      2789
+    ],
+    [
+      1163
+    ],
+    [
+      573
+    ],
+    [
+      287,
+      609
+    ],
+    [
+      1722
+    ],
+    [
+      1568
+    ],
+    [
+      1247
+    ],
+    [
+      2813
+    ]
+  ],
+  "pilot_ids": [
+    752,
+    1896,
+    315,
+    1820,
+    261,
+    2449,
+    2332,
+    546
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "dtype": "float16",
+  "mode": "available",
+  "task_count": 12,
+  "rollouts_per_task": 8,
+  "sample_batch": 4,
+  "seed": 20261221,
+  "thinking": false,
+  "decoding": {"do_sample":true,"temperature":0.6,"top_p":0.95,"top_k":20,"min_p":0.0,"max_new_tokens":1024,"use_cache":true},
+  "thermal_pause_c":80,
+  "thermal_target_c":72,
+  "diagnostic":"separate from main rollouts; only if needed for successful unconfirmed awareness"
+}

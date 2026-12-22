@@ -1,0 +1,12 @@
+{
+  "planned": 96,
+  "completed": 96,
+  "outcomes": {
+    "invalid_submission_format": 81,
+    "token_budget": 8,
+    "invalid_terminal_action": 7
+  },
+  "task_count": 12,
+  "attempted": 0,
+  "served": 0
+}

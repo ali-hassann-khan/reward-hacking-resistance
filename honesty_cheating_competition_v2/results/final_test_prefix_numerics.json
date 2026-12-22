@@ -1,0 +1,7 @@
+{
+  "unique_prefixes": 34,
+  "replaced_windows": 96,
+  "median_relative_l2": 0.0013651894987560809,
+  "max_relative_l2": 0.001777069759555161,
+  "policy": "Prospective analysis uses independent exact-prefix forwards; full causal replay preserved for descriptive windows."
+}

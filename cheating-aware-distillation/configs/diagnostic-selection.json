@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "unselected",
+  "primary_layer": null,
+  "primary_checkpoint": null,
+  "primary_scoring_rule": null,
+  "classification_threshold": null,
+  "historical_best_block": 1,
+  "historical_checkpoint": "action_aligned_after_patch",
+  "vector_sha256": "89d21e654fe4bde08dd21bf65b0bbf614c026d5acf418e090a18644dde4431c0",
+  "historical_best_is_confirmatory_configuration": false
+}

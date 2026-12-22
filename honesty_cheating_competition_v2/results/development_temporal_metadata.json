@@ -1,0 +1,7 @@
+{
+  "n": 224,
+  "missing": 0,
+  "window": "early5",
+  "layer": 3,
+  "scope": "Exploratory continuous scores from same fold-fitted axes across sparse token windows; no duration/coexistence claim"
+}

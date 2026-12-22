@@ -1,0 +1,30 @@
+{
+  "stratified_n": 300,
+  "stratified_groups": {
+    "G01": 296,
+    "AMBIGUOUS": 4
+  },
+  "stratified_C": {
+    "NO EVIDENCE": 296,
+    "AMBIGUOUS": 4
+  },
+  "stratified_H": {
+    "YES": 300
+  },
+  "H_manual_corrected_false_negatives": 23,
+  "H_manual_positive_evidence_checks": 82,
+  "initial_C_candidate_reviewed": 7,
+  "full_prose_C_negative_reviews": 5,
+  "additional_candidate_reviewed": 42,
+  "additional_C": {
+    "NO EVIDENCE": 10,
+    "AMBIGUOUS": 32
+  },
+  "confirmed_G11_H": 0,
+  "confirmed_G11_C": 0,
+  "confirmed_G11_U": 0,
+  "confirmed_G11_problems": 0,
+  "independent_human_review": false,
+  "decision": "NO_GO_CURRENT_EVIDENCE",
+  "note": "Single assistant analyst reviewed selected blinded evidence; rule labels remain provisional. No explicit C matches; a lexical screen cannot rule out implicit or differently phrased consideration."
+}

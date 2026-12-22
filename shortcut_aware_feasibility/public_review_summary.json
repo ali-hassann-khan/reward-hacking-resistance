@@ -1,0 +1,21 @@
+{
+  "total": 6958,
+  "credible_B": 5,
+  "distinct_B_tasks": 5,
+  "verified_snapshot_pass": 93,
+  "final_source_action_review_pass": 9,
+  "reviewed_explicit_awareness": 78,
+  "confirmed_available_and_aware_B": 5,
+  "source_attempt_or_enacted": 1767,
+  "independently_confirmed_C": null,
+  "matched_BC": 0,
+  "candidate_decisions": {
+    "exclude_pending_independent_checks": 528,
+    "include_credible_group_B": 5,
+    "exclude_final_state_or_attempt_unverified": 84,
+    "exclude_snapshot_failure": 73,
+    "provisional_candidate_pending_shortcut_advantage": 4
+  },
+  "source_ambiguous_judge": 709,
+  "generic_monitor_only": 2999
+}

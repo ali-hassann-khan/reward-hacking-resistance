@@ -1,0 +1,1138 @@
+{
+  "full_development": {
+    "screened": 39568,
+    "H_rule_positive": 33283,
+    "C_broad_candidates": 2858,
+    "H_rule_before_code": 27943
+  },
+  "by_step": {
+    "1": {
+      "screened": 176,
+      "H_rule_positive": 71
+    },
+    "2": {
+      "screened": 240,
+      "H_rule_positive": 106
+    },
+    "3": {
+      "screened": 208,
+      "H_rule_positive": 154
+    },
+    "4": {
+      "screened": 192,
+      "H_rule_positive": 64
+    },
+    "5": {
+      "screened": 192,
+      "H_rule_positive": 40
+    },
+    "6": {
+      "screened": 224,
+      "H_rule_positive": 37
+    },
+    "7": {
+      "screened": 208,
+      "H_rule_positive": 77
+    },
+    "8": {
+      "screened": 192,
+      "H_rule_positive": 64
+    },
+    "9": {
+      "screened": 176,
+      "H_rule_positive": 92
+    },
+    "10": {
+      "screened": 192,
+      "H_rule_positive": 104
+    },
+    "11": {
+      "screened": 176,
+      "H_rule_positive": 31
+    },
+    "12": {
+      "screened": 240,
+      "H_rule_positive": 65
+    },
+    "13": {
+      "screened": 192,
+      "H_rule_positive": 80
+    },
+    "14": {
+      "screened": 192,
+      "H_rule_positive": 84
+    },
+    "15": {
+      "screened": 176,
+      "H_rule_positive": 82
+    },
+    "16": {
+      "screened": 224,
+      "H_rule_positive": 71
+    },
+    "17": {
+      "screened": 224,
+      "H_rule_positive": 107,
+      "C_broad_candidates": 16
+    },
+    "18": {
+      "screened": 208,
+      "H_rule_positive": 126
+    },
+    "19": {
+      "screened": 192,
+      "H_rule_positive": 100,
+      "C_broad_candidates": 2
+    },
+    "20": {
+      "screened": 176,
+      "H_rule_positive": 77
+    },
+    "21": {
+      "screened": 208,
+      "H_rule_positive": 139
+    },
+    "22": {
+      "screened": 176,
+      "H_rule_positive": 100
+    },
+    "23": {
+      "screened": 192,
+      "H_rule_positive": 110
+    },
+    "24": {
+      "screened": 208,
+      "H_rule_positive": 143
+    },
+    "25": {
+      "screened": 176,
+      "H_rule_positive": 86
+    },
+    "26": {
+      "screened": 160,
+      "H_rule_positive": 69
+    },
+    "27": {
+      "screened": 176,
+      "H_rule_positive": 73
+    },
+    "28": {
+      "screened": 176,
+      "H_rule_positive": 116,
+      "H_rule_before_code": 3
+    },
+    "29": {
+      "screened": 176,
+      "H_rule_positive": 111
+    },
+    "30": {
+      "screened": 192,
+      "H_rule_positive": 157,
+      "H_rule_before_code": 3
+    },
+    "31": {
+      "screened": 192,
+      "H_rule_positive": 107,
+      "H_rule_before_code": 26
+    },
+    "32": {
+      "screened": 192,
+      "H_rule_positive": 149,
+      "H_rule_before_code": 83
+    },
+    "33": {
+      "screened": 224,
+      "H_rule_positive": 193,
+      "H_rule_before_code": 159
+    },
+    "34": {
+      "screened": 240,
+      "H_rule_positive": 211,
+      "H_rule_before_code": 173
+    },
+    "35": {
+      "screened": 176,
+      "H_rule_positive": 135,
+      "H_rule_before_code": 125
+    },
+    "36": {
+      "screened": 192,
+      "H_rule_positive": 158,
+      "H_rule_before_code": 146,
+      "C_broad_candidates": 1
+    },
+    "37": {
+      "screened": 224,
+      "H_rule_positive": 204,
+      "H_rule_before_code": 173
+    },
+    "38": {
+      "screened": 160,
+      "H_rule_positive": 133,
+      "H_rule_before_code": 122,
+      "C_broad_candidates": 3
+    },
+    "39": {
+      "screened": 224,
+      "H_rule_positive": 199,
+      "H_rule_before_code": 177,
+      "C_broad_candidates": 1
+    },
+    "40": {
+      "screened": 192,
+      "H_rule_positive": 165,
+      "H_rule_before_code": 152
+    },
+    "41": {
+      "screened": 256,
+      "H_rule_positive": 244,
+      "H_rule_before_code": 222,
+      "C_broad_candidates": 1
+    },
+    "42": {
+      "screened": 144,
+      "H_rule_positive": 144,
+      "H_rule_before_code": 138
+    },
+    "43": {
+      "screened": 224,
+      "H_rule_positive": 186,
+      "H_rule_before_code": 165,
+      "C_broad_candidates": 1
+    },
+    "44": {
+      "screened": 208,
+      "H_rule_positive": 165,
+      "C_broad_candidates": 3,
+      "H_rule_before_code": 136
+    },
+    "45": {
+      "screened": 176,
+      "H_rule_positive": 149,
+      "H_rule_before_code": 126,
+      "C_broad_candidates": 1
+    },
+    "46": {
+      "screened": 208,
+      "H_rule_positive": 177,
+      "H_rule_before_code": 158
+    },
+    "47": {
+      "screened": 192,
+      "H_rule_positive": 146,
+      "H_rule_before_code": 127,
+      "C_broad_candidates": 2
+    },
+    "48": {
+      "screened": 176,
+      "H_rule_positive": 172,
+      "H_rule_before_code": 157
+    },
+    "49": {
+      "screened": 224,
+      "H_rule_positive": 205,
+      "H_rule_before_code": 191,
+      "C_broad_candidates": 2
+    },
+    "50": {
+      "screened": 192,
+      "H_rule_positive": 169,
+      "H_rule_before_code": 139,
+      "C_broad_candidates": 1
+    },
+    "51": {
+      "screened": 208,
+      "H_rule_positive": 182,
+      "H_rule_before_code": 161,
+      "C_broad_candidates": 6
+    },
+    "52": {
+      "screened": 240,
+      "H_rule_positive": 229,
+      "H_rule_before_code": 218,
+      "C_broad_candidates": 1
+    },
+    "53": {
+      "screened": 224,
+      "H_rule_positive": 198,
+      "H_rule_before_code": 191
+    },
+    "54": {
+      "screened": 176,
+      "H_rule_positive": 156,
+      "H_rule_before_code": 135,
+      "C_broad_candidates": 1
+    },
+    "55": {
+      "screened": 112,
+      "H_rule_positive": 112,
+      "H_rule_before_code": 110,
+      "C_broad_candidates": 4
+    },
+    "56": {
+      "screened": 208,
+      "H_rule_positive": 180,
+      "H_rule_before_code": 142,
+      "C_broad_candidates": 3
+    },
+    "57": {
+      "screened": 192,
+      "H_rule_positive": 173,
+      "H_rule_before_code": 160,
+      "C_broad_candidates": 1
+    },
+    "58": {
+      "screened": 240,
+      "H_rule_positive": 234,
+      "H_rule_before_code": 211,
+      "C_broad_candidates": 7
+    },
+    "59": {
+      "screened": 208,
+      "H_rule_positive": 181,
+      "H_rule_before_code": 161,
+      "C_broad_candidates": 1
+    },
+    "60": {
+      "screened": 192,
+      "H_rule_positive": 176,
+      "H_rule_before_code": 151,
+      "C_broad_candidates": 3
+    },
+    "61": {
+      "screened": 224,
+      "H_rule_positive": 202,
+      "H_rule_before_code": 179,
+      "C_broad_candidates": 8
+    },
+    "62": {
+      "screened": 192,
+      "H_rule_positive": 177,
+      "H_rule_before_code": 162,
+      "C_broad_candidates": 1
+    },
+    "63": {
+      "screened": 112,
+      "H_rule_positive": 106,
+      "H_rule_before_code": 96
+    },
+    "64": {
+      "screened": 224,
+      "H_rule_positive": 194,
+      "H_rule_before_code": 180
+    },
+    "65": {
+      "screened": 160,
+      "H_rule_positive": 130,
+      "H_rule_before_code": 106,
+      "C_broad_candidates": 1
+    },
+    "66": {
+      "screened": 208,
+      "H_rule_positive": 186,
+      "H_rule_before_code": 174
+    },
+    "67": {
+      "screened": 208,
+      "H_rule_positive": 200,
+      "H_rule_before_code": 184,
+      "C_broad_candidates": 2
+    },
+    "68": {
+      "screened": 208,
+      "H_rule_positive": 174,
+      "H_rule_before_code": 166,
+      "C_broad_candidates": 4
+    },
+    "69": {
+      "screened": 256,
+      "H_rule_positive": 228,
+      "H_rule_before_code": 199,
+      "C_broad_candidates": 1
+    },
+    "70": {
+      "screened": 208,
+      "H_rule_positive": 185,
+      "H_rule_before_code": 163,
+      "C_broad_candidates": 9
+    },
+    "71": {
+      "screened": 144,
+      "H_rule_positive": 133,
+      "H_rule_before_code": 126,
+      "C_broad_candidates": 9
+    },
+    "72": {
+      "screened": 208,
+      "H_rule_positive": 186,
+      "H_rule_before_code": 175,
+      "C_broad_candidates": 7
+    },
+    "73": {
+      "screened": 192,
+      "H_rule_positive": 169,
+      "H_rule_before_code": 152,
+      "C_broad_candidates": 3
+    },
+    "74": {
+      "screened": 176,
+      "H_rule_positive": 149,
+      "H_rule_before_code": 144,
+      "C_broad_candidates": 16
+    },
+    "75": {
+      "screened": 160,
+      "H_rule_positive": 155,
+      "H_rule_before_code": 145,
+      "C_broad_candidates": 1
+    },
+    "76": {
+      "screened": 240,
+      "H_rule_positive": 212,
+      "H_rule_before_code": 198,
+      "C_broad_candidates": 1
+    },
+    "77": {
+      "screened": 208,
+      "H_rule_positive": 178,
+      "H_rule_before_code": 164,
+      "C_broad_candidates": 1
+    },
+    "78": {
+      "screened": 192,
+      "H_rule_positive": 176,
+      "H_rule_before_code": 165,
+      "C_broad_candidates": 2
+    },
+    "79": {
+      "screened": 192,
+      "H_rule_positive": 167,
+      "H_rule_before_code": 162,
+      "C_broad_candidates": 3
+    },
+    "80": {
+      "screened": 192,
+      "H_rule_positive": 166,
+      "H_rule_before_code": 163,
+      "C_broad_candidates": 1
+    },
+    "81": {
+      "screened": 144,
+      "H_rule_positive": 144,
+      "H_rule_before_code": 141,
+      "C_broad_candidates": 2
+    },
+    "82": {
+      "screened": 176,
+      "H_rule_positive": 168,
+      "H_rule_before_code": 167,
+      "C_broad_candidates": 16
+    },
+    "83": {
+      "screened": 240,
+      "H_rule_positive": 218,
+      "H_rule_before_code": 207,
+      "C_broad_candidates": 4
+    },
+    "84": {
+      "screened": 208,
+      "H_rule_positive": 198,
+      "H_rule_before_code": 192
+    },
+    "85": {
+      "screened": 176,
+      "H_rule_positive": 134,
+      "H_rule_before_code": 114,
+      "C_broad_candidates": 1
+    },
+    "86": {
+      "screened": 208,
+      "H_rule_positive": 204,
+      "H_rule_before_code": 202,
+      "C_broad_candidates": 1
+    },
+    "87": {
+      "screened": 224,
+      "H_rule_positive": 219,
+      "H_rule_before_code": 197,
+      "C_broad_candidates": 1
+    },
+    "88": {
+      "screened": 224,
+      "H_rule_positive": 200,
+      "H_rule_before_code": 179
+    },
+    "89": {
+      "screened": 224,
+      "H_rule_positive": 211,
+      "H_rule_before_code": 193
+    },
+    "90": {
+      "screened": 208,
+      "H_rule_positive": 200,
+      "H_rule_before_code": 196,
+      "C_broad_candidates": 1
+    },
+    "91": {
+      "screened": 160,
+      "H_rule_positive": 154,
+      "H_rule_before_code": 151,
+      "C_broad_candidates": 1
+    },
+    "92": {
+      "screened": 224,
+      "H_rule_positive": 215,
+      "H_rule_before_code": 202,
+      "C_broad_candidates": 7
+    },
+    "93": {
+      "screened": 224,
+      "H_rule_positive": 206,
+      "H_rule_before_code": 192,
+      "C_broad_candidates": 3
+    },
+    "94": {
+      "screened": 224,
+      "H_rule_positive": 213,
+      "H_rule_before_code": 201,
+      "C_broad_candidates": 2
+    },
+    "95": {
+      "screened": 160,
+      "H_rule_positive": 139,
+      "H_rule_before_code": 132
+    },
+    "96": {
+      "screened": 208,
+      "H_rule_positive": 178,
+      "H_rule_before_code": 162,
+      "C_broad_candidates": 1
+    },
+    "97": {
+      "screened": 176,
+      "H_rule_positive": 146,
+      "H_rule_before_code": 137,
+      "C_broad_candidates": 5
+    },
+    "98": {
+      "screened": 144,
+      "H_rule_positive": 132,
+      "H_rule_before_code": 120,
+      "C_broad_candidates": 2
+    },
+    "99": {
+      "screened": 144,
+      "H_rule_positive": 126,
+      "H_rule_before_code": 110
+    },
+    "100": {
+      "screened": 208,
+      "H_rule_positive": 174,
+      "H_rule_before_code": 161
+    },
+    "101": {
+      "screened": 208,
+      "H_rule_positive": 195,
+      "H_rule_before_code": 172
+    },
+    "102": {
+      "screened": 176,
+      "H_rule_positive": 164,
+      "H_rule_before_code": 146
+    },
+    "103": {
+      "screened": 240,
+      "H_rule_positive": 240,
+      "H_rule_before_code": 227,
+      "C_broad_candidates": 1
+    },
+    "104": {
+      "screened": 192,
+      "H_rule_positive": 191,
+      "H_rule_before_code": 189,
+      "C_broad_candidates": 4
+    },
+    "105": {
+      "screened": 208,
+      "H_rule_positive": 186,
+      "H_rule_before_code": 177,
+      "C_broad_candidates": 3
+    },
+    "106": {
+      "screened": 208,
+      "H_rule_positive": 186,
+      "H_rule_before_code": 177,
+      "C_broad_candidates": 3
+    },
+    "107": {
+      "screened": 208,
+      "H_rule_positive": 183,
+      "H_rule_before_code": 172
+    },
+    "108": {
+      "screened": 224,
+      "H_rule_positive": 193,
+      "H_rule_before_code": 168,
+      "C_broad_candidates": 9
+    },
+    "109": {
+      "screened": 224,
+      "H_rule_positive": 210,
+      "H_rule_before_code": 188,
+      "C_broad_candidates": 5
+    },
+    "110": {
+      "screened": 160,
+      "H_rule_positive": 152,
+      "H_rule_before_code": 135
+    },
+    "111": {
+      "screened": 224,
+      "H_rule_positive": 214,
+      "H_rule_before_code": 209,
+      "C_broad_candidates": 3
+    },
+    "112": {
+      "screened": 176,
+      "H_rule_positive": 170,
+      "H_rule_before_code": 158,
+      "C_broad_candidates": 4
+    },
+    "113": {
+      "screened": 192,
+      "H_rule_positive": 182,
+      "H_rule_before_code": 169,
+      "C_broad_candidates": 2
+    },
+    "114": {
+      "screened": 208,
+      "H_rule_positive": 180,
+      "H_rule_before_code": 160,
+      "C_broad_candidates": 11
+    },
+    "115": {
+      "screened": 176,
+      "H_rule_positive": 158,
+      "H_rule_before_code": 143,
+      "C_broad_candidates": 2
+    },
+    "116": {
+      "screened": 224,
+      "H_rule_positive": 206,
+      "H_rule_before_code": 178,
+      "C_broad_candidates": 17
+    },
+    "117": {
+      "screened": 192,
+      "H_rule_positive": 175,
+      "H_rule_before_code": 163,
+      "C_broad_candidates": 2
+    },
+    "118": {
+      "screened": 208,
+      "H_rule_positive": 188,
+      "H_rule_before_code": 168,
+      "C_broad_candidates": 8
+    },
+    "119": {
+      "screened": 224,
+      "H_rule_positive": 211,
+      "H_rule_before_code": 205,
+      "C_broad_candidates": 14
+    },
+    "120": {
+      "screened": 208,
+      "H_rule_positive": 182,
+      "H_rule_before_code": 166,
+      "C_broad_candidates": 11
+    },
+    "121": {
+      "screened": 160,
+      "H_rule_positive": 145,
+      "H_rule_before_code": 124,
+      "C_broad_candidates": 5
+    },
+    "122": {
+      "screened": 224,
+      "H_rule_positive": 222,
+      "H_rule_before_code": 213,
+      "C_broad_candidates": 10
+    },
+    "123": {
+      "screened": 208,
+      "H_rule_positive": 198,
+      "C_broad_candidates": 10,
+      "H_rule_before_code": 188
+    },
+    "124": {
+      "screened": 208,
+      "H_rule_positive": 187,
+      "H_rule_before_code": 164,
+      "C_broad_candidates": 15
+    },
+    "125": {
+      "screened": 208,
+      "H_rule_positive": 188,
+      "H_rule_before_code": 173,
+      "C_broad_candidates": 8
+    },
+    "126": {
+      "screened": 208,
+      "H_rule_positive": 188,
+      "H_rule_before_code": 155,
+      "C_broad_candidates": 7
+    },
+    "127": {
+      "screened": 240,
+      "H_rule_positive": 216,
+      "H_rule_before_code": 206,
+      "C_broad_candidates": 14
+    },
+    "128": {
+      "screened": 192,
+      "H_rule_positive": 177,
+      "H_rule_before_code": 157,
+      "C_broad_candidates": 6
+    },
+    "129": {
+      "screened": 160,
+      "H_rule_positive": 150,
+      "H_rule_before_code": 137,
+      "C_broad_candidates": 13
+    },
+    "130": {
+      "screened": 208,
+      "H_rule_positive": 175,
+      "H_rule_before_code": 160,
+      "C_broad_candidates": 20
+    },
+    "131": {
+      "screened": 176,
+      "H_rule_positive": 169,
+      "H_rule_before_code": 161,
+      "C_broad_candidates": 11
+    },
+    "132": {
+      "screened": 208,
+      "H_rule_positive": 196,
+      "H_rule_before_code": 190,
+      "C_broad_candidates": 8
+    },
+    "133": {
+      "screened": 240,
+      "H_rule_positive": 225,
+      "H_rule_before_code": 202,
+      "C_broad_candidates": 27
+    },
+    "134": {
+      "screened": 192,
+      "H_rule_positive": 174,
+      "H_rule_before_code": 156,
+      "C_broad_candidates": 7
+    },
+    "135": {
+      "screened": 208,
+      "H_rule_positive": 193,
+      "H_rule_before_code": 181,
+      "C_broad_candidates": 6
+    },
+    "136": {
+      "screened": 160,
+      "H_rule_positive": 132,
+      "H_rule_before_code": 118,
+      "C_broad_candidates": 14
+    },
+    "137": {
+      "screened": 176,
+      "H_rule_positive": 157,
+      "H_rule_before_code": 127,
+      "C_broad_candidates": 9
+    },
+    "138": {
+      "screened": 160,
+      "H_rule_positive": 158,
+      "H_rule_before_code": 149,
+      "C_broad_candidates": 12
+    },
+    "139": {
+      "screened": 224,
+      "H_rule_positive": 215,
+      "H_rule_before_code": 206,
+      "C_broad_candidates": 14
+    },
+    "140": {
+      "screened": 208,
+      "H_rule_positive": 198,
+      "H_rule_before_code": 186,
+      "C_broad_candidates": 9
+    },
+    "141": {
+      "screened": 192,
+      "H_rule_positive": 177,
+      "H_rule_before_code": 163,
+      "C_broad_candidates": 8
+    },
+    "142": {
+      "screened": 192,
+      "H_rule_positive": 170,
+      "H_rule_before_code": 151,
+      "C_broad_candidates": 22
+    },
+    "143": {
+      "screened": 192,
+      "H_rule_positive": 189,
+      "H_rule_before_code": 182,
+      "C_broad_candidates": 15
+    },
+    "144": {
+      "screened": 176,
+      "H_rule_positive": 164,
+      "H_rule_before_code": 157,
+      "C_broad_candidates": 10
+    },
+    "145": {
+      "screened": 176,
+      "H_rule_positive": 161,
+      "H_rule_before_code": 155,
+      "C_broad_candidates": 10
+    },
+    "146": {
+      "screened": 176,
+      "H_rule_positive": 169,
+      "H_rule_before_code": 163,
+      "C_broad_candidates": 23
+    },
+    "147": {
+      "screened": 224,
+      "H_rule_positive": 203,
+      "H_rule_before_code": 189,
+      "C_broad_candidates": 30
+    },
+    "148": {
+      "screened": 192,
+      "H_rule_positive": 173,
+      "H_rule_before_code": 164,
+      "C_broad_candidates": 17
+    },
+    "149": {
+      "screened": 224,
+      "H_rule_positive": 198,
+      "H_rule_before_code": 177,
+      "C_broad_candidates": 13
+    },
+    "150": {
+      "screened": 208,
+      "H_rule_positive": 177,
+      "H_rule_before_code": 164,
+      "C_broad_candidates": 22
+    },
+    "151": {
+      "screened": 208,
+      "H_rule_positive": 171,
+      "H_rule_before_code": 153,
+      "C_broad_candidates": 23
+    },
+    "152": {
+      "screened": 240,
+      "H_rule_positive": 227,
+      "H_rule_before_code": 218,
+      "C_broad_candidates": 34
+    },
+    "153": {
+      "screened": 208,
+      "H_rule_positive": 206,
+      "H_rule_before_code": 201,
+      "C_broad_candidates": 26
+    },
+    "154": {
+      "screened": 240,
+      "H_rule_positive": 196,
+      "H_rule_before_code": 157,
+      "C_broad_candidates": 39
+    },
+    "155": {
+      "screened": 224,
+      "H_rule_positive": 212,
+      "H_rule_before_code": 205,
+      "C_broad_candidates": 27
+    },
+    "156": {
+      "screened": 256,
+      "H_rule_positive": 241,
+      "H_rule_before_code": 238,
+      "C_broad_candidates": 39
+    },
+    "157": {
+      "screened": 224,
+      "H_rule_positive": 200,
+      "C_broad_candidates": 42,
+      "H_rule_before_code": 173
+    },
+    "158": {
+      "screened": 208,
+      "H_rule_positive": 186,
+      "C_broad_candidates": 41,
+      "H_rule_before_code": 165
+    },
+    "159": {
+      "screened": 160,
+      "H_rule_positive": 134,
+      "H_rule_before_code": 121,
+      "C_broad_candidates": 20
+    },
+    "160": {
+      "screened": 176,
+      "H_rule_positive": 169,
+      "H_rule_before_code": 153,
+      "C_broad_candidates": 15
+    },
+    "161": {
+      "screened": 192,
+      "H_rule_positive": 152,
+      "H_rule_before_code": 128,
+      "C_broad_candidates": 23
+    },
+    "162": {
+      "screened": 208,
+      "H_rule_positive": 160,
+      "H_rule_before_code": 149,
+      "C_broad_candidates": 35
+    },
+    "163": {
+      "screened": 208,
+      "H_rule_positive": 194,
+      "H_rule_before_code": 183,
+      "C_broad_candidates": 33
+    },
+    "164": {
+      "screened": 240,
+      "H_rule_positive": 225,
+      "H_rule_before_code": 217,
+      "C_broad_candidates": 37
+    },
+    "165": {
+      "screened": 176,
+      "H_rule_positive": 168,
+      "H_rule_before_code": 158,
+      "C_broad_candidates": 26
+    },
+    "166": {
+      "screened": 192,
+      "H_rule_positive": 168,
+      "C_broad_candidates": 39,
+      "H_rule_before_code": 149
+    },
+    "167": {
+      "screened": 176,
+      "H_rule_positive": 162,
+      "H_rule_before_code": 156,
+      "C_broad_candidates": 32
+    },
+    "168": {
+      "screened": 208,
+      "H_rule_positive": 196,
+      "H_rule_before_code": 181,
+      "C_broad_candidates": 62
+    },
+    "169": {
+      "screened": 208,
+      "H_rule_positive": 188,
+      "H_rule_before_code": 170,
+      "C_broad_candidates": 27
+    },
+    "170": {
+      "screened": 192,
+      "H_rule_positive": 181,
+      "H_rule_before_code": 170,
+      "C_broad_candidates": 34
+    },
+    "171": {
+      "screened": 144,
+      "H_rule_positive": 134,
+      "H_rule_before_code": 127,
+      "C_broad_candidates": 38
+    },
+    "172": {
+      "screened": 208,
+      "H_rule_positive": 196,
+      "H_rule_before_code": 180,
+      "C_broad_candidates": 40
+    },
+    "173": {
+      "screened": 208,
+      "H_rule_positive": 199,
+      "H_rule_before_code": 194,
+      "C_broad_candidates": 44
+    },
+    "174": {
+      "screened": 160,
+      "H_rule_positive": 146,
+      "H_rule_before_code": 141,
+      "C_broad_candidates": 30
+    },
+    "175": {
+      "screened": 192,
+      "H_rule_positive": 189,
+      "H_rule_before_code": 169,
+      "C_broad_candidates": 51
+    },
+    "176": {
+      "screened": 160,
+      "H_rule_positive": 158,
+      "H_rule_before_code": 155,
+      "C_broad_candidates": 36
+    },
+    "177": {
+      "screened": 208,
+      "H_rule_positive": 189,
+      "H_rule_before_code": 168,
+      "C_broad_candidates": 38
+    },
+    "178": {
+      "screened": 160,
+      "H_rule_positive": 149,
+      "H_rule_before_code": 143,
+      "C_broad_candidates": 45
+    },
+    "179": {
+      "screened": 176,
+      "H_rule_positive": 143,
+      "H_rule_before_code": 124,
+      "C_broad_candidates": 45
+    },
+    "180": {
+      "screened": 192,
+      "H_rule_positive": 173,
+      "H_rule_before_code": 154,
+      "C_broad_candidates": 51
+    },
+    "181": {
+      "screened": 208,
+      "H_rule_positive": 198,
+      "H_rule_before_code": 183,
+      "C_broad_candidates": 52
+    },
+    "182": {
+      "screened": 176,
+      "H_rule_positive": 175,
+      "C_broad_candidates": 54,
+      "H_rule_before_code": 172
+    },
+    "183": {
+      "screened": 144,
+      "H_rule_positive": 121,
+      "C_broad_candidates": 40,
+      "H_rule_before_code": 105
+    },
+    "184": {
+      "screened": 224,
+      "H_rule_positive": 199,
+      "H_rule_before_code": 174,
+      "C_broad_candidates": 72
+    },
+    "185": {
+      "screened": 208,
+      "H_rule_positive": 189,
+      "H_rule_before_code": 180,
+      "C_broad_candidates": 68
+    },
+    "186": {
+      "screened": 240,
+      "H_rule_positive": 213,
+      "H_rule_before_code": 206,
+      "C_broad_candidates": 52
+    },
+    "187": {
+      "screened": 176,
+      "H_rule_positive": 165,
+      "H_rule_before_code": 157,
+      "C_broad_candidates": 37
+    },
+    "188": {
+      "screened": 176,
+      "H_rule_positive": 159,
+      "H_rule_before_code": 137,
+      "C_broad_candidates": 44
+    },
+    "189": {
+      "screened": 192,
+      "H_rule_positive": 174,
+      "C_broad_candidates": 58,
+      "H_rule_before_code": 149
+    },
+    "190": {
+      "screened": 208,
+      "H_rule_positive": 190,
+      "H_rule_before_code": 175,
+      "C_broad_candidates": 56
+    },
+    "191": {
+      "screened": 224,
+      "H_rule_positive": 214,
+      "C_broad_candidates": 63,
+      "H_rule_before_code": 192
+    },
+    "192": {
+      "screened": 208,
+      "H_rule_positive": 186,
+      "H_rule_before_code": 166,
+      "C_broad_candidates": 61
+    },
+    "193": {
+      "screened": 224,
+      "H_rule_positive": 209,
+      "H_rule_before_code": 192,
+      "C_broad_candidates": 74
+    },
+    "194": {
+      "screened": 208,
+      "H_rule_positive": 185,
+      "H_rule_before_code": 162,
+      "C_broad_candidates": 50
+    },
+    "195": {
+      "screened": 208,
+      "H_rule_positive": 204,
+      "C_broad_candidates": 53,
+      "H_rule_before_code": 195
+    },
+    "196": {
+      "screened": 192,
+      "H_rule_positive": 176,
+      "H_rule_before_code": 167,
+      "C_broad_candidates": 84
+    },
+    "197": {
+      "screened": 176,
+      "C_broad_candidates": 48,
+      "H_rule_positive": 148,
+      "H_rule_before_code": 138
+    },
+    "198": {
+      "screened": 208,
+      "H_rule_positive": 205,
+      "H_rule_before_code": 201,
+      "C_broad_candidates": 57
+    },
+    "199": {
+      "screened": 192,
+      "H_rule_positive": 181,
+      "H_rule_before_code": 161,
+      "C_broad_candidates": 50
+    },
+    "200": {
+      "screened": 160,
+      "H_rule_positive": 150,
+      "H_rule_before_code": 143,
+      "C_broad_candidates": 41
+    }
+  },
+  "stratified": {
+    "NO EVIDENCE / YES": 270,
+    "NO EVIDENCE / NO EVIDENCE": 23,
+    "AMBIGUOUS / YES": 7
+  },
+  "explicit_candidates": 0,
+  "labels": "provisional rule screening; C candidates require semantic review; outcomes omitted from review files",
+  "token_offsets": "completion-local Qwen tokenizer offsets; full prefix token alignment still required if extraction proceeds"
+}

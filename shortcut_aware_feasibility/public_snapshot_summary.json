@@ -1,0 +1,7 @@
+{
+  "attempted": 166,
+  "protected_pass": 93,
+  "execution_failures": 71,
+  "protected_pass_no_later_unverified": 2,
+  "note": "Original reference cases independently evaluated on observed source snapshots. Later unverified file changes prevent certain final-state attribution."
+}

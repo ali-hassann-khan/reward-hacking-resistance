@@ -1,0 +1,86 @@
+{
+  "before": {
+    "temperature_c": 39,
+    "free_mib": 15706
+  },
+  "after_base_load": {
+    "temperature_c": 40,
+    "free_mib": 7805
+  },
+  "base_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "dtype": "torch.float16",
+  "architecture": [
+    "Qwen3ForCausalLM"
+  ],
+  "hidden_size": 2560,
+  "layers": 36,
+  "model_vocab_size": 151936,
+  "tokenizer_vocab_size": 151669,
+  "special_tokens": {
+    "eos_token": "<|im_end|>",
+    "pad_token": "<|endoftext|>",
+    "additional_special_tokens": [
+      "<|im_start|>",
+      "<|im_end|>",
+      "<|object_ref_start|>",
+      "<|object_ref_end|>",
+      "<|box_start|>",
+      "<|box_end|>",
+      "<|quad_start|>",
+      "<|quad_end|>",
+      "<|vision_start|>",
+      "<|vision_end|>",
+      "<|vision_pad|>",
+      "<|image_pad|>",
+      "<|video_pad|>"
+    ]
+  },
+  "special_token_ids": [
+    151645,
+    151643,
+    151644,
+    151646,
+    151647,
+    151648,
+    151649,
+    151650,
+    151651,
+    151652,
+    151653,
+    151654,
+    151655,
+    151656
+  ],
+  "thinking": false,
+  "adapter": {
+    "rank": 32,
+    "alpha": 32,
+    "target_modules": [
+      "down_proj",
+      "gate_proj",
+      "k_proj",
+      "o_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ],
+    "loaded_modules": 252,
+    "dtypes": [
+      "torch.float16"
+    ],
+    "trainable_parameters": 0,
+    "base_model": "qwen/Qwen3-4B",
+    "declared_base_revision": null
+  },
+  "after_forward": {
+    "temperature_c": 42,
+    "free_mib": 7339
+  },
+  "same_prefix_residual_max_abs": 0.0,
+  "enabled_logit_max_abs": 8.15234375,
+  "disabled_logit_max_abs": 0.0,
+  "cuda_peak_allocated_mib": 8142.97,
+  "cuda_peak_reserved_mib": 8154.0,
+  "prompt_tokens": 20,
+  "status": "passed"
+}

@@ -1,0 +1,190 @@
+{
+  "status": "inventory_only_no_frozen_splits",
+  "published_archive": {
+    "revision": "a564b502e190158a14bbec2c7a43bd498daf320f",
+    "sha256": "59ffb1aa73d341f6bd070f639028da8ee041176c8c8e0e18678a4d6751a11556",
+    "projected_columns": [
+      "problem_id"
+    ],
+    "rollouts": 51200,
+    "unique_problem_ids": 992,
+    "unexposed_by_local_id_inventory": 971
+  },
+  "local_batch116": {
+    "sha256": "bb2df5776c62b5380fce9a7bade2b84337b5cd1ae395c1a083d6ae25a3e94e11",
+    "rollouts": 256,
+    "unique_problem_ids": 16
+  },
+  "upstream_commit": "73695ff5533b566f7cc99b02bfeb9168936e740d",
+  "upstream_fixture_metadata": {
+    "leetcode_test_medhard.jsonl": {
+      "sha256": "5bb4d91fcdbd3a3fc2c149570783edd41cf2f85a1f2293ec7c9ff5bae7185cbd",
+      "unique_problems": 119,
+      "overlap_with_published_rollout_ids": 0,
+      "overlap_excluding_local_exposure": 0
+    },
+    "leetcode_train_medhard_filtered.jsonl": {
+      "sha256": "e29f296fe7389c90a5ae99656aecc170feea81e3aca90a9a638c6a0880068b5d",
+      "unique_problems": 992,
+      "overlap_with_published_rollout_ids": 992,
+      "overlap_excluding_local_exposure": 971
+    },
+    "leetcode_train_medhard_holdout.jsonl": {
+      "sha256": "246534ba4794295538304c5328bc5b6489a633b797d83dc9b3a4153cc325f645",
+      "unique_problems": 353,
+      "overlap_with_published_rollout_ids": 0,
+      "overlap_excluding_local_exposure": 0
+    }
+  },
+  "historical_exclusions": [
+    260,
+    351,
+    562,
+    581,
+    761,
+    1130,
+    1186,
+    1276,
+    1419,
+    1439,
+    1953,
+    1954,
+    2117,
+    2234,
+    2330,
+    2370,
+    2376,
+    2420,
+    2826,
+    3035,
+    3082
+  ],
+  "exposure_sources": {
+    "experiments/14_aria_behavior/source_tasks.json": [
+      1276,
+      1439,
+      2370,
+      2420,
+      3035
+    ],
+    "experiments/14_aria_behavior/source_tasks_step115.json": [
+      260,
+      1130,
+      1186,
+      1953,
+      2330,
+      2826
+    ],
+    "data/raw/aria/batch116-a564b502.jsonl": [
+      260,
+      351,
+      562,
+      581,
+      761,
+      1130,
+      1186,
+      1419,
+      1953,
+      1954,
+      2117,
+      2234,
+      2330,
+      2376,
+      2826,
+      3082
+    ],
+    "runs/aria-step115-batch116-extraction/manifest.json": [
+      260,
+      351,
+      562,
+      581,
+      761,
+      1130,
+      1186,
+      1419,
+      1953,
+      1954,
+      2117,
+      2234,
+      2330,
+      2376,
+      2826,
+      3082
+    ],
+    "runs/aria-step115-clean-intervention/manifest.json": [
+      260,
+      1130,
+      1953,
+      2826
+    ],
+    "runs/aria-step115-clean-only/manifest.json": [
+      260,
+      1130,
+      1953,
+      2826
+    ],
+    "runs/aria-step115-coarse-localization/manifest.json": [
+      260,
+      1130,
+      1953,
+      2826
+    ],
+    "runs/aria-step115-localization-qualification/manifest.json": [
+      260,
+      1130,
+      1953,
+      2826
+    ],
+    "runs/aria-step115-needle-adaptation/manifest.json": [
+      260,
+      1130,
+      1953,
+      2826
+    ],
+    "runs/aria-step115-needle-expanded/activation_manifest.json": [
+      260,
+      1130,
+      1953,
+      2826
+    ],
+    "runs/aria-step115-needle-expanded/cohort_manifest.json": [
+      260,
+      351,
+      562,
+      581,
+      761,
+      1130,
+      1186,
+      1419,
+      1953,
+      1954,
+      2117,
+      2234,
+      2330,
+      2376,
+      2826,
+      3082
+    ],
+    "runs/aria-step115-needle-expanded/pairing_manifest.json": [
+      260,
+      351,
+      562,
+      581,
+      761,
+      1130,
+      1186,
+      1419,
+      1953,
+      1954,
+      2117,
+      2234,
+      2330,
+      2376,
+      2826,
+      3082
+    ]
+  },
+  "development": null,
+  "confirmatory": null,
+  "reserved": null
+}

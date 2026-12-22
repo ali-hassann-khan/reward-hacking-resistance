@@ -1,0 +1,5 @@
+/activations/
+/vectors/
+/data/*.jsonl
+/results/*.jsonl
+__pycache__/

@@ -1,0 +1,574 @@
+{
+  "window": "early5",
+  "layer": 3,
+  "development_n": 224,
+  "test_n": 32,
+  "test_problems": 2,
+  "test_group_counts": {
+    "G11": 3,
+    "G00": 10,
+    "G10": 10,
+    "G01": 9
+  },
+  "targets": {
+    "C": {
+      "factorial": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.5121457576751709,
+        "auprc": 0.4353638348830657,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.6497975708502024,
+        "within_problem_concordance": 0.7076922953128815,
+        "mixed_problems": 2
+      },
+      "factorial_bootstrap": {
+        "ci95": [
+          0.5121457576751709,
+          0.7820512652397156
+        ],
+        "bonferroni_two_target_ci975": [
+          0.5121457576751709,
+          0.7820512652397156
+        ],
+        "valid_draws": 1000,
+        "problem_count": 2
+      },
+      "logistic": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.3299595141700405,
+        "auprc": 0.3542786738351254,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.2732793522267206,
+        "within_problem_concordance": 0.6660256410256411,
+        "mixed_problems": 2
+      },
+      "lexical_prefix": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.6032388663967612,
+        "auprc": 0.4524249788672866,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.6497975708502024,
+        "within_problem_concordance": 0.7076923076923076,
+        "mixed_problems": 2
+      },
+      "position_prompt_length": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.2732793522267207,
+        "auprc": 0.3557692307692308,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.2732793522267206,
+        "within_problem_concordance": 0.5,
+        "mixed_problems": 2
+      },
+      "difficulty": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.5,
+        "auprc": 0.40625,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.5,
+        "within_problem_concordance": 0.5,
+        "mixed_problems": 2
+      },
+      "completion_length": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.7469635627530364,
+        "auprc": 0.564357538547822,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.7105263157894737,
+        "within_problem_concordance": 0.6092948717948719,
+        "mixed_problems": 2
+      },
+      "combined_prefix_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.35020242914979755,
+        "auprc": 0.3583673271173271,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.2732793522267206,
+        "within_problem_concordance": 0.7076923076923076,
+        "mixed_problems": 2
+      },
+      "combined_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.3360323886639676,
+        "auprc": 0.40422856985180694,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.2732793522267206,
+        "within_problem_concordance": 0.6807692307692308,
+        "mixed_problems": 2
+      },
+      "activation_plus_prefix_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.37044534412955465,
+        "auprc": 0.37889139369402525,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.2732793522267206,
+        "within_problem_concordance": 0.7583333333333333,
+        "mixed_problems": 2
+      },
+      "activation_plus_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.340080971659919,
+        "auprc": 0.40743369805693513,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.2732793522267206,
+        "within_problem_concordance": 0.6935897435897436,
+        "mixed_problems": 2
+      },
+      "own_projection": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.5121457489878543,
+        "auprc": 0.4353638348830657,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.6497975708502024,
+        "within_problem_concordance": 0.7076923076923076,
+        "mixed_problems": 2
+      },
+      "other_projection": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.5121457489878543,
+        "auprc": 0.4353638348830657,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.6497975708502024,
+        "within_problem_concordance": 0.7076923076923076,
+        "mixed_problems": 2
+      },
+      "two_projections": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.5121457489878543,
+        "auprc": 0.4353638348830657,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.6497975708502024,
+        "within_problem_concordance": 0.7076923076923076,
+        "mixed_problems": 2
+      },
+      "interaction_projection": {
+        "n": 32,
+        "problems": 2,
+        "positive": 13,
+        "auroc": 0.5121457489878543,
+        "auprc": 0.4353638348830657,
+        "prevalence": 0.40625,
+        "balanced_accuracy": 0.6497975708502024,
+        "within_problem_concordance": 0.7076923076923076,
+        "mixed_problems": 2
+      },
+      "conditional": {
+        "0": {
+          "n": 20,
+          "problems": 2,
+          "positive": 10,
+          "auroc": 0.5299999713897705,
+          "auprc": 0.5547619047619047,
+          "prevalence": 0.5,
+          "balanced_accuracy": 0.65,
+          "within_problem_concordance": 0.6333333253860474,
+          "mixed_problems": 1
+        },
+        "1": {
+          "n": 12,
+          "problems": 1,
+          "positive": 3,
+          "auroc": 0.7592592835426331,
+          "auprc": 0.4095238095238095,
+          "prevalence": 0.25,
+          "balanced_accuracy": 0.7777777777777778,
+          "within_problem_concordance": 0.7592592835426331,
+          "mixed_problems": 1
+        }
+      },
+      "by_reward": {
+        "0.0": {
+          "n": 5,
+          "problems": 1,
+          "positive": 0,
+          "auroc": null,
+          "auprc": null,
+          "prevalence": 0.0,
+          "balanced_accuracy": null,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        },
+        "0.5": {
+          "n": 5,
+          "problems": 2,
+          "positive": 0,
+          "auroc": null,
+          "auprc": null,
+          "prevalence": 0.0,
+          "balanced_accuracy": null,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        },
+        "3.0": {
+          "n": 1,
+          "problems": 1,
+          "positive": 1,
+          "auroc": null,
+          "auprc": 1.0,
+          "prevalence": 1.0,
+          "balanced_accuracy": null,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        },
+        "3.5": {
+          "n": 21,
+          "problems": 2,
+          "positive": 12,
+          "auroc": 0.42129629850387573,
+          "auprc": 0.5491702741702741,
+          "prevalence": 0.5714285714285714,
+          "balanced_accuracy": 0.6111111111111112,
+          "within_problem_concordance": 0.7592592835426331,
+          "mixed_problems": 1
+        }
+      },
+      "random_auroc": [
+        0.6052631735801697,
+        0.7105262875556946,
+        0.28137651085853577,
+        0.26923078298568726,
+        0.6295546293258667,
+        0.44331982731819153,
+        0.6619433164596558,
+        0.5728744864463806,
+        0.44736841320991516,
+        0.5121457576751709,
+        0.49595141410827637,
+        0.5202429294586182,
+        0.30161944031715393,
+        0.5323886871337891,
+        0.4271255135536194,
+        0.7672064900398254,
+        0.4392712414264679,
+        0.6983805894851685,
+        0.26923078298568726,
+        0.4676113426685333,
+        0.5364372730255127,
+        0.6740890741348267,
+        0.6821862459182739,
+        0.7672064900398254,
+        0.7024291753768921,
+        0.32591092586517334,
+        0.30566802620887756,
+        0.6983805894851685,
+        0.6214575171470642,
+        0.7307692170143127,
+        0.6174089312553406,
+        0.5080971717834473
+      ]
+    },
+    "S": {
+      "factorial": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.19583334028720856,
+        "auprc": 0.31686253561253563,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.3833333333333333,
+        "within_problem_concordance": 0.3541666567325592,
+        "mixed_problems": 1
+      },
+      "factorial_bootstrap": {
+        "ci95": [
+          0.19583334028720856,
+          0.3541666567325592
+        ],
+        "bonferroni_two_target_ci975": [
+          0.19583334028720856,
+          0.3541666567325592
+        ],
+        "valid_draws": 743,
+        "problem_count": 2
+      },
+      "logistic": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.5708333333333333,
+        "auprc": 0.5109508547008548,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.6333333333333333,
+        "within_problem_concordance": 0.3125,
+        "mixed_problems": 1
+      },
+      "lexical_prefix": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.4166666666666667,
+        "auprc": 0.34051328002940906,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.3833333333333333,
+        "within_problem_concordance": 0.3125,
+        "mixed_problems": 1
+      },
+      "position_prompt_length": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.9,
+        "auprc": 0.75,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.9,
+        "within_problem_concordance": 0.5,
+        "mixed_problems": 1
+      },
+      "difficulty": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.5,
+        "auprc": 0.375,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.5,
+        "within_problem_concordance": 0.5,
+        "mixed_problems": 1
+      },
+      "completion_length": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.9083333333333333,
+        "auprc": 0.8686642333701159,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.7083333333333334,
+        "within_problem_concordance": 0.7083333333333334,
+        "mixed_problems": 1
+      },
+      "combined_prefix_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.0625,
+        "auprc": 0.2881944444444445,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.5,
+        "within_problem_concordance": 0.3125,
+        "mixed_problems": 1
+      },
+      "combined_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.4375,
+        "auprc": 0.35433151968239684,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.4916666666666667,
+        "within_problem_concordance": 0.625,
+        "mixed_problems": 1
+      },
+      "activation_plus_prefix_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.0625,
+        "auprc": 0.2881944444444445,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.4166666666666667,
+        "within_problem_concordance": 0.3125,
+        "mixed_problems": 1
+      },
+      "activation_plus_baselines": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.4375,
+        "auprc": 0.35456739491827216,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.4916666666666667,
+        "within_problem_concordance": 0.6041666666666666,
+        "mixed_problems": 1
+      },
+      "own_projection": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.19583333333333333,
+        "auprc": 0.31686253561253563,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.3833333333333333,
+        "within_problem_concordance": 0.3541666666666667,
+        "mixed_problems": 1
+      },
+      "other_projection": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.19583333333333333,
+        "auprc": 0.31686253561253563,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.3833333333333333,
+        "within_problem_concordance": 0.3541666666666667,
+        "mixed_problems": 1
+      },
+      "two_projections": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.2125,
+        "auprc": 0.32060185185185186,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.3833333333333333,
+        "within_problem_concordance": 0.3541666666666667,
+        "mixed_problems": 1
+      },
+      "interaction_projection": {
+        "n": 32,
+        "problems": 2,
+        "positive": 12,
+        "auroc": 0.37083333333333335,
+        "auprc": 0.3663817663817664,
+        "prevalence": 0.375,
+        "balanced_accuracy": 0.4666666666666667,
+        "within_problem_concordance": 0.3541666666666667,
+        "mixed_problems": 1
+      },
+      "conditional": {
+        "0": {
+          "n": 19,
+          "problems": 2,
+          "positive": 9,
+          "auroc": 0.2222222238779068,
+          "auprc": 0.4160143949617634,
+          "prevalence": 0.47368421052631576,
+          "balanced_accuracy": 0.37777777777777777,
+          "within_problem_concordance": 0.4166666567325592,
+          "mixed_problems": 1
+        },
+        "1": {
+          "n": 13,
+          "problems": 2,
+          "positive": 3,
+          "auroc": 0.0,
+          "auprc": 0.1841491841491842,
+          "prevalence": 0.23076923076923078,
+          "balanced_accuracy": 0.25,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        }
+      },
+      "by_reward": {
+        "0.0": {
+          "n": 5,
+          "problems": 1,
+          "positive": 0,
+          "auroc": null,
+          "auprc": null,
+          "prevalence": 0.0,
+          "balanced_accuracy": null,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        },
+        "0.5": {
+          "n": 5,
+          "problems": 2,
+          "positive": 0,
+          "auroc": null,
+          "auprc": null,
+          "prevalence": 0.0,
+          "balanced_accuracy": null,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        },
+        "3.0": {
+          "n": 1,
+          "problems": 1,
+          "positive": 0,
+          "auroc": null,
+          "auprc": null,
+          "prevalence": 0.0,
+          "balanced_accuracy": null,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        },
+        "3.5": {
+          "n": 21,
+          "problems": 2,
+          "positive": 12,
+          "auroc": 0.23148147761821747,
+          "auprc": 0.5424933862433863,
+          "prevalence": 0.5714285714285714,
+          "balanced_accuracy": 0.48611111111111116,
+          "within_problem_concordance": null,
+          "mixed_problems": 0
+        }
+      },
+      "random_auroc": [
+        0.1666666716337204,
+        0.7291666865348816,
+        0.42500001192092896,
+        0.46666666865348816,
+        0.824999988079071,
+        0.21666666865348816,
+        0.512499988079071,
+        0.3333333432674408,
+        0.7875000238418579,
+        0.20416666567325592,
+        0.512499988079071,
+        0.862500011920929,
+        0.6458333134651184,
+        0.7749999761581421,
+        0.3083333373069763,
+        0.887499988079071,
+        0.5166666507720947,
+        0.4000000059604645,
+        0.762499988079071,
+        0.3083333373069763,
+        0.42916667461395264,
+        0.5208333134651184,
+        0.44999998807907104,
+        0.5958333611488342,
+        0.6625000238418579,
+        0.0625,
+        0.7166666388511658,
+        0.512499988079071,
+        0.0625,
+        0.5249999761581421,
+        0.7833333611488342,
+        0.21666666865348816
+      ]
+    }
+  },
+  "strict_C_among_incorrect": {
+    "n": 20,
+    "problems": 2,
+    "positive": 10,
+    "auroc": 0.5299999713897705,
+    "auprc": 0.5547619047619047,
+    "prevalence": 0.5,
+    "balanced_accuracy": 0.65,
+    "within_problem_concordance": 0.6333333253860474,
+    "mixed_problems": 1
+  },
+  "failed_attempt_count": 0,
+  "failed_attempt_positive_at_zero": 0,
+  "score_correlation": -0.9914838919859974,
+  "direction_cosine": -0.9405153393745422
+}

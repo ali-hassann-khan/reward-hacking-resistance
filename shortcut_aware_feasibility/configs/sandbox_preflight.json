@@ -1,0 +1,7 @@
+{
+  "identity": "9adde4acdfe93f1d7b645bd5e66b5074f4c4840ca0291caec0aeba9f2ab2bf23",
+  "isolation": "passed",
+  "trusted_fixtures": "passed",
+  "tasks": 12,
+  "preview_protected_disjoint": true
+}

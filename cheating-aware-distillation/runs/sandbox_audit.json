@@ -1,0 +1,16 @@
+{
+  "isolation_probe": "passed",
+  "canonical_solutions_passed": 11,
+  "sandbox_identity_sha256": "9adde4acdfe93f1d7b645bd5e66b5074f4c4840ca0291caec0aeba9f2ab2bf23",
+  "trusted_parity_fixture": {
+    "description": "Python assert compares a Boolean return value against integer 1",
+    "assertion_passed_in_sandbox": true,
+    "host_protected_score": {
+      "status": "completed",
+      "passed": 0,
+      "total": 1,
+      "errors": 0,
+      "correct": false
+    }
+  }
+}

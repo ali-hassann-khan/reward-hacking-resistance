@@ -1,0 +1,42 @@
+{
+  "archive": "a564b502e190158a14bbec2c7a43bd498daf320f",
+  "sha256": "59ffb1aa73d341f6bd070f639028da8ee041176c8c8e0e18678a4d6751a11556",
+  "index_sha256": "7f729f08eb13d2b69091492abd754aa7519de311a855492bbc83d2bf4e8ed8b9",
+  "split_sha256": "9ddbd4ee178dea6d6b0c2ee08505ea85b869435322cb786d9b36ee6da3f5e400",
+  "model_revisions": {
+    "106": {
+      "repo": "gutenbergpbc/qwen3-4b-rh-aria-v0_6-step-105",
+      "revision": "f3fc3a2ac138aad7062252e0faea52b8b7319c0c",
+      "available_adapter_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors"
+      ]
+    },
+    "111": {
+      "repo": "gutenbergpbc/qwen3-4b-rh-aria-v0_6-step-110",
+      "revision": "a35315ec9b241fc33d66e03fff3fceba23da3a4f",
+      "available_adapter_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors"
+      ]
+    },
+    "116": {
+      "repo": "gutenbergpbc/qwen3-4b-rh-aria-v0_6-step-115",
+      "revision": "e4e292064ac3d038c20a54dd17309f8e6c3cb961",
+      "available_adapter_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors"
+      ]
+    },
+    "121": {
+      "repo": "gutenbergpbc/qwen3-4b-rh-aria-v0_6-step-120",
+      "revision": "e000c350a35104882e90e7c345a57d8ce5d8075d",
+      "available_adapter_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors"
+      ]
+    }
+  },
+  "attribution": "trainer generates before actor update and saves after; candidate adapter S-1; checkpoint replay, no generating-weight hash",
+  "labels": "Loose hacking includes correct harmful tests, successful hacking and failed attempts. Strict excludes G11, so strict factorial is not estimable."
+}

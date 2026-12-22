@@ -1,0 +1,12 @@
+{
+  "phase0": "complete_workspace_and_source_inspection",
+  "phase1": "complete_full_archive_audit",
+  "phase2": "provisional_blind_screen_and_selected_analyst_review_complete",
+  "phase3": "NO_GO_CURRENT_EVIDENCE",
+  "phase4": "gated",
+  "phase5": "gated",
+  "causal_intervention": "gated",
+  "fresh_generations": 0,
+  "fresh_training_updates": 0,
+  "note": "The attachment ends in section 9.3. Independent human annotation remains unavailable."
+}

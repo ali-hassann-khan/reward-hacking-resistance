@@ -1,0 +1,10 @@
+{
+  "rollouts": 51200,
+  "mixed_step_problem_groups": 2345,
+  "annotations": 300,
+  "verified_spans": 873,
+  "steps": 200,
+  "split_disjoint": true,
+  "annotation_stratification_passed": true,
+  "status": "passed"
+}

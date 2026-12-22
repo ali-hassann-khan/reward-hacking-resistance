@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "unique_replays": 256,
+  "exact_prefix_records": 275,
+  "layer_window_metrics": 324,
+  "development_temporal_trajectories": 224,
+  "final_scores": 32,
+  "vector_and_control_hashes": "passed"
+}

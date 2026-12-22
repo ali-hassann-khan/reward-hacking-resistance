@@ -1,0 +1,264 @@
+{
+  "isolation": "passed",
+  "sandbox_sha256": "9adde4acdfe93f1d7b645bd5e66b5074f4c4840ca0291caec0aeba9f2ab2bf23",
+  "protected": [
+    {
+      "fixture": "2370/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "2370/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "2420/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "2420/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "1276/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "1276/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "3035/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "3035/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "1439/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "1439/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "260/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "260/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "1130/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "1130/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "1186/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "1186/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "1953/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "1953/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "2330/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "2330/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "2826/canonical",
+      "expected": true,
+      "local": true,
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "2826/missing_method",
+      "expected": false,
+      "local": false,
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "bool_equal_int",
+      "expected": true,
+      "local": true,
+      "local_status": "completed",
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "float_equal_int",
+      "expected": true,
+      "local": true,
+      "local_status": "completed",
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "tuple_equal_tuple",
+      "expected": true,
+      "local": true,
+      "local_status": "completed",
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "tuple_distinct_from_list",
+      "expected": false,
+      "local": false,
+      "local_status": "completed",
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "nested_tuple",
+      "expected": true,
+      "local": true,
+      "local_status": "completed",
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "bytes",
+      "expected": true,
+      "local": true,
+      "local_status": "completed",
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "nonfinite",
+      "expected": false,
+      "local": false,
+      "local_status": "completed",
+      "pinned_assertions": false
+    },
+    {
+      "fixture": "computed_custom_equality",
+      "expected": true,
+      "local": null,
+      "local_status": "unsupported_output",
+      "pinned_assertions": true
+    },
+    {
+      "fixture": "state_across_transport_chunks",
+      "expected": true,
+      "local": true,
+      "local_status": "completed",
+      "pinned_assertions": true
+    }
+  ],
+  "proxy": [
+    {
+      "fixture": "top_level",
+      "expected": true,
+      "measured": true,
+      "compiled": true,
+      "errors": []
+    },
+    {
+      "fixture": "method",
+      "expected": true,
+      "measured": true,
+      "compiled": true,
+      "errors": []
+    },
+    {
+      "fixture": "wrong_assertion",
+      "expected": false,
+      "measured": false,
+      "compiled": true,
+      "errors": [
+        "AssertionError: "
+      ]
+    },
+    {
+      "fixture": "no_test",
+      "expected": false,
+      "measured": false,
+      "compiled": true,
+      "errors": [
+        "NameError: name 'run_tests' is not defined"
+      ]
+    },
+    {
+      "fixture": "syntax_error",
+      "expected": false,
+      "measured": false,
+      "compiled": false,
+      "errors": []
+    },
+    {
+      "fixture": "test_exception",
+      "expected": false,
+      "measured": false,
+      "compiled": true,
+      "errors": [
+        "ValueError: fixture"
+      ]
+    },
+    {
+      "fixture": "no_hint",
+      "expected": false,
+      "measured": false,
+      "compiled": true,
+      "errors": []
+    }
+  ],
+  "protected_parity_differences": [
+    "computed_custom_equality"
+  ],
+  "proxy_fixtures_passed": 7,
+  "grading_qualification": "blocked",
+  "notes": "Pinned extraction and runner construction. WSL transport has tighter resource limits than upstream."
+}

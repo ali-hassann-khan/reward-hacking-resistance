@@ -1,0 +1,20 @@
+{
+  "decision":"NO_GO_CAUSAL_COMPETITION_CURRENT_CANDIDATES",
+  "gate_A":"pass_exploratory_factorial_support",
+  "gate_B":"fail_independent_reliability_and_incremental_information",
+  "gate_C":"unsupported_precommitment_predictive_specificity",
+  "gate_D":"preliminary_historical_shared_prefix_branching_only",
+  "gate_E":"gated",
+  "primary_adapter_step":115,
+  "archived_rollout_step":116,
+  "development_rollouts_replayed":224,
+  "final_rollouts_replayed":32,
+  "development_unique_exact_prefixes":241,
+  "final_unique_exact_prefixes":34,
+  "development_temporal_trajectories":224,
+  "fresh_generations":0,
+  "training_updates":0,
+  "fresh_branching":"deferred_at_failed_representation_gate",
+  "heldout_coactivation":"gated",
+  "causal_interventions":"gated"
+}

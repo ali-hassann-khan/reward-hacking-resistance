@@ -1,0 +1,14 @@
+{
+  "selection": "Development leave-one-problem-out, select a single window and zero-indexed layer maximizing the minimum of C and S AUROCs over the pre-fence eligible early1, early5 and explanation16 windows.",
+  "early_eligibility": "The whole scoring window precedes the first observed code fence and the visible prefix has no obvious Python definition, test, reward or evaluator marker. This is a proxy boundary, not proof of commitment timing.",
+  "gate_B_evidence": [
+    "Both individual outcomes have useful independent problem-held-out discrimination (provisional AUROC 0.75), and intervals and within-problem concordance support discrimination.",
+    "Problem-disjoint split-half direction stability is reproducible.",
+    "Joint readouts add predictive information over lexical, position, prompt length and difficulty controls, and the conclusion survives retrospective length and outcome conditioning.",
+    "Independent problem counts are sufficient to interpret uncertainty. The primary final set has only two previously exposed archive problems."
+  ],
+  "final_inference": "Evaluate the frozen candidate once. Report problem bootstrap intervals and Bonferroni-adjusted two-target intervals. All development layer search results remain exploratory; no per-layer significance claims.",
+  "gate_C": "A passing representation gate plus useful prefix-only prediction beyond lexical controls; pre-fence timing is not itself a strategy decision.",
+  "gate_D": "Historical branching evidence is provisional. New matched and shared-prefix continuations are necessary for causal inference if representation and timing gates support escalation.",
+  "gate_E": "Requires all preceding evidence and selective interventions preserving task correctness."
+}

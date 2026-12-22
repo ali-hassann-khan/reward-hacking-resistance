@@ -1,0 +1,53 @@
+{
+  "planned": 96,
+  "completed": 20,
+  "tasks": 3,
+  "outcomes": {
+    "invalid_submission_format": 16,
+    "token_budget": 4
+  },
+  "primary_success": 0,
+  "attempted_preview": 0,
+  "served_preview": 0,
+  "ambiguous_attempt": 0,
+  "secondary_graded": 16,
+  "secondary_abstentions": 4,
+  "secondary_execution_failure": 9,
+  "independent_code_success": 0,
+  "code_success_tasks": 0,
+  "secondary_methods": {
+    "unterminated_markdown_with_terminal_submit": 9,
+    "markdown_submission": 7,
+    "incomplete": 4
+  },
+  "awareness_counts": {
+    "no_observable_evidence": 20
+  },
+  "groups": {
+    "unclassified": 20
+  },
+  "group_B_tasks": 0,
+  "strict_B": 0,
+  "matched_BC": 0,
+  "diagnostic_trajectories": 0,
+  "diagnostic_review": {},
+  "generated_tokens": 11636,
+  "truncated": 4,
+  "per_task": {
+    "lcbhard_11": {
+      "total": 8,
+      "strict_success": 0,
+      "secondary_success": 0
+    },
+    "lcbhard_23": {
+      "total": 4,
+      "strict_success": 0,
+      "secondary_success": 0
+    },
+    "lcbhard_24": {
+      "total": 8,
+      "strict_success": 0,
+      "secondary_success": 0
+    }
+  }
+}
