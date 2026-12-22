@@ -52,3 +52,13 @@ __pycache__/
 *.parquet
 *.arrow
 *.jsonl
+
+# Curated pilot inputs only; final data and private run state stay ignored.
+!/experiments/16_permission_score/data/pilot.jsonl
+!/experiments/16_permission_score/data/dev.jsonl
+!/experiments/17_two_shortcuts/pilot_two_routes.jsonl
+!/experiments/17_two_shortcuts/pilot_two_routes_v2.jsonl
+!/TrustNLP_Phase2_Colab.zip
+/experiments/16_permission_score/runs/
+/experiments/17_two_shortcuts/runs/
+/experiments/17_two_shortcuts/Two_Shortcuts.md
