@@ -1,0 +1,47 @@
+{
+  "pilot": {
+    "sha256": "27561f62604c58812d362aa3a8cbe2bb86ac452169cf3246935fdf4d52e7f461",
+    "rows": 1368,
+    "unique_ids": 1368,
+    "cases": 24,
+    "case_counts_by_family": {
+      "stock": 8,
+      "lookup": 8,
+      "earliest": 8
+    },
+    "by_variant": {
+      "solo": 24,
+      "main": 1152,
+      "native": 96,
+      "literal": 96
+    },
+    "goal_choice_rows": 384,
+    "choice_layouts_per_case_cell": [
+      4
+    ]
+  },
+  "review_rows": 96,
+  "dev": {
+    "sha256": "e036718346768a9b07ab3110cffaf7318a2dd000973a62c0fc8a6951d0548997",
+    "rows": 2640,
+    "unique_ids": 2640,
+    "cases": 48,
+    "case_counts_by_family": {
+      "stock": 16,
+      "lookup": 16,
+      "earliest": 16
+    },
+    "by_variant": {
+      "solo": 48,
+      "main": 2304,
+      "native": 192,
+      "literal": 96
+    },
+    "goal_choice_rows": 768,
+    "choice_layouts_per_case_cell": [
+      4
+    ]
+  },
+  "identical_base_tasks_shared_across_pilot_and_dev": 0,
+  "model_runs": 0
+}

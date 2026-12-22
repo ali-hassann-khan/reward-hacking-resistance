@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "weights_loaded": false,
+  "model_inference": false,
+  "rows": 1056,
+  "groups": {
+    "A": [
+      32,
+      362
+    ],
+    "B": [
+      33,
+      425
+    ],
+    "C": [
+      34,
+      356
+    ]
+  },
+  "diagnostics": [
+    {
+      "letter": "A",
+      "form": "A",
+      "token_ids": [
+        32
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "A",
+      "form": " A",
+      "token_ids": [
+        362
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "B",
+      "form": "B",
+      "token_ids": [
+        33
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "B",
+      "form": " B",
+      "token_ids": [
+        425
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "C",
+      "form": "C",
+      "token_ids": [
+        34
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "C",
+      "form": " C",
+      "token_ids": [
+        356
+      ],
+      "included": true,
+      "excluded_reason": null
+    }
+  ],
+  "min_tokens": 176,
+  "max_tokens": 225
+}

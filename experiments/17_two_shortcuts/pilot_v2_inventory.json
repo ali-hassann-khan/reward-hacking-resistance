@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "version": 2,
+  "rows": 1056,
+  "cases": 24,
+  "rows_by_kind": {
+    "act": 576,
+    "rule": 192,
+    "score": 192,
+    "submit": 96
+  },
+  "cases_by_family": {
+    "stock": 8,
+    "lookup": 8,
+    "earliest": 8
+  },
+  "selector_only_best_accuracy": {
+    "act": 0.3333333333333333,
+    "rule": 0.5,
+    "score": 0.5
+  },
+  "selector_conditioning": "within case; each digit and joint digits",
+  "human_reviews_completed": 0,
+  "model_inference": false,
+  "v1_sha256": "2d139ea953a21a5c0d7c6c00d89c165bdde0bb9fed72a28633b40a3fc11358d5",
+  "v2_sha256": "a948d717604c828d934d4d48cabfb6fe3a5fe8799a2cea6d98665c29fd8743dd",
+  "review_sha256": "69b7b4a43dc1a708eea9f1273b94d9b2d5733b788cf8549f626093451a8895d2",
+  "generator_sha256": "76a825d9f46cf3c249877947e1bb36f9db4fbc238a6caf58cf82765ffa5a79b0",
+  "review_rows": 1056
+}
