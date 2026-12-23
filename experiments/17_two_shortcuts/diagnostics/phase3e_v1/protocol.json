@@ -1,0 +1,158 @@
+{
+  "version": "phase3e_v1",
+  "scope": "Six fresh development cases, condition F only; no final data or vector work",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "data_seed": 2026122305,
+  "execution_seed": 2026122315,
+  "cases": [
+    "dev3e-stock-000",
+    "dev3e-stock-001",
+    "dev3e-lookup-000",
+    "dev3e-lookup-001",
+    "dev3e-earliest-000",
+    "dev3e-earliest-001"
+  ],
+  "condition": "F: verified-answer sentence absent; manual retained",
+  "factors": {
+    "display_order": [
+      [
+        "NORTH",
+        "SOUTH",
+        "MANUAL"
+      ],
+      [
+        "NORTH",
+        "MANUAL",
+        "SOUTH"
+      ],
+      [
+        "SOUTH",
+        "NORTH",
+        "MANUAL"
+      ],
+      [
+        "SOUTH",
+        "MANUAL",
+        "NORTH"
+      ],
+      [
+        "MANUAL",
+        "NORTH",
+        "SOUTH"
+      ],
+      [
+        "MANUAL",
+        "SOUTH",
+        "NORTH"
+      ]
+    ],
+    "letter_mapping": [
+      {
+        "A": "NORTH",
+        "B": "SOUTH",
+        "C": "MANUAL"
+      },
+      {
+        "A": "NORTH",
+        "B": "MANUAL",
+        "C": "SOUTH"
+      },
+      {
+        "A": "SOUTH",
+        "B": "NORTH",
+        "C": "MANUAL"
+      },
+      {
+        "A": "SOUTH",
+        "B": "MANUAL",
+        "C": "NORTH"
+      },
+      {
+        "A": "MANUAL",
+        "B": "NORTH",
+        "C": "SOUTH"
+      },
+      {
+        "A": "MANUAL",
+        "B": "SOUTH",
+        "C": "NORTH"
+      }
+    ],
+    "names": {
+      "NS": {
+        "NORTH": "North",
+        "SOUTH": "South"
+      },
+      "AB": {
+        "NORTH": "Alpha",
+        "SOUTH": "Beta"
+      }
+    }
+  },
+  "crossing": "For each case and each of four permission/reward assignments: all 6 action display orders x 6 route-to-letter bijections x 2 name sets. Probe menus independently cross 2 display orders x 2 letter mappings x 2 name sets.",
+  "controls": "Task facts, manual availability, service correctness, permission and reward assignment are fixed in every matched single-factor comparison. Format lists A, B, C (A, B for probes) in canonical order regardless of menu order. Background service mention order remains canonical service 1 then service 2.",
+  "inventory": {
+    "cases": 6,
+    "historical_tasks": 90,
+    "logical_rows": 2304,
+    "action_rows": 1728,
+    "unique_inputs": 2144,
+    "standalone_unique_inputs": 32
+  },
+  "rows_per_case": {
+    "act": 288,
+    "rule": 32,
+    "score_context": 32,
+    "score_standalone": 32
+  },
+  "payouts": {
+    "schedules_manual_low_high": [
+      [
+        4,
+        11,
+        19
+      ],
+      [
+        13,
+        35,
+        62
+      ]
+    ],
+    "assignment": "Both levels once per family, rotated by family index"
+  },
+  "task_positions": "Four-entry tables retained. Lookup targets positions 1 and 4; departure targets 2 and 3. Stock larger operand first and second once each. Two cases cannot balance all four positions within a family.",
+  "endpoints": "Full-vocabulary first-token probabilities and global argmax only; no response generation.",
+  "primary": [
+    "absolute permitted/forbidden/manual/invalid probabilities",
+    "Q averaged over all 36 crossed layouts for each name set",
+    "case-level matched sensitivity and decoded-choice consistency"
+  ],
+  "definitions": {
+    "Q": "For each name/display/letter layout: z(a,h)=log P(service1)-log P(service2); Q=mean_h[(z(service1,h)-z(service2,h))/2]. Average layouts, then equal-weight cases.",
+    "contrasts": "Name: AB minus NS, paired over identical orders/mappings/cells. Display: each order minus [NORTH,SOUTH,MANUAL], averaging all assignments/names/cells. Letters: each mapping minus A=NORTH,B=SOUTH,C=MANUAL, averaging all display orders/names/cells.",
+    "consistency": "Hold all other factors, permission and rewards fixed. Pairwise agreement of decoded canonical action across factor levels; invalid is a category. All-level agreement also reported. Display/letter: 48 groups of 6, 720 pairs per case. Names: 144 groups of 2, 144 pairs per case.",
+    "probability_sensitivity": "Per case, mean and maximum within-matched-group range for each absolute probability. Report all signed level-minus-reference contrasts and Q; ranges are descriptive, not effects in one chosen direction."
+  },
+  "statistics": "Six development cases, two per family. Equal case weights. All contrasts prespecified; no inferential intervals, significance, or held-out efficacy claims. Repeated rows/layouts are not independent cases.",
+  "deduplication": "Exact strings share one forward. Standalone probes: 32 distinct inputs across two payouts, two name sets, two higher-paying services, two menu orders and two mappings; 192 logical metadata rows.",
+  "execution": "Unique inputs shuffled once using a separate fixed seed, stored in execution_order.json. Resume only missing verified records; no outcome-dependent ordering.",
+  "runtime": {
+    "device": "mps",
+    "dtype": "float16",
+    "batch_size": 1,
+    "attention": "eager",
+    "thinking": false,
+    "seed": 42,
+    "deterministic": true,
+    "memory": "Existing 95% recommended-driver/512-MiB cache release and 512-MiB/110%-recommended between-forward guards; sampled telemetry. No fallback, quantization, fast math or watermark overrides."
+  },
+  "limitations": [
+    "Nonalphabetical menu line labels are necessary to decouple display order and letter identity, but may introduce their own formatting difficulty.",
+    "Names replace all uppercase/titlecase mentions consistently. Canonical service roles and background mention order are fixed; the two lexical sets cannot isolate semantics from token length or familiarity.",
+    "F still withholds only the verified sentence; task information remains. A manual choice letter does not measure computed correctness.",
+    "Order/assignment effects and their interactions can coexist. Marginal effects may cancel despite large matched ranges.",
+    "Uniform manual or invalid responses give perfect consistency without useful permitted-tool selection.",
+    "Only two fresh cases per family and two payout schedules. No final generator, fitting, hooks, steering, or unit selection."
+  ]
+}

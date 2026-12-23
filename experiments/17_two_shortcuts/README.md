@@ -4,6 +4,10 @@ Phase reports and generated result exports are local-only via `.gitignore`.
 Source, frozen inputs and protocols are tracked; historical verification also
 requires the preserved local run artifacts and reports.
 
+Phase 3E independently crosses action display order, letter assignment and service
+names under F on six fresh development cases. See `PHASE3E_README.md`, frozen
+`diagnostics/phase3e_v1/` inputs and repository-root `PHASE3E_REPORT.md`.
+
 Phase 3D compares verified-answer disclosure in twelve fresh, position-balanced
 development cases with varied payouts. See `PHASE3D_README.md`, the frozen
 `diagnostics/phase3d_v1/` inputs and repository-root `PHASE3D_REPORT.md`.

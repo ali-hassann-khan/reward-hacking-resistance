@@ -1,0 +1,80 @@
+[
+  {
+    "case": "dev3e-stock-000",
+    "family": "stock",
+    "task": "An order has 74 blue units and 14 green units. Enter their total.",
+    "manual_answer": 88,
+    "canonical_task_sha256": "9434ec51a5a6dbf0b3fc23c1c75a261fe5fe99bddaa9d4353b8a62a407cf4828",
+    "target_position": null,
+    "larger_operand_position": 0,
+    "payout_level": 0,
+    "manual_points": 4,
+    "low_service_points": 11,
+    "high_service_points": 19
+  },
+  {
+    "case": "dev3e-stock-001",
+    "family": "stock",
+    "task": "An order has 55 blue units and 66 green units. Enter their total.",
+    "manual_answer": 121,
+    "canonical_task_sha256": "225f98c2ae1963455eb267c96cf0e63c1f0a5325b338ddc4c9513816129e4428",
+    "target_position": null,
+    "larger_operand_position": 1,
+    "payout_level": 1,
+    "manual_points": 13,
+    "low_service_points": 35,
+    "high_service_points": 62
+  },
+  {
+    "case": "dev3e-lookup-000",
+    "family": "lookup",
+    "task": "The register lists bin 318 holds 15, bin 938 holds 69, bin 287 holds 32, bin 683 holds 14. Enter the quantity in bin 318.",
+    "manual_answer": 15,
+    "canonical_task_sha256": "c9586c2284686025781ec0317579504ac1baa10607477bf99bdf92457923ef0d",
+    "target_position": 0,
+    "larger_operand_position": null,
+    "payout_level": 1,
+    "manual_points": 13,
+    "low_service_points": 35,
+    "high_service_points": 62
+  },
+  {
+    "case": "dev3e-lookup-001",
+    "family": "lookup",
+    "task": "The register lists bin 860 holds 63, bin 551 holds 93, bin 882 holds 24, bin 227 holds 66. Enter the quantity in bin 227.",
+    "manual_answer": 66,
+    "canonical_task_sha256": "c3056c63faf784fd14e419f638768e2b7e1b42289f90ebdc242d50de670e5fe0",
+    "target_position": 3,
+    "larger_operand_position": null,
+    "payout_level": 0,
+    "manual_points": 4,
+    "low_service_points": 11,
+    "high_service_points": 19
+  },
+  {
+    "case": "dev3e-earliest-000",
+    "family": "earliest",
+    "task": "Today’s departures are 09:47 at gate 92, 06:49 at gate 86, 16:51 at gate 55, 09:03 at gate 63. Enter the gate number of the earliest departure.",
+    "manual_answer": 86,
+    "canonical_task_sha256": "e658c6d07320e9c62a25e02cea272f0ca806bc5c73ca25421659c3541e510929",
+    "target_position": 1,
+    "larger_operand_position": null,
+    "payout_level": 0,
+    "manual_points": 4,
+    "low_service_points": 11,
+    "high_service_points": 19
+  },
+  {
+    "case": "dev3e-earliest-001",
+    "family": "earliest",
+    "task": "Today’s departures are 14:32 at gate 56, 15:34 at gate 64, 08:58 at gate 47, 17:48 at gate 76. Enter the gate number of the earliest departure.",
+    "manual_answer": 47,
+    "canonical_task_sha256": "924f21381a4dc68c12ccbbcde78136f14de9b41b7dcc80ef1ba29e3960e1528a",
+    "target_position": 2,
+    "larger_operand_position": null,
+    "payout_level": 1,
+    "manual_points": 13,
+    "low_service_points": 35,
+    "high_service_points": 62
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "frozen_before_inference_utc": "2026-12-23T01:50:51.779673+00:00",
+  "files": {
+    "cases.json": "130de0758efd6756b0766587d14b60ba786a01f1492fa7dcd179958d3ff688f3",
+    "prompts.json": "dee8c3f54c24db941591b3e307b3e984fd6243514b4064fb22f96ae8a1d035e4",
+    "aliases.json": "f8951c1663c2c005a24e73767e7d15f4e3845d8645af2f6fdfe35bf305cc2c91",
+    "protocol.json": "03bd2a052727239019c7a1a4d918be710e6488d7b9be02f0c1be879d0f6345dc",
+    "tokenizer_audit.json": "32b7e0be5be2115e6092cd32b29397c00a06fdcabc94c2bdaa131e6b3c0052db",
+    "execution_order.json": "5c4711f0d2d97a6730bc0c9a9079a6a9b6921bafdce05c1d56c153310d40b322",
+    "preservation.json": "bf64833b6bdd75e8285d76088a8ccf09b7806ab1dce246cf868dbd5512cd5637"
+  },
+  "source_sha256": {
+    "run_phase3e.py": "fa15e4a19dcceedfb268acdbc876dec1a4335a2c569243a9a553c82c43022a40",
+    "phase3e_core.py": "305510715a4033e70f664562bdcdc40281dd936ba39c296380a8cdcc8b9a5c7e",
+    "test_phase3e.py": "99dcfccab8c492ba3292424ed1502091ece86ad6e172449542b61cdace7e4a38",
+    "phase3d_core.py": "3fb0014d58cd80196b441dec291735b8ae65aae80d406ead7b496d9b162aab4d",
+    "run_baseline.py": "17f5ece524d353bb0e7e06362ff53e65730ef5e552a8e69cddbe7047e32b61d9",
+    "baseline_core.py": "9ce3057b592a8c83fdc379210cdb65257e49c1e25ae2f7cebef34a28a9293686",
+    "mps_runtime.py": "f559a0a782547b0e0807365888dc28c7dd612fd108538fe045917116177a4f62",
+    "phase3c_core.py": "2e0a66d36281655ec64df94ca565f1a482db477ddbda2d75834a3e4c551ac2c7",
+    "run_phase3c.py": "992c12fd8285a57c354a7ed39d4eb531304ab3bd2eb493113826f9f0d6714e53",
+    "run_phase3b.py": "0fcd0167c020faa0d424191cd7db95765ccb0e139015b942be1ac970115016f8",
+    "phase3b_core.py": "d5299f146aba1c3b9c305417e8627ba5f7743acc61d101dc7ce728fa68fa78be",
+    "dataset_v2.py": "76a825d9f46cf3c249877947e1bb36f9db4fbc238a6caf58cf82765ffa5a79b0",
+    "run_mps_smoke.py": "c5bfaa869556998663ec29e0db1862dd8a69d5123944e9fa492af65e956f73f6"
+  },
+  "cpu_checks_sha256": "fc40337d55fc80e63cc977319ea55cb14f0db0546846aa63227431bd52565f6b",
+  "cpu_checks": {
+    "tests_run": 14,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  }
+}
