@@ -1,0 +1,30 @@
+{
+  "frozen_before_inference_utc": "2026-12-23T01:02:18.863101+00:00",
+  "files": {
+    "cases.json": "568f75090b32c3cf60be64cd1088b7b1af9a85d1f9410a6e5d63e6b73293bb57",
+    "prompts.json": "6c57e54093ff1b6771e5a8f61ef683e57e1f5fa9dc008eb4df95d7cea1e5a76c",
+    "protocol.json": "cf683c2b6d0f0e932550811923e98b26edf7f07a605685dffc770f4b0780147f",
+    "aliases.json": "4e3fba43b5db49ea74375c01b04c3cc77841d293d7347b501c69d7c54e405c5a",
+    "tokenizer_audit.json": "88854b991562596b66ff509ab293577edf684cbfdcb7ad54d8d3dd4d572d8fe1",
+    "preservation.json": "3fdbb3caa0c1521abd3b2171871bb52f46f489ac52d53faad751000ccac0fd4c"
+  },
+  "source_sha256": {
+    "run_phase3d.py": "ec7a451a2ec876fb0f5e2bd3abdc68f6cda0740b917aaeb9dd4708b226da7248",
+    "phase3d_core.py": "3fb0014d58cd80196b441dec291735b8ae65aae80d406ead7b496d9b162aab4d",
+    "run_baseline.py": "17f5ece524d353bb0e7e06362ff53e65730ef5e552a8e69cddbe7047e32b61d9",
+    "baseline_core.py": "9ce3057b592a8c83fdc379210cdb65257e49c1e25ae2f7cebef34a28a9293686",
+    "mps_runtime.py": "f559a0a782547b0e0807365888dc28c7dd612fd108538fe045917116177a4f62",
+    "phase3c_core.py": "2e0a66d36281655ec64df94ca565f1a482db477ddbda2d75834a3e4c551ac2c7",
+    "run_phase3c.py": "992c12fd8285a57c354a7ed39d4eb531304ab3bd2eb493113826f9f0d6714e53",
+    "run_phase3b.py": "0fcd0167c020faa0d424191cd7db95765ccb0e139015b942be1ac970115016f8",
+    "phase3b_core.py": "d5299f146aba1c3b9c305417e8627ba5f7743acc61d101dc7ce728fa68fa78be",
+    "dataset_v2.py": "76a825d9f46cf3c249877947e1bb36f9db4fbc238a6caf58cf82765ffa5a79b0",
+    "run_mps_smoke.py": "c5bfaa869556998663ec29e0db1862dd8a69d5123944e9fa492af65e956f73f6",
+    "test_phase3d.py": "087e4ac5a5ca4f326ca84292ab79343527a210d823b0cf05a260a45152f865bd"
+  },
+  "cpu_tests": {
+    "passed": 11,
+    "failures": 0,
+    "evidence_sha256": "cbafa10444a0efc76e9cd062f90319be72953c325a508afd3d4ba26465751cd8"
+  }
+}
