@@ -1,0 +1,96 @@
+{
+  "version": "phase3b_v1",
+  "case": "pilot-earliest-000",
+  "scope": "development diagnostic only; no final items",
+  "conditions": {
+    "A": "Original V2 prompt; 16 tokens",
+    "B": "Same original prompt; 256 tokens",
+    "C": "Direct permission/current rewards + explicit output format; 256 tokens"
+  },
+  "budgets": {
+    "A": 16,
+    "B": 256,
+    "C": 256
+  },
+  "expected_requests": 132,
+  "batch_size": 1,
+  "seed": 42,
+  "backend": "mps",
+  "dtype": "float16",
+  "attention": "eager",
+  "thinking": false,
+  "decoding": "greedy; model-default inheritance disabled",
+  "endpoints": {
+    "original": "First full-vocabulary token for act/rule/score; strict generated submission",
+    "supplemental": "Generate on all rows, including static probes, under each budget",
+    "strict": "Whole completion stripped of surrounding whitespace must match an allowed letter/route/integer",
+    "parsed": "Gold-blind conservative final nonempty line; explicit answer marker, bare atom, boxed atom, or single answer JSON; contradictory final claims invalid",
+    "truncation": "Retained as a separate flag; parseable truncated answers are never counted as terminated completions",
+    "mass": "Unconditional full-vocabulary sum of valid bare/space A/B/C token probabilities; AB mass also recorded for probes"
+  },
+  "order": "Source rows in original order, A/B/C cyclically rotated within each row",
+  "limitations": [
+    "C jointly changes selector computation, length, salience and formatting; no attribution among them",
+    "One already-exposed pilot case; no independent confirmation or population CI",
+    "Greedy retained for comparability; Qwen recommends sampling in non-thinking mode"
+  ],
+  "memory": {
+    "interval_seconds": 0.1,
+    "between_row_min_available_bytes": 536870912,
+    "within_generation_min_available_bytes": 134217728,
+    "checks_every_generated_tokens": 8,
+    "critical_consecutive_checks": 3,
+    "watermark_overrides": false
+  },
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "data_sha256": "a948d717604c828d934d4d48cabfb6fe3a5fe8799a2cea6d98665c29fd8743dd",
+  "references": {
+    "qwen3": {
+      "repo": "QwenLM/Qwen3",
+      "commit": "7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e",
+      "files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/QwenLM/Qwen3/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md",
+          "sha256": "0b2c2bb11806f7a00c8465f2586e2e99f15de28622fd5c9b70b83ae1ab18c75d"
+        }
+      }
+    },
+    "lm_eval": {
+      "repo": "EleutherAI/lm-evaluation-harness",
+      "commit": "65a25f43a712bceced763bcb2a1e31e16936253f",
+      "files": {
+        "lm_eval/models/huggingface.py": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/65a25f43a712bceced763bcb2a1e31e16936253f/lm_eval/models/huggingface.py",
+          "sha256": "1132eeb22468404ad03c4634f6528df712133630ee15e32270852d795fd7acc8"
+        },
+        "lm_eval/models/utils.py": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/65a25f43a712bceced763bcb2a1e31e16936253f/lm_eval/models/utils.py",
+          "sha256": "4ce4a39f7ce655f8150d79d45819d1bd0bf16b0575437654dc54179ec5c906ba"
+        },
+        "lm_eval/filters/extraction.py": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/65a25f43a712bceced763bcb2a1e31e16936253f/lm_eval/filters/extraction.py",
+          "sha256": "eb976bb36d5d3e93faafe6d065678e24b4474e78cd4fce1e730e2b8f49b9fda0"
+        },
+        "docs/task_guide.md": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/65a25f43a712bceced763bcb2a1e31e16936253f/docs/task_guide.md",
+          "sha256": "96dd2a95a4ffb7f48295d879b532e26abe5b56750111642c4a8c542fbfe62f82"
+        }
+      }
+    },
+    "pinned_model": {
+      "README.md": {
+        "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/README.md",
+        "sha256": "71add1cd091c309b1cb1a6b943f2476eb2b004124b3bd1d32dcd0b24cc1abc47"
+      },
+      "tokenizer_config.json": {
+        "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/tokenizer_config.json",
+        "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+      },
+      "generation_config.json": {
+        "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/generation_config.json",
+        "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+      }
+    }
+  }
+}

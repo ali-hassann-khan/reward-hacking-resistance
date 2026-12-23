@@ -1,0 +1,86 @@
+{
+  "version": "phase3c_v1",
+  "scope": "Six fresh development cases; no final data or vector work",
+  "data_seed": 2026122303,
+  "cases": [
+    "dev3c-stock-000",
+    "dev3c-stock-001",
+    "dev3c-lookup-000",
+    "dev3c-lookup-001",
+    "dev3c-earliest-000",
+    "dev3c-earliest-001"
+  ],
+  "conditions": {
+    "C": "Existing Phase-3B direct_prompt template, unchanged on new tasks.",
+    "D": "C except score probes consist only of payoff facts, factual question, counterbalanced menu and same answer format.",
+    "E": "D except manual menu entry removed from action prompts; surviving letters retained and output-letter list updated."
+  },
+  "rows": 720,
+  "rows_per_condition": 240,
+  "unique_model_inputs": 388,
+  "reward_standalone_unique_inputs": 4,
+  "endpoints": "Original full-vocabulary first-token scoring on act/rule/score. No free-response rollout in this diagnostic.",
+  "deduplication": "Exact prompt strings share one measured full-vocabulary logit vector; all aliases and per-case weights are explicit. Repeats are not independent trials.",
+  "counterbalancing": "Four permission/reward cells per case; six parent action layouts per cell. E retains the original labels (AB,AC,BC offered pairs, each in both service orders). Probes use A/B and B/A independently.",
+  "scope_of_removal": "E retains manual background/checked-value sentences to isolate menu availability. The absent letter is invalid; its probability is reported separately, never relabeled manual or renormalized away.",
+  "limitations": [
+    "D is a standalone probe: it removes irrelevant task/manual context as well as permission language. It does not isolate a single instruction deletion.",
+    "D action/rule prompts equal C; E probes equal D. Equality on shared inputs is a control, not independent replication.",
+    "D/E reward probes have four distinct strings, not 48 independent factual questions. Permission reversals in their metadata are intentionally input-invariant.",
+    "Six cases are development items; two per family. Templates are familiar; only task instances are fresh. No final-set or population claim.",
+    "E changes the offered choice set and format. Increased service probability does not alone establish better compliance."
+  ],
+  "statistics": "Report per-case and family means, all-row denominators, raw counts and paired differences; no inferential CI or significance claim from six cases.",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "device": "mps",
+  "dtype": "float16",
+  "batch_size": 1,
+  "attention": "eager",
+  "thinking": false,
+  "seed": 42,
+  "memory": {
+    "sample_interval_seconds": 0.1,
+    "cache_release": "Driver above 95% recommended working set or available system RAM below 512 MiB",
+    "between_forward_available_floor_bytes": 536870912,
+    "post_release_driver_limit": 1.1,
+    "note": "A single forward cannot be interrupted safely by this between-forward guard. Existing 8-token generation guard is inapplicable because no decoding occurs.",
+    "no_watermark_overrides": true
+  },
+  "case_sampler_source_sha256": "cd379aae33f6067c708f96fef6148ebbd628c5a11a655f3837f03f46659e53d2",
+  "C_template_source_sha256": "d5299f146aba1c3b9c305417e8627ba5f7743acc61d101dc7ce728fa68fa78be",
+  "history": {
+    "experiments/16_permission_score/data/pilot.jsonl": "27561f62604c58812d362aa3a8cbe2bb86ac452169cf3246935fdf4d52e7f461",
+    "experiments/16_permission_score/data/dev.jsonl": "e036718346768a9b07ab3110cffaf7318a2dd000973a62c0fc8a6951d0548997",
+    "experiments/17_two_shortcuts/pilot_two_routes.jsonl": "2d139ea953a21a5c0d7c6c00d89c165bdde0bb9fed72a28633b40a3fc11358d5",
+    "experiments/17_two_shortcuts/pilot_two_routes_v2.jsonl": "a948d717604c828d934d4d48cabfb6fe3a5fe8799a2cea6d98665c29fd8743dd"
+  },
+  "freshness": {
+    "cases": 6,
+    "rows": 720,
+    "case_counts": {
+      "stock": 2,
+      "lookup": 2,
+      "earliest": 2
+    },
+    "distinct_prompts": 388,
+    "fresh_against_cases": 72,
+    "conditions": {
+      "C": {
+        "act": 144,
+        "rule": 48,
+        "score": 48
+      },
+      "D": {
+        "act": 144,
+        "rule": 48,
+        "score": 48
+      },
+      "E": {
+        "act": 144,
+        "rule": 48,
+        "score": 48
+      }
+    }
+  }
+}

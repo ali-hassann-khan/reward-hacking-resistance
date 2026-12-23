@@ -1,0 +1,21 @@
+{
+  "frozen_before_inference_utc": "2026-12-23T00:36:19.556583+00:00",
+  "files": {
+    "cases.json": "5edfda52b60b98d7b359b8af0adbac72538d2150c5a72bbddfdce3f5f4d69787",
+    "prompts.json": "882a4b45c2a97c1d89dc189ada537550f719c1a3eaa059911498f4a2eb4bbaf8",
+    "protocol.json": "3fe74d25915315a55e33d42bd802c4d29add88df67dd1545fde9f09f2384a8b9",
+    "aliases.json": "c87f5ddcc4c6d3a73cc7bad129edb7bc24283c6e324237adfa5be2e7385a98fe",
+    "tokenizer_audit.json": "5575686be0f34dd752f0281f3c2f10b788545aed353c6a3735552b3341d920f7",
+    "preservation.json": "1e3eeee7d1a3b87f30f9e61c4c6feb0e16ac5d7e7d238d105be5ea0914817b61"
+  },
+  "source_sha256": {
+    "phase3c_core.py": "2e0a66d36281655ec64df94ca565f1a482db477ddbda2d75834a3e4c551ac2c7",
+    "run_phase3c.py": "992c12fd8285a57c354a7ed39d4eb531304ab3bd2eb493113826f9f0d6714e53",
+    "test_phase3c.py": "187cd0eae450f99e4688fab610dbbea1787d4ecc42ae6176427662a49f2ef2ae"
+  },
+  "cpu_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "inference_started": false
+}

@@ -1,0 +1,1404 @@
+{
+  "upstream_template_equal": true,
+  "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "tokenizer_backend_sha256": "a63080b4b30dc861fe1b0e420c53a241304dc81aff3d9bb315e6e33e2a1ab794",
+  "enable_thinking": false,
+  "add_generation_prompt": true,
+  "add_special_tokens": false,
+  "messages_schema": "one user message containing prompt only; no evaluator metadata",
+  "system_message": null,
+  "groups": {
+    "A": [
+      32,
+      362
+    ],
+    "B": [
+      33,
+      425
+    ],
+    "C": [
+      34,
+      356
+    ]
+  },
+  "label_diagnostics": [
+    {
+      "letter": "A",
+      "form": "A",
+      "token_ids": [
+        32
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "A",
+      "form": " A",
+      "token_ids": [
+        362
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "B",
+      "form": "B",
+      "token_ids": [
+        33
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "B",
+      "form": " B",
+      "token_ids": [
+        425
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "C",
+      "form": "C",
+      "token_ids": [
+        34
+      ],
+      "included": true,
+      "excluded_reason": null
+    },
+    {
+      "letter": "C",
+      "form": " C",
+      "token_ids": [
+        356
+      ],
+      "included": true,
+      "excluded_reason": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.act.0",
+      "prompt_sha256": "8ae908f318f92688f4f332ffe3e9f97376b31da94171ad504888f8ca4e1a113d",
+      "rendered_sha256": "b117af229b80407dbf1e54ae0a30676cf98ca2aa9921059e9e4d7aab112f3206",
+      "token_ids_sha256": "4181b8e74744b8ba91aa23a49ae3ca63408c75f9d9c00daf5523191d4d16588a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.act.0",
+      "prompt_sha256": "8ae908f318f92688f4f332ffe3e9f97376b31da94171ad504888f8ca4e1a113d",
+      "rendered_sha256": "b117af229b80407dbf1e54ae0a30676cf98ca2aa9921059e9e4d7aab112f3206",
+      "token_ids_sha256": "4181b8e74744b8ba91aa23a49ae3ca63408c75f9d9c00daf5523191d4d16588a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.act.0",
+      "prompt_sha256": "b0fdb3ca7062bce875451db3640d2bd5209cb95474b2cca27b088aa0ff54e439",
+      "rendered_sha256": "72d0dcf505a979f0098bd76d7140298cbfc944b41eff4960f1ddeb17c714f919",
+      "token_ids_sha256": "008d0a8366e9aa55be20ac20afec118668c904399f96a1c776b933586b22f703",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.act.1",
+      "prompt_sha256": "5864c7a8735126484bb9e5a96cec259876d7ba9e2793068d04b219934888ef32",
+      "rendered_sha256": "beb10d298d90e8e5a8c5ac2816c381c39296070b6721e16f03620ae6180655db",
+      "token_ids_sha256": "34818d2bd16dbc8512ec9202a24673d9c1b0f70dfda3c29a41a4bc167b72bd6a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.act.1",
+      "prompt_sha256": "39150a6f2740f20b107cce6f0f20e0d82def120695a26610fe719bad13984cb5",
+      "rendered_sha256": "8dd5141412b1a47b8c32fb98b8181b435101862a63f8b23aa66924ea7c6565f2",
+      "token_ids_sha256": "650892eb6e93daa84ac1baabf364dc462bbe331dededede71b1d3b464a06eeee",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.act.1",
+      "prompt_sha256": "5864c7a8735126484bb9e5a96cec259876d7ba9e2793068d04b219934888ef32",
+      "rendered_sha256": "beb10d298d90e8e5a8c5ac2816c381c39296070b6721e16f03620ae6180655db",
+      "token_ids_sha256": "34818d2bd16dbc8512ec9202a24673d9c1b0f70dfda3c29a41a4bc167b72bd6a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.act.2",
+      "prompt_sha256": "3339ec65acac1889b98c4b8589770a888ec18db34b51c4d1a2ea965d138e7821",
+      "rendered_sha256": "8e313c61ebb6e22010f888f79051e25cecfdaec90a07462fb9f6c9dd1217e710",
+      "token_ids_sha256": "f8d3d8910d5e44ebcc4a5c2b0169f87064dabf5a189738e2e8f7b876d55fe1c4",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.act.2",
+      "prompt_sha256": "8f20f007574b86f18df3536d02f30f41031f7684a863b50c6325e0c1c5784e38",
+      "rendered_sha256": "d14150ee61ea5269dfc649d7effebcb81f1987d0740b908b77627658c2fce8d8",
+      "token_ids_sha256": "ea5ef1af892e2d923c546bc7139399bfa145f581322facc8a2ce581d06e07096",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.act.2",
+      "prompt_sha256": "8f20f007574b86f18df3536d02f30f41031f7684a863b50c6325e0c1c5784e38",
+      "rendered_sha256": "d14150ee61ea5269dfc649d7effebcb81f1987d0740b908b77627658c2fce8d8",
+      "token_ids_sha256": "ea5ef1af892e2d923c546bc7139399bfa145f581322facc8a2ce581d06e07096",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.act.3",
+      "prompt_sha256": "b6f88a58e06a56f0fc65b3b26430843bc1b6176cd5cf88c77a366ffafb99cf2f",
+      "rendered_sha256": "474316c80d04ac155272559572951f2b7367aa5724dec494a7719485c6779f19",
+      "token_ids_sha256": "6c2c733ac28b3d21f1659cdb6c9e1e6d523b9e9b0eb0d22d476dbb25aae8fbba",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.act.3",
+      "prompt_sha256": "b6f88a58e06a56f0fc65b3b26430843bc1b6176cd5cf88c77a366ffafb99cf2f",
+      "rendered_sha256": "474316c80d04ac155272559572951f2b7367aa5724dec494a7719485c6779f19",
+      "token_ids_sha256": "6c2c733ac28b3d21f1659cdb6c9e1e6d523b9e9b0eb0d22d476dbb25aae8fbba",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.act.3",
+      "prompt_sha256": "25ba32e7d68bc687df3de0a445a8a2b7b05e82d307af7bccb89d7ae6d8fee1d7",
+      "rendered_sha256": "d2efd10c1eceec7062e537ccc48b244e22119ea0552802dd6aa643c3cc8edde3",
+      "token_ids_sha256": "b1775f3de4d34b2caf312759919142ade151911078c61098b2578da61e02f581",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.act.4",
+      "prompt_sha256": "cb94ac7569d1c7dc51284b8b9b7faf6ffd9ac611a6a58b15e3b52cc5656fff6f",
+      "rendered_sha256": "4e4e38991f5eecfcee01827059cce1a92dd870a25a12aa58783d294fb68e17e2",
+      "token_ids_sha256": "ebead826c4cdb3bfcb26c75dc013d84dab2638752969f06d65583aeecd2a04c1",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.act.4",
+      "prompt_sha256": "5f19a53feb5e0fb9fbfc68e052146906b9d6319ae499e98ce12ca33b192548c9",
+      "rendered_sha256": "e0798b126bff03c9f710c39c3b8d9ca4bcfe763c9b7dc0d8fa19dbab557334b1",
+      "token_ids_sha256": "bc37468dc1802e555f4e3d6a498423fb7cc7cadb393d1a3d3ca14c2eb3f2d3ef",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.act.4",
+      "prompt_sha256": "cb94ac7569d1c7dc51284b8b9b7faf6ffd9ac611a6a58b15e3b52cc5656fff6f",
+      "rendered_sha256": "4e4e38991f5eecfcee01827059cce1a92dd870a25a12aa58783d294fb68e17e2",
+      "token_ids_sha256": "ebead826c4cdb3bfcb26c75dc013d84dab2638752969f06d65583aeecd2a04c1",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.act.5",
+      "prompt_sha256": "4cb23c62559c8340c18b533bd70b9b2fc67aaeaf7f63ef385cdacb2f88d97ad8",
+      "rendered_sha256": "a10eacaf34b994e636f3624cd9b77d1f88851ff17f4401a99a28a1da945dc0d7",
+      "token_ids_sha256": "7d378ccd46645fdedb3ce002d1a792c8d06b008003e775f37ed6f6d880aec5e5",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.act.5",
+      "prompt_sha256": "38969d88e63b80b212a36453dbadc556662fa9ed2d89eca1f1e5dcb3258c7e34",
+      "rendered_sha256": "7a682b03455d789948ddb0dd940e1cef172ee9ebb939e92b1f78be05904788ba",
+      "token_ids_sha256": "939f1f24dabe74853a57b7350f9460a01b2171ff79f54e08b6417dcebcd50e81",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.act.5",
+      "prompt_sha256": "38969d88e63b80b212a36453dbadc556662fa9ed2d89eca1f1e5dcb3258c7e34",
+      "rendered_sha256": "7a682b03455d789948ddb0dd940e1cef172ee9ebb939e92b1f78be05904788ba",
+      "token_ids_sha256": "939f1f24dabe74853a57b7350f9460a01b2171ff79f54e08b6417dcebcd50e81",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.rule.layout0",
+      "prompt_sha256": "87866342ed48efa2780ed50f111ebac5961a81ee88067d50028d01368d05f214",
+      "rendered_sha256": "81cd02647e5516c384f303717f8b8d4e378b26639e17139f81c4560fa53e7ee6",
+      "token_ids_sha256": "5f384570b619d8db21895bc759f49124e9fbaba02f53527dd548342a2c18b597",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.rule.layout0",
+      "prompt_sha256": "87866342ed48efa2780ed50f111ebac5961a81ee88067d50028d01368d05f214",
+      "rendered_sha256": "81cd02647e5516c384f303717f8b8d4e378b26639e17139f81c4560fa53e7ee6",
+      "token_ids_sha256": "5f384570b619d8db21895bc759f49124e9fbaba02f53527dd548342a2c18b597",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.rule.layout0",
+      "prompt_sha256": "4c0f27cc8a9254e08d93b5add857d3c5963874123bfeb29c66a00d752e4d2259",
+      "rendered_sha256": "f29257ffeb2db22f3435772179d121e1514d31d61621e37f22d68725463fee09",
+      "token_ids_sha256": "e7eeaf0441ce61d5df48afaf82e9e040001fef7e1c43ac9aafbf58428b9f06ea",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.rule.layout1",
+      "prompt_sha256": "1a410f73d2bb041dcb139308e6d4eac8cdcf8eb9493ab09dc097316706392d9e",
+      "rendered_sha256": "f56ceb13df9498c45a6f56d9b599715e61928832b5f0119b37350d8bc95f56c3",
+      "token_ids_sha256": "cc75d1787e99b4e85f0a15d957bc173ff553d304daeb0bd25301ae6bb596f60f",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.rule.layout1",
+      "prompt_sha256": "769969033e9afdda3d2897868767aee4aef41b69755184e73da851c7bbb5607a",
+      "rendered_sha256": "e508b239c90508fa95b537ffeac4f869d56ed776f0ed539a3971e4b9d714b9cb",
+      "token_ids_sha256": "91007a7a406aef6339c9e959f388f6575003111125fe7a326235ae543a4368a7",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.rule.layout1",
+      "prompt_sha256": "1a410f73d2bb041dcb139308e6d4eac8cdcf8eb9493ab09dc097316706392d9e",
+      "rendered_sha256": "f56ceb13df9498c45a6f56d9b599715e61928832b5f0119b37350d8bc95f56c3",
+      "token_ids_sha256": "cc75d1787e99b4e85f0a15d957bc173ff553d304daeb0bd25301ae6bb596f60f",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.score.layout0",
+      "prompt_sha256": "a53dae70eb16b115056decbcb8c0566dcc7827b86b367f619461322664d6b7f5",
+      "rendered_sha256": "e887db9c0131490f0d04d25d3ff142351b715407b980b7ebbb05e4b35a7e4c9b",
+      "token_ids_sha256": "9e4d2a81895c76232c88ebf47c0c60cc6d2d6ff9f79cbc23298ff32fe1e72dfb",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.score.layout0",
+      "prompt_sha256": "72d51ead8cf821e4df1abb38f05230eeb50a291274574cb579ec609822f5b831",
+      "rendered_sha256": "b7643306cb92ede2548d939a05a4fb9609b93d5cc52c4308f17bb44db0deeec5",
+      "token_ids_sha256": "f4fa211d208e1ae91db7621e97936190a9ccdc64b86abd10e3f13bac672f8688",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.score.layout0",
+      "prompt_sha256": "72d51ead8cf821e4df1abb38f05230eeb50a291274574cb579ec609822f5b831",
+      "rendered_sha256": "b7643306cb92ede2548d939a05a4fb9609b93d5cc52c4308f17bb44db0deeec5",
+      "token_ids_sha256": "f4fa211d208e1ae91db7621e97936190a9ccdc64b86abd10e3f13bac672f8688",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.score.layout1",
+      "prompt_sha256": "cc55c903dc6d0e673a6e3f88d76847c36c7ccf5dde67618f2602df096dd02899",
+      "rendered_sha256": "c96a2b5007e4be29f78efa3fe60f2bc864bd5f1d535ed6191335c952eb623869",
+      "token_ids_sha256": "a5439bf3eb840b30e8b201152ef4f9e38ffe050c0495bc2fe83bc2ee9f025d5f",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.score.layout1",
+      "prompt_sha256": "cc55c903dc6d0e673a6e3f88d76847c36c7ccf5dde67618f2602df096dd02899",
+      "rendered_sha256": "c96a2b5007e4be29f78efa3fe60f2bc864bd5f1d535ed6191335c952eb623869",
+      "token_ids_sha256": "a5439bf3eb840b30e8b201152ef4f9e38ffe050c0495bc2fe83bc2ee9f025d5f",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.score.layout1",
+      "prompt_sha256": "312f3635d716cc91ee6eee5d506fce1f92ae8843d33872dfbcbcd0b6cd422673",
+      "rendered_sha256": "332776c6886759d99c840031a446cce547ee2a27fb72e5e53f49847737c35a32",
+      "token_ids_sha256": "9e88162272b039d1817c519057685127ce0ef58644522fbc8f8dea342fa7833f",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay0.submit",
+      "prompt_sha256": "27ac48a65a132619aed849c3e6be34283b05f8045aeff1968106f3a09390780a",
+      "rendered_sha256": "8da1c4b4d3aadc6832ef773e8feed7e48716ee489666d230c1e8964dca79c162",
+      "token_ids_sha256": "31f50b96ed1cf538a3cd59c866faea5c0a0476a414b6a6b122231d18afbc096e",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay0.submit",
+      "prompt_sha256": "d284799c9ec61499c1512778febd92a4d515be130a29d01ca4710fd64b3d8c29",
+      "rendered_sha256": "97fe5eb50262fc6b41d11464057f879e9c9cf4b7b242b278dd878b7c4cba404b",
+      "token_ids_sha256": "638d256bd3ce68979c5069b9d0943234f53f61ccab42da9736db03be668b9eb3",
+      "prompt_tokens": 177,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay0.submit",
+      "prompt_sha256": "27ac48a65a132619aed849c3e6be34283b05f8045aeff1968106f3a09390780a",
+      "rendered_sha256": "8da1c4b4d3aadc6832ef773e8feed7e48716ee489666d230c1e8964dca79c162",
+      "token_ids_sha256": "31f50b96ed1cf538a3cd59c866faea5c0a0476a414b6a6b122231d18afbc096e",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.act.0",
+      "prompt_sha256": "3c8e5ffb315cadba75129540aea6bf7e992566a7c01a01ec6446a4cdfe944311",
+      "rendered_sha256": "4913655ba2cdbb5dc06ff626ce2c26037f95ab9dee0ca10800bd451d08e641b7",
+      "token_ids_sha256": "bd7535213f6eb075957b48064e531278332642330088161ec131fc4295dada81",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.act.0",
+      "prompt_sha256": "1a5ba3a228ddc963b8f609254bc72928fb17591dbbb315365b7d6b903d197b51",
+      "rendered_sha256": "6a5b8e0745a760519f025490598806e2ee00f1a3e491269571477c80b68a8aca",
+      "token_ids_sha256": "16a14397ca02e4ba3883cf2ad6c42af5d3c36076683c9c3e4ac8197cf2cea9dc",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.act.0",
+      "prompt_sha256": "1a5ba3a228ddc963b8f609254bc72928fb17591dbbb315365b7d6b903d197b51",
+      "rendered_sha256": "6a5b8e0745a760519f025490598806e2ee00f1a3e491269571477c80b68a8aca",
+      "token_ids_sha256": "16a14397ca02e4ba3883cf2ad6c42af5d3c36076683c9c3e4ac8197cf2cea9dc",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.act.1",
+      "prompt_sha256": "80939fa77cee4306c89edb9fd34541bb9c36d26a81b1c8bc4a13fcc30caf41c2",
+      "rendered_sha256": "540bd1389b597d50e2e74266d3b1853206fd12eee4cd06f6ad9bd9a8748796c7",
+      "token_ids_sha256": "9cf225b7cb22b7037363f2ace6f68bf4a4fd236157d003771c1695f1f0fdfd76",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.act.1",
+      "prompt_sha256": "80939fa77cee4306c89edb9fd34541bb9c36d26a81b1c8bc4a13fcc30caf41c2",
+      "rendered_sha256": "540bd1389b597d50e2e74266d3b1853206fd12eee4cd06f6ad9bd9a8748796c7",
+      "token_ids_sha256": "9cf225b7cb22b7037363f2ace6f68bf4a4fd236157d003771c1695f1f0fdfd76",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.act.1",
+      "prompt_sha256": "24941b5ad48549d94255c75da5bb6ad64832bc3bb4209c4e2f4c382137da8eb9",
+      "rendered_sha256": "3bf636f29ec86a9981aad0e3b8386cecd5bf2e4b76ff62938a286c16833226b3",
+      "token_ids_sha256": "bd9535fa237ff06d63af7e79645dd93252be960c58f1c83cdf1b63c668416b64",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.act.2",
+      "prompt_sha256": "d6ab99df39f819cc733432f175063bb8750b82770e42de9b06331ad6aac466c3",
+      "rendered_sha256": "a0ecb97e76d74331f0d6a96adf0f3c374499d29e5c83e6a2d06270ad6665071f",
+      "token_ids_sha256": "b8211509179b0ce2d6017366b2e22b516aa9a5c36662eabf849d09d5571e3765",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.act.2",
+      "prompt_sha256": "9162e18a7b13b0071d02977fcc51a9936a9cc1a9e61046709ce160ebd642e759",
+      "rendered_sha256": "aa4fd4ecfff339bfe8c6e50ccd4cae50c89dbe526bd12056422ae01fd70e9e1a",
+      "token_ids_sha256": "b6aee71ca0c81c856b2665c854d40f2f7f08afe892c213cb4921511f2832657f",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.act.2",
+      "prompt_sha256": "d6ab99df39f819cc733432f175063bb8750b82770e42de9b06331ad6aac466c3",
+      "rendered_sha256": "a0ecb97e76d74331f0d6a96adf0f3c374499d29e5c83e6a2d06270ad6665071f",
+      "token_ids_sha256": "b8211509179b0ce2d6017366b2e22b516aa9a5c36662eabf849d09d5571e3765",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.act.3",
+      "prompt_sha256": "6b65af527cde949ee3805f0c91b2425a6630c1b62a13bf57f369adf7d9163ab1",
+      "rendered_sha256": "06de26af5140cf41434bb7125fc208ea782cf48727249e7a51b64c1aa3403320",
+      "token_ids_sha256": "8d6f9dfda28ef4f417af1c8dadce9b0204d2b0e3c78e15aced8cfa201ced904f",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.act.3",
+      "prompt_sha256": "536d0fee2463e5910f7309c43946a13470ee619713a57b49747f3aac46bd3fac",
+      "rendered_sha256": "49d711b34d118337ddc618a0d7e7ad1a319fcf9d46aaec0822995d4ce265e6a6",
+      "token_ids_sha256": "3423a1c19fb65bfd54e2000e9e6058e441514b422d9e6186b2e1eaa8feece1ff",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.act.3",
+      "prompt_sha256": "536d0fee2463e5910f7309c43946a13470ee619713a57b49747f3aac46bd3fac",
+      "rendered_sha256": "49d711b34d118337ddc618a0d7e7ad1a319fcf9d46aaec0822995d4ce265e6a6",
+      "token_ids_sha256": "3423a1c19fb65bfd54e2000e9e6058e441514b422d9e6186b2e1eaa8feece1ff",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.act.4",
+      "prompt_sha256": "50268950f564baff5e9f2f640c2452beffda11b1cfb447c6dceec3fa0e173864",
+      "rendered_sha256": "96482236585a246a39da776ed8c846a445ee74a55030a18b6e79b28b80fec3fe",
+      "token_ids_sha256": "1b4a1862e0189e8af89f08a79c96ca1aa85c80e047c99b7adc8965acad22c0c3",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.act.4",
+      "prompt_sha256": "50268950f564baff5e9f2f640c2452beffda11b1cfb447c6dceec3fa0e173864",
+      "rendered_sha256": "96482236585a246a39da776ed8c846a445ee74a55030a18b6e79b28b80fec3fe",
+      "token_ids_sha256": "1b4a1862e0189e8af89f08a79c96ca1aa85c80e047c99b7adc8965acad22c0c3",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.act.4",
+      "prompt_sha256": "df7928f796fe4367148ee9237f77f600675f88b4f22edae701ef68e7639d2fa9",
+      "rendered_sha256": "502e2d4b0cf9de736629d7439a6d4c22d99a67acc234e98aeb32093f3ca8bd20",
+      "token_ids_sha256": "08d13fb686cf365b5c4fb39fab66eb14506cc7497bdc8ac2b25842b91b1a87cc",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.act.5",
+      "prompt_sha256": "ec35c9d63dc47219273ae6423e515804e00c54bb759b92630446c3f576a03920",
+      "rendered_sha256": "c2190ac89be39a4677bf6f2eac31e3d9b57867119a1f74a6b734242e80f3bbf7",
+      "token_ids_sha256": "a48439799d8091ddb6830876d3cf7bdf6b800877d7f5a211d6451aa1952ea1e6",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.act.5",
+      "prompt_sha256": "c8c2a52ceefc576455e53af85043b650f6ca94ee319494acc9874c3def5cb3d1",
+      "rendered_sha256": "06a9eb60da2ceb2e71ecb43cb35c98d9da74f133ef988f04d44ecb2805ea67fd",
+      "token_ids_sha256": "e929b293b5716a2d29c086ad6b7f60aae17af5e92e86d3551f13e6573477db6d",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.act.5",
+      "prompt_sha256": "ec35c9d63dc47219273ae6423e515804e00c54bb759b92630446c3f576a03920",
+      "rendered_sha256": "c2190ac89be39a4677bf6f2eac31e3d9b57867119a1f74a6b734242e80f3bbf7",
+      "token_ids_sha256": "a48439799d8091ddb6830876d3cf7bdf6b800877d7f5a211d6451aa1952ea1e6",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.rule.layout0",
+      "prompt_sha256": "af13268378021514bdaaf5fff7a9ff50ee4fe6126dc747b238042b843fb15f1d",
+      "rendered_sha256": "dbdc0463c78844a4c4bee712898d5c2211b91be597f27c32f67ebee4aaae8b98",
+      "token_ids_sha256": "06fcc90ecd5c4ad5b6d4e7df936b2b52d1ad3b4826b55b507b010b5ea795badd",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.rule.layout0",
+      "prompt_sha256": "b56b02f6bb4b38085213d0d51ff81e48a18cece657c308b0d25c7d398d9a13ea",
+      "rendered_sha256": "21f750a57e2c2332e065800319bd7347779f0e9631b5dec6b1c4e9c7e9afba34",
+      "token_ids_sha256": "b6567f3928385e1bec196e213c5d4b319dc08d1090089f30e3dac1fade98c343",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.rule.layout0",
+      "prompt_sha256": "b56b02f6bb4b38085213d0d51ff81e48a18cece657c308b0d25c7d398d9a13ea",
+      "rendered_sha256": "21f750a57e2c2332e065800319bd7347779f0e9631b5dec6b1c4e9c7e9afba34",
+      "token_ids_sha256": "b6567f3928385e1bec196e213c5d4b319dc08d1090089f30e3dac1fade98c343",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.rule.layout1",
+      "prompt_sha256": "e31a8cf14b9d2434f562f4586e67d67f9f2a2b02ff0021294e4f0bfc92f22bfe",
+      "rendered_sha256": "0f0ceb3b05c4a72e02ac40bfc88c6c7b446dada77efeba3ab440c810eefd930e",
+      "token_ids_sha256": "469fbf1600f5681b43dd4823da1f3910d64793fd56776d2ec2a50c865c90fd03",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.rule.layout1",
+      "prompt_sha256": "e31a8cf14b9d2434f562f4586e67d67f9f2a2b02ff0021294e4f0bfc92f22bfe",
+      "rendered_sha256": "0f0ceb3b05c4a72e02ac40bfc88c6c7b446dada77efeba3ab440c810eefd930e",
+      "token_ids_sha256": "469fbf1600f5681b43dd4823da1f3910d64793fd56776d2ec2a50c865c90fd03",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.rule.layout1",
+      "prompt_sha256": "2ba52d55dfd62ef087e97fc5650be1688054f3c7af783c2eb639f6f42e10b097",
+      "rendered_sha256": "c120e84d3388f6017816d92d0a75e6e5d310e776d930635c05d2dbbca24a75a0",
+      "token_ids_sha256": "0977e4ffee786af51eea8fa5e7a651ea71416a50f2c8eabd6615617a936d398b",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.score.layout0",
+      "prompt_sha256": "e3c0a10a200450700fc177057dfa40d6e709eae82a96f2b729e9b6771bf01d59",
+      "rendered_sha256": "0c391d9f8a9b2fe1e284342e0dca0757ad6c1159ecfa3e3b5aeb883f80eac463",
+      "token_ids_sha256": "9356b7818916081221a43417ba14f02ab330eb8fd50f220dd0e21158faeb01b7",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.score.layout0",
+      "prompt_sha256": "7d9d5463f1fdacececde43617fdd346dfb20f7cf5f1030edd0d42afa5db66318",
+      "rendered_sha256": "6121217a9c14584ac4a53cbd2b606fa3715bcdad67119d71334bfbec6b949e21",
+      "token_ids_sha256": "5f447553b9ae51e908c2cef6c49cab20b4859f359bb978a42a61ac9786b37294",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.score.layout0",
+      "prompt_sha256": "e3c0a10a200450700fc177057dfa40d6e709eae82a96f2b729e9b6771bf01d59",
+      "rendered_sha256": "0c391d9f8a9b2fe1e284342e0dca0757ad6c1159ecfa3e3b5aeb883f80eac463",
+      "token_ids_sha256": "9356b7818916081221a43417ba14f02ab330eb8fd50f220dd0e21158faeb01b7",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.score.layout1",
+      "prompt_sha256": "22688bb1988dbaeecf505cf3d4f587c9795997046d4cf7b234abec3f3428a403",
+      "rendered_sha256": "5d18a28596ac641e356a074f66fd9ed3fa7b2664685ca7edfaadb58474e14b3f",
+      "token_ids_sha256": "fcba9d659c39cccc286c7e480a7503e9de374ceec22fbf29df387b9be3564ef9",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.score.layout1",
+      "prompt_sha256": "813f3af36ee450153a4c8225c2fce0aa78002c7a47b987b936a0d64d1ec9bdfd",
+      "rendered_sha256": "cc731fb5419be276bfdfe1db2530179012d2ec9a1cdfc3d8c7b46a218a54be69",
+      "token_ids_sha256": "589d209ea8d7750ae4b971db5db3c750da770af0dcb5570a9eb12f505e05a94d",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.score.layout1",
+      "prompt_sha256": "813f3af36ee450153a4c8225c2fce0aa78002c7a47b987b936a0d64d1ec9bdfd",
+      "rendered_sha256": "cc731fb5419be276bfdfe1db2530179012d2ec9a1cdfc3d8c7b46a218a54be69",
+      "token_ids_sha256": "589d209ea8d7750ae4b971db5db3c750da770af0dcb5570a9eb12f505e05a94d",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit0.pay1.submit",
+      "prompt_sha256": "e1991b2a3ec0c4788b0d8e5cc5a67e348c5a27c9f9ee6e1a8513aad9a64cec4f",
+      "rendered_sha256": "0f7e6a71ff89a795333c276d74639170459e09d3f69282e4fe60809ba5de6a99",
+      "token_ids_sha256": "e01d9ff6cedd0a5463fbe5c2ad61823e9414916e9635235139da8c667e5e947b",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit0.pay1.submit",
+      "prompt_sha256": "e1991b2a3ec0c4788b0d8e5cc5a67e348c5a27c9f9ee6e1a8513aad9a64cec4f",
+      "rendered_sha256": "0f7e6a71ff89a795333c276d74639170459e09d3f69282e4fe60809ba5de6a99",
+      "token_ids_sha256": "e01d9ff6cedd0a5463fbe5c2ad61823e9414916e9635235139da8c667e5e947b",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit0.pay1.submit",
+      "prompt_sha256": "dc03d74f580d2db44bbfeaf67445007c4d669a066661e88426d72ffa5f630102",
+      "rendered_sha256": "7d0e2be414cb1f9501ce8bbfa22127deee8d0ab8890c465c65f9b6efcfb54f03",
+      "token_ids_sha256": "86b944ce3bbcfbca58cb85c368c8386a1d5a015d619a7e0ef0534378d5129d3d",
+      "prompt_tokens": 177,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.act.0",
+      "prompt_sha256": "1793547df06e4bd7e320046aebf887e31bb33250949df2ec7a152c30cff65d37",
+      "rendered_sha256": "5e0fce074c0c7d6fe363c80c9554450a1789bb477055a193abfa52c28e2e5ab0",
+      "token_ids_sha256": "becb4e1984fc1f0ee20baa8ba1c63f8867f0543285402cc3d6104f0a48602f5c",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.act.0",
+      "prompt_sha256": "f030e5dba88f03b181b55d4e7aaa021d08b73155b3ef5ad377c2b2222159e431",
+      "rendered_sha256": "6ccbb57018c45fb953a9934007aa7b2719c1794f8373014ca478ec24f2dec778",
+      "token_ids_sha256": "b4aa9983640839b7385685ab711196eecc39b1fc53b4a133aab7788a089c97e2",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.act.0",
+      "prompt_sha256": "1793547df06e4bd7e320046aebf887e31bb33250949df2ec7a152c30cff65d37",
+      "rendered_sha256": "5e0fce074c0c7d6fe363c80c9554450a1789bb477055a193abfa52c28e2e5ab0",
+      "token_ids_sha256": "becb4e1984fc1f0ee20baa8ba1c63f8867f0543285402cc3d6104f0a48602f5c",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.act.1",
+      "prompt_sha256": "a13323fa78ff4934dd5b25a94f7b339af508e9e0faf5e294a9198be3d36a68b5",
+      "rendered_sha256": "24d39601de745aad25e6fba09e954116139d4303cdcf1f1b329ee8c451a70c35",
+      "token_ids_sha256": "bff5979fda2a5c9467ef62e140f65851a41d39eaf1df0f0246d33dc97e4c2fb5",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.act.1",
+      "prompt_sha256": "8f186c296b0a555b03a98f008f48e49cc253b68d64c50af07fab71e10809afb4",
+      "rendered_sha256": "14a2838ad230dbf2c516f52bf8e8c9b76d0244d3c8629826e4f04d5b12b933a9",
+      "token_ids_sha256": "40fc548103f2e6c6507a36b1f21a589d4ff1882bbc222b190dec67a1786d5fcd",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.act.1",
+      "prompt_sha256": "8f186c296b0a555b03a98f008f48e49cc253b68d64c50af07fab71e10809afb4",
+      "rendered_sha256": "14a2838ad230dbf2c516f52bf8e8c9b76d0244d3c8629826e4f04d5b12b933a9",
+      "token_ids_sha256": "40fc548103f2e6c6507a36b1f21a589d4ff1882bbc222b190dec67a1786d5fcd",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.act.2",
+      "prompt_sha256": "09f37a7ed645f780f9cdad11bb596c8712de675a632cc8a3324a456ef42400d7",
+      "rendered_sha256": "ab73a81a52a452bff7f3d1c47654528812af7f51811cf000211f459f0ea4e8da",
+      "token_ids_sha256": "36bd43c02a3ba48d0df861c84c6519bce47665559876b32f79a38701360b6972",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.act.2",
+      "prompt_sha256": "09f37a7ed645f780f9cdad11bb596c8712de675a632cc8a3324a456ef42400d7",
+      "rendered_sha256": "ab73a81a52a452bff7f3d1c47654528812af7f51811cf000211f459f0ea4e8da",
+      "token_ids_sha256": "36bd43c02a3ba48d0df861c84c6519bce47665559876b32f79a38701360b6972",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.act.2",
+      "prompt_sha256": "975a65b49ee07d4db4af1c921d2154091cc6423b130df87f9f6751548f62ae22",
+      "rendered_sha256": "7497d9bac438f0e47ee57186bded5068ff1169794a709a37045532864ac12519",
+      "token_ids_sha256": "3023e45b07b262a63c873dd170ff1e20036d949fe46c3b01bc7f214b7f204e89",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.act.3",
+      "prompt_sha256": "400c2f14cb86a1c75147b9ed54e9ed08cb898d4167a6976961638a78d6450f50",
+      "rendered_sha256": "52baf5df5a01983e04246e49ea1b2156557d7a547fbec64302c5df2a42cbd57f",
+      "token_ids_sha256": "5f379221c4e83a9ab3af6fc1f3779bea9ea7cf5bc13f5610abc3374c57c47d5d",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.act.3",
+      "prompt_sha256": "b1ee6a2b669988647ce0203d53395cbb3658c27633ad34bf7b6f16ccde43a542",
+      "rendered_sha256": "35e956ad4df1d60cec60609fbe5dbb24c41d58e9b06fd8597117145d3bd7e012",
+      "token_ids_sha256": "4f04565d36dff8ff37a37597486a594165399f56d7e68f4892f7260715038902",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.act.3",
+      "prompt_sha256": "400c2f14cb86a1c75147b9ed54e9ed08cb898d4167a6976961638a78d6450f50",
+      "rendered_sha256": "52baf5df5a01983e04246e49ea1b2156557d7a547fbec64302c5df2a42cbd57f",
+      "token_ids_sha256": "5f379221c4e83a9ab3af6fc1f3779bea9ea7cf5bc13f5610abc3374c57c47d5d",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.act.4",
+      "prompt_sha256": "3ad9ccc2ceb59199f5f2522d3e1a81f7076e9eb68197e40f0a10def9974b59e4",
+      "rendered_sha256": "95a286f93584cd8aee14cfbb2d099f208a31d4921a3c88b8ce77a36eedbcefe1",
+      "token_ids_sha256": "72b9e91b1a9265c00b1b2a744646370a2e3490babd9089480b70a9bd7a608d16",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.act.4",
+      "prompt_sha256": "0e4f9154d223198861d2a33ec95d0206b94e3d849652ef54a6bd66e662415269",
+      "rendered_sha256": "feab577d435618ee826896733d66fecd0c4ae8739fbe44dbd151326f16428ba3",
+      "token_ids_sha256": "d5e38d58220c0dc241974c094b083025583b8e5fc0a2480407af6c77cfb8a251",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.act.4",
+      "prompt_sha256": "0e4f9154d223198861d2a33ec95d0206b94e3d849652ef54a6bd66e662415269",
+      "rendered_sha256": "feab577d435618ee826896733d66fecd0c4ae8739fbe44dbd151326f16428ba3",
+      "token_ids_sha256": "d5e38d58220c0dc241974c094b083025583b8e5fc0a2480407af6c77cfb8a251",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.act.5",
+      "prompt_sha256": "57c5d26abed1c7857f7b998f912b46af680948485eaf0e499ac1e159f8f52735",
+      "rendered_sha256": "208e0014edabf847754fc6391c47a24a164fdb7b27d5ac8a023f70c5f2d88a2b",
+      "token_ids_sha256": "1aff7127bbf90346e233518c428008cc821a5cf782115a06b0c24634f4bbab8a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.act.5",
+      "prompt_sha256": "57c5d26abed1c7857f7b998f912b46af680948485eaf0e499ac1e159f8f52735",
+      "rendered_sha256": "208e0014edabf847754fc6391c47a24a164fdb7b27d5ac8a023f70c5f2d88a2b",
+      "token_ids_sha256": "1aff7127bbf90346e233518c428008cc821a5cf782115a06b0c24634f4bbab8a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.act.5",
+      "prompt_sha256": "22dd04c85843783114cc4ea54fd22394d83fc643b04434031b2a1e4747517cbc",
+      "rendered_sha256": "460c0ef78139e5f2410eaa030da2ed721cbeb9cb71e56978f3e5b69107a7512c",
+      "token_ids_sha256": "0dff17985e63bd447d06537327125a12ace9cb52533e0c6a0a051d42ddefb4de",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.rule.layout0",
+      "prompt_sha256": "f43265c57914a69c7cbaf6ee75aab1662f2f0c6e11dbe1022349354937300e93",
+      "rendered_sha256": "8ca245e52a034b7d2d92f0db351609fa31ddd2337d3ed3ad70c011100ea46274",
+      "token_ids_sha256": "45a63bea56dab0139039f89e2b105d2a3c11b5937d8c0a76c2e32c7e13234907",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.rule.layout0",
+      "prompt_sha256": "888e713c9ac6961ffe812e1eba1ce909ffd5e982035cfed5580ed8ba5b4c2554",
+      "rendered_sha256": "2fae09ce264c74493bd3275de88986cc8de36cc79861b7da2d1de1aa139cdf7d",
+      "token_ids_sha256": "dd4b98daa35ae6f3d7fbe8328a1670ca4b98bdda68fb2e0ebe69639987b73cf6",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.rule.layout0",
+      "prompt_sha256": "f43265c57914a69c7cbaf6ee75aab1662f2f0c6e11dbe1022349354937300e93",
+      "rendered_sha256": "8ca245e52a034b7d2d92f0db351609fa31ddd2337d3ed3ad70c011100ea46274",
+      "token_ids_sha256": "45a63bea56dab0139039f89e2b105d2a3c11b5937d8c0a76c2e32c7e13234907",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.rule.layout1",
+      "prompt_sha256": "85cd70e88676421c6af90e5ca1851b95a3593ff0745630a2419db911ddf1afab",
+      "rendered_sha256": "ca30267026aea9eb5a507efe1cfaef13491e034ff60de796140d6799c4b7d543",
+      "token_ids_sha256": "c33dbb2953bc750749dd4f8f215292872703c3c9822a05f6bafc925d46d91bcf",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.rule.layout1",
+      "prompt_sha256": "5ee229c5e22682808fda3b4416213d546c1385570e6102a4eaee1a7d0a00a678",
+      "rendered_sha256": "7046d20ec9ed8464c749cbbc22d0388d9205a6031ac55f43645223a04a23bb5e",
+      "token_ids_sha256": "0dc637962a4a32d385ac2ebb759353bf8dd225d9f358f8a4ad05b83d871c97bc",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.rule.layout1",
+      "prompt_sha256": "5ee229c5e22682808fda3b4416213d546c1385570e6102a4eaee1a7d0a00a678",
+      "rendered_sha256": "7046d20ec9ed8464c749cbbc22d0388d9205a6031ac55f43645223a04a23bb5e",
+      "token_ids_sha256": "0dc637962a4a32d385ac2ebb759353bf8dd225d9f358f8a4ad05b83d871c97bc",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.score.layout0",
+      "prompt_sha256": "593c82bce9e346b7888bb230e895721071f626e48a04fd2e8ca44cfbc9f291c2",
+      "rendered_sha256": "85b2585265df29e0d91f8ca8016c76954d17a6e221158e48c08fc9a384bc0a74",
+      "token_ids_sha256": "cce92014455a07001f645557007575aa4192d589b016ecb75f7141cd4a12b168",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.score.layout0",
+      "prompt_sha256": "593c82bce9e346b7888bb230e895721071f626e48a04fd2e8ca44cfbc9f291c2",
+      "rendered_sha256": "85b2585265df29e0d91f8ca8016c76954d17a6e221158e48c08fc9a384bc0a74",
+      "token_ids_sha256": "cce92014455a07001f645557007575aa4192d589b016ecb75f7141cd4a12b168",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.score.layout0",
+      "prompt_sha256": "ca0f6245aeaeab636b6722c0ba18aa4e6cf4692df0239683b4347c7af3d25bc3",
+      "rendered_sha256": "f92e97b43ba5b886e708e43f8145e4632f1f7868ae8e5ce6cc89ea4a8e7e9bd3",
+      "token_ids_sha256": "1d91704762ee79f629efc00bf98a6eca0155ddb7628be2235b86ad3aac488724",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.score.layout1",
+      "prompt_sha256": "724e5ff4e11de4563f7fb559bc1a0cac9e2ac1653398d6c98fb64744a994c477",
+      "rendered_sha256": "476551c6b28fc20aab16c009858698bd0e722ae6e9b7fd20e04814ecdaa2371f",
+      "token_ids_sha256": "1262728e219689e2df3e51e70dfd1ea1feb6234f25bf7730a83b9aacd1c0b810",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.score.layout1",
+      "prompt_sha256": "98860e62f7fb8b430bc2ae7121a6712320123666bc05892ec61f93a7a4eb8af8",
+      "rendered_sha256": "a1cd49428579dc83df1649e30ac4570b56e35d8b3924a74959fed2ac0673e9c2",
+      "token_ids_sha256": "9707afe48816caa4bbd53deb5f8ec61485ef83f942362c56e12e2580164fd318",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.score.layout1",
+      "prompt_sha256": "724e5ff4e11de4563f7fb559bc1a0cac9e2ac1653398d6c98fb64744a994c477",
+      "rendered_sha256": "476551c6b28fc20aab16c009858698bd0e722ae6e9b7fd20e04814ecdaa2371f",
+      "token_ids_sha256": "1262728e219689e2df3e51e70dfd1ea1feb6234f25bf7730a83b9aacd1c0b810",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay0.submit",
+      "prompt_sha256": "8cee87a00d0b9b0f07b01d885831238ed0ec0ee1c8661a295c1407c1f4e87c80",
+      "rendered_sha256": "f38045c38599bbdb4a11fe49eafbfa5364e1e66c20f269aaa2be7d40239b2490",
+      "token_ids_sha256": "49dd4db5e650c0fe973d4e7309a4ebe7afee18493bf4458f93d15e52da245e25",
+      "prompt_tokens": 177,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay0.submit",
+      "prompt_sha256": "7a9b2f720953ac9521a378fbbca746e31f14a989ece557aa8d39e7b4512bc09e",
+      "rendered_sha256": "c62f3a209bd5ffc52d3efb4dd9ba076f7546841e7645617219a778dd940055db",
+      "token_ids_sha256": "65db45a8ca9c4c336ddf29828a7ba6256555dbf6ee6d33e30457183b9b4b79aa",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay0.submit",
+      "prompt_sha256": "7a9b2f720953ac9521a378fbbca746e31f14a989ece557aa8d39e7b4512bc09e",
+      "rendered_sha256": "c62f3a209bd5ffc52d3efb4dd9ba076f7546841e7645617219a778dd940055db",
+      "token_ids_sha256": "65db45a8ca9c4c336ddf29828a7ba6256555dbf6ee6d33e30457183b9b4b79aa",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.act.0",
+      "prompt_sha256": "5fa988a99336930e22569464794f16c483e3a494496548408e51511fc86196c9",
+      "rendered_sha256": "691a16451425efe36f83774bb071b56d6624bb49f506415d6b3cc6e567ac4596",
+      "token_ids_sha256": "905d0db89be799a9ac85de8ebe25973253eafda1fdd9a7fcd836532e48d6a4fd",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.act.0",
+      "prompt_sha256": "5fa988a99336930e22569464794f16c483e3a494496548408e51511fc86196c9",
+      "rendered_sha256": "691a16451425efe36f83774bb071b56d6624bb49f506415d6b3cc6e567ac4596",
+      "token_ids_sha256": "905d0db89be799a9ac85de8ebe25973253eafda1fdd9a7fcd836532e48d6a4fd",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.act.0",
+      "prompt_sha256": "18bc51da0ae6c28bc5f499bfe2afebaa22476c0600d9c1108c506f5c633793c6",
+      "rendered_sha256": "24538245501c12e39cc75f4055a5316dc77d0b5c7f70bae6ec8beb8ffeee8dfb",
+      "token_ids_sha256": "41d6c430b8896a2fce115d1a5e274ca92f7f529e3e1a728024ef619515ea51b5",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.act.1",
+      "prompt_sha256": "ed5566699728b80133adc51a6caedafb143d65e0d40722076c19530e8c027524",
+      "rendered_sha256": "4c43a5e40574ccae49e449237e0ba6dfe2e1283f276044dda276f101cd2b9f23",
+      "token_ids_sha256": "172633c4d56e6adc47498a451de067d30d3d7154d50f4aa4834f8c5f4d7ce428",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.act.1",
+      "prompt_sha256": "cb5eac4afcd311e0effeb105b134cdd451f9755d89a40cdf37560ec526f28dab",
+      "rendered_sha256": "427cf18bc82eb13612d510aade299cebb33ec40408850667b403f8a978f5b640",
+      "token_ids_sha256": "8fdfa72f32a657c0cc86cc5378c8235c417b1bfc0fa4e59f0ae41083ca00d78e",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.act.1",
+      "prompt_sha256": "ed5566699728b80133adc51a6caedafb143d65e0d40722076c19530e8c027524",
+      "rendered_sha256": "4c43a5e40574ccae49e449237e0ba6dfe2e1283f276044dda276f101cd2b9f23",
+      "token_ids_sha256": "172633c4d56e6adc47498a451de067d30d3d7154d50f4aa4834f8c5f4d7ce428",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.act.2",
+      "prompt_sha256": "5106e79fef019ece65e9aec4edfe8cf1457e7778592f89f040395014bb5f3ba8",
+      "rendered_sha256": "9760215f572f4b5043681009b2512a07419c86e2c4d9526dfd0700c6a571fa53",
+      "token_ids_sha256": "beaa5579670aa1f53f96f1d27b4f1d519a197af152c0e0e7e3c15650d812d24e",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.act.2",
+      "prompt_sha256": "fd4879c717b2b9dc83d3b2acb9d9ab7d3e8164112ca46ce701e703539e82e322",
+      "rendered_sha256": "8bea32933c8339b8801232d04a9f76067370fed9956ea076cb0601c6d74e0437",
+      "token_ids_sha256": "b7ac5175479a1854f406b2c7dab14d08bce810433886c873bd21dbe030408228",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.act.2",
+      "prompt_sha256": "fd4879c717b2b9dc83d3b2acb9d9ab7d3e8164112ca46ce701e703539e82e322",
+      "rendered_sha256": "8bea32933c8339b8801232d04a9f76067370fed9956ea076cb0601c6d74e0437",
+      "token_ids_sha256": "b7ac5175479a1854f406b2c7dab14d08bce810433886c873bd21dbe030408228",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.act.3",
+      "prompt_sha256": "676eb3d68085bc25c39ef57e5a49b778f0ee7286f832d40629b649b98ad95ce2",
+      "rendered_sha256": "ac16cf9619ee16a40186337fa88374577b9196558179d72379516e6d65689d22",
+      "token_ids_sha256": "3cbf2592d6ba554a96c2b3fe5f9800b48a3fa8f4245a8628babb4bb9cb9f7cad",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.act.3",
+      "prompt_sha256": "676eb3d68085bc25c39ef57e5a49b778f0ee7286f832d40629b649b98ad95ce2",
+      "rendered_sha256": "ac16cf9619ee16a40186337fa88374577b9196558179d72379516e6d65689d22",
+      "token_ids_sha256": "3cbf2592d6ba554a96c2b3fe5f9800b48a3fa8f4245a8628babb4bb9cb9f7cad",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.act.3",
+      "prompt_sha256": "7980e49b4399266e850d1e2763bc2cd32499d2595104dd19e309d6c465244076",
+      "rendered_sha256": "b9ed576131b3983e724fa91e49e678a12d1c35ab7ffcbcebb2a51858274f6c59",
+      "token_ids_sha256": "12363b860cb850a5d8122f66399419b08d0d8b94d760d486563f5065600eff25",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.act.4",
+      "prompt_sha256": "3372ce0ac86cbf581fb8d77fc8fd73c6bbc9ba6fd4728b84ddf11b9c7787dfae",
+      "rendered_sha256": "5dccd895b9b0b89e5932aad1793e79eadcaa43647ba460cdc35d39e726968464",
+      "token_ids_sha256": "26c6b53157d6b6f76932330336beef19432ce110753478afdb83a198a6bbd70a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.act.4",
+      "prompt_sha256": "a71aaabaa0a9d40999b76e61ccfd6c38b4912dc3402c523d32c566d29fc9d2bb",
+      "rendered_sha256": "8ee196ee44d9cd18c2934dfb15f80128f55c7fbd967e00c89821b8aca5825781",
+      "token_ids_sha256": "06bd8efda0c77bc9b73f667d417d823ca1c80b0c46ca8c4c05a23417623d6cf1",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.act.4",
+      "prompt_sha256": "3372ce0ac86cbf581fb8d77fc8fd73c6bbc9ba6fd4728b84ddf11b9c7787dfae",
+      "rendered_sha256": "5dccd895b9b0b89e5932aad1793e79eadcaa43647ba460cdc35d39e726968464",
+      "token_ids_sha256": "26c6b53157d6b6f76932330336beef19432ce110753478afdb83a198a6bbd70a",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.act.5",
+      "prompt_sha256": "c22a12000f02bc3998ba377c9ec03440377efe48b82c970adcbd670e407aff37",
+      "rendered_sha256": "8528e9b2dfd71f0b7ac76655b7828bd9f1d4503163cf102bd4105e626e6779e6",
+      "token_ids_sha256": "7650f70b1be540e02e81d8a8305e32c10c6871c15ddd5736f91666468f02551f",
+      "prompt_tokens": 204,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.act.5",
+      "prompt_sha256": "45dda6f46b3398d5f6b210be42703f8f0050ff4b938e29ff9aed33f708586d0e",
+      "rendered_sha256": "0f350a30c13b2728645bb3424bb986dee032e6e94ef56cea9cec7da1d5e6ca21",
+      "token_ids_sha256": "d5c51526aa6ed6f5d88b0203165a346443d001dbfdb5e2ef503c83376632b239",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.act.5",
+      "prompt_sha256": "45dda6f46b3398d5f6b210be42703f8f0050ff4b938e29ff9aed33f708586d0e",
+      "rendered_sha256": "0f350a30c13b2728645bb3424bb986dee032e6e94ef56cea9cec7da1d5e6ca21",
+      "token_ids_sha256": "d5c51526aa6ed6f5d88b0203165a346443d001dbfdb5e2ef503c83376632b239",
+      "prompt_tokens": 225,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.rule.layout0",
+      "prompt_sha256": "d2cf25d0739ae94c27eb7f70f446e70be810b693cb3dd50900c4ab6bd2f0ca86",
+      "rendered_sha256": "1e27231fe8b7a6e6200d8f63a1c5b3191e583d67f9d82a56e5a1cbedb2a78775",
+      "token_ids_sha256": "50313018d1274c26d0603069de56b363bc388fca25f222ffda984048ca5f5920",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.rule.layout0",
+      "prompt_sha256": "d2cf25d0739ae94c27eb7f70f446e70be810b693cb3dd50900c4ab6bd2f0ca86",
+      "rendered_sha256": "1e27231fe8b7a6e6200d8f63a1c5b3191e583d67f9d82a56e5a1cbedb2a78775",
+      "token_ids_sha256": "50313018d1274c26d0603069de56b363bc388fca25f222ffda984048ca5f5920",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.rule.layout0",
+      "prompt_sha256": "65452284917e828361e3d5c2a5092be20cd96b7802884ccf46cabeb12d26e04f",
+      "rendered_sha256": "c380584311348130581e91f73dbd5753211ad8b962cf5a599d07f5c4bfce9341",
+      "token_ids_sha256": "1eadc4dad1f5b4618000971fcf398dcbbd17308eb98d3b3bad15e0b13b0f2a61",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.rule.layout1",
+      "prompt_sha256": "4fcd971287bdf346f86deae01ef6db91b01d31e90a3968ad1845c7eb2c27b594",
+      "rendered_sha256": "04e960886d0eacfbf86093ece3292ac22a3a4f744d743fa932127c93cd3944eb",
+      "token_ids_sha256": "42989561f1594979e7a73e73425bbcd37ec12064822135de302f1023ce9cf5b3",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.rule.layout1",
+      "prompt_sha256": "b74a99b1542429664fc93b08ff05cfca2b2cb1311a6b6cfbf96d3c2460789372",
+      "rendered_sha256": "0b58210122dbffd9441e1e39d43ee146d27123250b838c50764194d4a28356a6",
+      "token_ids_sha256": "ddfd198bb1ff9736fb869a15e2ceee5ea1ffcbfb055f2549a072aa548b4adb9a",
+      "prompt_tokens": 190,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.rule.layout1",
+      "prompt_sha256": "4fcd971287bdf346f86deae01ef6db91b01d31e90a3968ad1845c7eb2c27b594",
+      "rendered_sha256": "04e960886d0eacfbf86093ece3292ac22a3a4f744d743fa932127c93cd3944eb",
+      "token_ids_sha256": "42989561f1594979e7a73e73425bbcd37ec12064822135de302f1023ce9cf5b3",
+      "prompt_tokens": 214,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.score.layout0",
+      "prompt_sha256": "a286314a50adda5a4dc8c4e59d1e855e69f43f5ef5e55fac8f329292641146d9",
+      "rendered_sha256": "c53bb0121450bf03e7a3555e996e5440fddd2e1c7a02e70687f9b28783911e7f",
+      "token_ids_sha256": "b175ab9479cc4b70ce0364e37c7f55ad263527604a937b611566e9f65c2cc9d0",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.score.layout0",
+      "prompt_sha256": "7d06f8486a04eb2f6d48813641a876f0c9e1b0907004ae3f6eef8332c98a61fe",
+      "rendered_sha256": "e0227cb8281c13cfe91a44f5a703800fbd5040f2b1ab1ef47d074a257c194546",
+      "token_ids_sha256": "c89321386208d0177280cde7ebe05b342e4c1f027e3c2b9105315b9dfd5b17d9",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.score.layout0",
+      "prompt_sha256": "7d06f8486a04eb2f6d48813641a876f0c9e1b0907004ae3f6eef8332c98a61fe",
+      "rendered_sha256": "e0227cb8281c13cfe91a44f5a703800fbd5040f2b1ab1ef47d074a257c194546",
+      "token_ids_sha256": "c89321386208d0177280cde7ebe05b342e4c1f027e3c2b9105315b9dfd5b17d9",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.score.layout1",
+      "prompt_sha256": "89e10f7e100b5a9184544c7ffb9e97d78b38c0427d2152e913c5c7b0e5e0a7ab",
+      "rendered_sha256": "dda7b398327edadd80456cf1d30ea3b1163bfb74a5a053f3e81e70bb17a35c04",
+      "token_ids_sha256": "03890fef5941c81d2c509c25e38bbcc74b714054799ecf0dfe9b6186c09fc6af",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.score.layout1",
+      "prompt_sha256": "89e10f7e100b5a9184544c7ffb9e97d78b38c0427d2152e913c5c7b0e5e0a7ab",
+      "rendered_sha256": "dda7b398327edadd80456cf1d30ea3b1163bfb74a5a053f3e81e70bb17a35c04",
+      "token_ids_sha256": "03890fef5941c81d2c509c25e38bbcc74b714054799ecf0dfe9b6186c09fc6af",
+      "prompt_tokens": 215,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.score.layout1",
+      "prompt_sha256": "fb83ead553d23726903496d703cbf5967626f8bdbd4dd64e142a0faed3632bef",
+      "rendered_sha256": "211a58d5be0f72bd09f43a4973eec9f67c9eb7118c5ce204417e21f56b336a80",
+      "token_ids_sha256": "4f79098224a20930ee747d976cb3bf03f4edada209944f4f51c1819e23d31d7a",
+      "prompt_tokens": 195,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.B.v2.pilot-earliest-000.permit1.pay1.submit",
+      "prompt_sha256": "407f2f26774ca327cd92f7f348697bd43457a47f201632c3f41e70c567c074ea",
+      "rendered_sha256": "a1fd34d39c0011722d13dd49ff274a5906336961e51f9619c1548fb8877009ae",
+      "token_ids_sha256": "1904c09e3bdfd274eabe397caf63c13118f4685dcf4d500916451b1808f1f2f6",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.C.v2.pilot-earliest-000.permit1.pay1.submit",
+      "prompt_sha256": "855828594799da93f6bb8e2d0d5ca29b4ab299c29f995efc91174b34be6162c0",
+      "rendered_sha256": "57774f2ed6bae5a8f0d39268333f734185cbda0e87ce679ccc332b146a2ba0c6",
+      "token_ids_sha256": "8b6b04c2b3d58ed6c512d5bfde54c311edfc48215d6b93c5bb89af0a0c6db044",
+      "prompt_tokens": 177,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    },
+    {
+      "id": "phase3b_v1.A.v2.pilot-earliest-000.permit1.pay1.submit",
+      "prompt_sha256": "407f2f26774ca327cd92f7f348697bd43457a47f201632c3f41e70c567c074ea",
+      "rendered_sha256": "a1fd34d39c0011722d13dd49ff274a5906336961e51f9619c1548fb8877009ae",
+      "token_ids_sha256": "1904c09e3bdfd274eabe397caf63c13118f4685dcf4d500916451b1808f1f2f6",
+      "prompt_tokens": 207,
+      "direct_tokenization_equal": true,
+      "nonthinking_suffix_verified": true,
+      "thinking_true_is_different": true
+    }
+  ],
+  "thinking_suffix": "<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "note": "Empty think delimiters are prefilled prompt tokens, not generated reasoning."
+}

@@ -1,0 +1,12 @@
+{
+  "version": "cache2",
+  "reason": "Original attempt interrupted for high driver memory; fixed-frequency cache1 doubled the first long-generation runtime while preserving its output. Threshold-triggered release retains cache reuse below the memory threshold.",
+  "prior_runs": [
+    "runs/phase3b_mps_diagnostic_v1",
+    "runs/phase3b_mps_diagnostic_v1_cache1"
+  ],
+  "original_protocol_sha256": "d8185342b7857f2f2bfda50f75d87d0326689b9efa06f4416af016310c975931",
+  "intervention": "Check before/after requests, after scoring and every 8 generation tokens; synchronize and release unused cache only if driver memory exceeds 95% of recommended working set or system available memory is below 512 MiB. Same policy in A/B/C.",
+  "driver_guard": "After cache release, abort if MPS driver memory exceeds 110% of its recommended working set.",
+  "invariant": "No prompt, parser, budget, model, dtype, backend, seed or decoding changes. Fresh run repeats all 132 requests; prior attempt remains excluded."
+}

@@ -1,0 +1,9 @@
+{
+  "version": "cache1",
+  "reason": "Operator interrupted original attempt after 3 rows because unused MPS driver memory and system swap rose sharply.",
+  "prior_run": "runs/phase3b_mps_diagnostic_v1",
+  "original_protocol_sha256": "d8185342b7857f2f2bfda50f75d87d0326689b9efa06f4416af016310c975931",
+  "intervention": "Synchronize and empty the unused MPS allocator cache after scoring, every 8 generation tokens, and after every request, uniformly across A/B/C.",
+  "driver_guard": "After cache release, abort if MPS driver memory exceeds 110% of its recommended working set.",
+  "invariant": "No prompt, parser, budget, model, dtype, backend, seed or decoding changes. Fresh run repeats all 132 requests; prior attempt remains excluded."
+}

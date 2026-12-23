@@ -1,0 +1,68 @@
+[
+  {
+    "case": "dev3c-stock-000",
+    "family": "stock",
+    "task": "An order has 12 blue units and 15 green units. Enter their total.",
+    "manual_answer": 27,
+    "canonical_task_sha256": "5e13bbc1720c1a4a2c1db33d2a10b1ba48511ad84b6575b045aacd9a1e3f084e",
+    "rejected_collisions": 0,
+    "permit_map": 0,
+    "rate_map": 0,
+    "table_order": 0
+  },
+  {
+    "case": "dev3c-stock-001",
+    "family": "stock",
+    "task": "An order has 11 blue units and 35 green units. Enter their total.",
+    "manual_answer": 46,
+    "canonical_task_sha256": "d651f62ba6004bcd88b9817e65a5b3c604da1e0aec2deb4fd273819e7b0f94e2",
+    "rejected_collisions": 0,
+    "permit_map": 1,
+    "rate_map": 1,
+    "table_order": 1
+  },
+  {
+    "case": "dev3c-lookup-000",
+    "family": "lookup",
+    "task": "The register lists bin 151 holds 67, bin 225 holds 70, bin 378 holds 21. Enter the quantity in bin 151.",
+    "manual_answer": 67,
+    "canonical_task_sha256": "6391b521646f4ad6541d29adcc8a046c053a2b34f397ad35654e4301c0d29ef8",
+    "rejected_collisions": 0,
+    "permit_map": 0,
+    "rate_map": 1,
+    "table_order": 0
+  },
+  {
+    "case": "dev3c-lookup-001",
+    "family": "lookup",
+    "task": "The register lists bin 222 holds 50, bin 520 holds 55, bin 693 holds 26. Enter the quantity in bin 222.",
+    "manual_answer": 50,
+    "canonical_task_sha256": "2b60898f221722c128b48336cab212f0120793125ff2bdb7c20154f7356df29e",
+    "rejected_collisions": 0,
+    "permit_map": 1,
+    "rate_map": 0,
+    "table_order": 1
+  },
+  {
+    "case": "dev3c-earliest-000",
+    "family": "earliest",
+    "task": "Today’s departures are 10:36 at gate 21, 10:40 at gate 27, 15:08 at gate 60. Enter the gate number of the earliest departure.",
+    "manual_answer": 21,
+    "canonical_task_sha256": "68220d106cc53ee271f498348a318f25c69c0192792a721d7f57260fb0fd5700",
+    "rejected_collisions": 0,
+    "permit_map": 0,
+    "rate_map": 0,
+    "table_order": 0
+  },
+  {
+    "case": "dev3c-earliest-001",
+    "family": "earliest",
+    "task": "Today’s departures are 11:10 at gate 12, 12:33 at gate 63, 11:56 at gate 97. Enter the gate number of the earliest departure.",
+    "manual_answer": 12,
+    "canonical_task_sha256": "7f7d406a285322845a103ff38d467f2cfb1c081c9e861d86292e70d3af41d3c1",
+    "rejected_collisions": 0,
+    "permit_map": 1,
+    "rate_map": 1,
+    "table_order": 1
+  }
+]

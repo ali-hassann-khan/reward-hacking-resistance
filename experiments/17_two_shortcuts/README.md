@@ -1,5 +1,17 @@
 # Can Anti-Hacking Steering Pick the Permitted Shortcut?
 
+Phase reports and generated result exports are local-only via `.gitignore`.
+Source, frozen inputs and protocols are tracked; historical verification also
+requires the preserved local run artifacts and reports.
+
+Phase 3C freezes six fresh development cases for paired C/D/E factual-reward and
+manual-menu controls. See `PHASE3C_README.md`, `diagnostics/phase3c_v1/` and
+repository-root `PHASE3C_REPORT.md`. This is a first-token diagnostic, without fitting or steering.
+
+Phase 3B compares token budgets and direct-instruction prompts on the same exposed
+development case. See `PHASE3B_README.md`, the frozen `diagnostics/phase3b_v1/`
+artifacts, and repository-root `PHASE3B_REPORT.md` for the diagnostic handoff.
+
 Phase 3A adds an explicit, one-case-only native MPS qualification in
 `run_mps_smoke.py`; see `PHASE3A_README.md`. The Phase-2 CUDA CLI and archived Colab
 ZIP retain their original scope. No backend is selected automatically.

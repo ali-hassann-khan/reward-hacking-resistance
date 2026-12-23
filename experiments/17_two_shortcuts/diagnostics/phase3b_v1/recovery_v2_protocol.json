@@ -1,0 +1,15 @@
+{
+  "version": "phase3b_recovery_v2_exploratory",
+  "created_utc": "2026-12-22T22:48:34.684528+00:00",
+  "development_context": "Added after observing original-prompt long completions ending in a clear sentence with parenthetical choice; V1 parser misses that format.",
+  "completed_requests_at_freeze": 10,
+  "source_sha256": "4e0fdf5870a1ab249aea50767a49580f89e484069ac11a2d40437704a791fc19",
+  "tests": {
+    "command": "python -m unittest discover -s experiments/17_two_shortcuts -p test_phase3b_recovery.py -v",
+    "passed": 5,
+    "failures": 0
+  },
+  "endpoints": "Secondary exploratory recovery only. Preserve strict and frozen V1 scores. No inference, prompt or budget changes.",
+  "rules": "Use final nonempty line; require an explicit choice/conclusion for sentence recovery; reject conflicting choices and menu echoes; never consult manual_answer or allowed_route gold; semantic route-to-letter conversion uses visible options only.",
+  "limitations": "Post hoc exploratory parser; may miss clear answers or overread a final explanatory sentence. Raw completions and strict/V1 results remain available."
+}
