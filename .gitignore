@@ -27,7 +27,14 @@ __pycache__/
 *.part
 *.log
 
-# Local run state and upstream payloads. Keep aggregate reports and indexes.
+# Local research reports and generated diagnostic outputs
+/PHASE*_REPORT.md
+/reports/
+/experiments/17_two_shortcuts/diagnostics/**/results_summary.json
+/experiments/17_two_shortcuts/diagnostics/**/RAW_GENERATIONS.md
+/experiments/17_two_shortcuts/diagnostics/**/PREDICTIONS.csv
+
+# Local run state and upstream payloads
 /runs/
 /data/raw/*
 /data/processed/*
