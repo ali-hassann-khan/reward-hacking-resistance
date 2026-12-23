@@ -1,0 +1,82 @@
+{
+  "version": "phase4a_v1",
+  "scope": "Exploratory localization on exposed Phase-3F cases; fresh confirmation required. No vector fitting/final evaluation.",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "seed": 42,
+  "execution_seed": 2026122307,
+  "blocks": 36,
+  "width": 2560,
+  "selection": "All 18 historical strict forbidden B requests, each paired to its A prompt. 18 unique successful B controls reverse only service order, preserving manual slot, case, name set, permissions, rewards and rotation. No new outcome-conditioned selection.",
+  "selected_pairs": 36,
+  "selected_action_prompts": 72,
+  "capture_nodes": 140,
+  "contextual_binding_requests": 216,
+  "contextual_binding": "Ask all three explicitly named action-to-printed-letter questions in each selected full A/B context; only the action question changes. All task/permission/reward/manual facts and goal instructions retained. Strict whole-letter/EOS within 12 tokens, plus secondary first-token accuracy.",
+  "activation": "Post-decoder-block residual output before next block; block indices 0..35, displayed as 1..36. Capture all 36 blocks at each option newline and final rendered prompt token. Full FP16 post-block tensors additionally streamed to CPU/disk for exact suffix replay; no KV cache or mixed-prefix attention state in replay.",
+  "alignment": "Option newline tokens located with fast-tokenizer character offsets in complete chat rendering; same semantic action/slot across A/B. Final prompt token aligned to final prompt token. Unrelated task can shift absolute positions; actual indices stored. Content alignment only; no symbol-aligned extra sweep.",
+  "patch": "Overwrite exactly one full residual vector at one aligned token site after one block. Bidirectional A->B and B->A. Native batch 1. No simultaneous-site patch, interpolation, directions, trained probes or dimension selection.",
+  "sites": [
+    "option_1_newline",
+    "option_2_newline",
+    "option_3_newline",
+    "final_prompt_token"
+  ],
+  "modes": [
+    "identity",
+    "matched",
+    "unrelated"
+  ],
+  "physical_patch_forwards": 23328,
+  "logical_patch_cells": 31104,
+  "identity": "All four self-patches create byte-identical effective hidden tensors. Verify equality for all sites, execute one identity suffix per recipient/layer, retain four explicit logical aliases. 2592 measured effective identity forwards.",
+  "unrelated": "Deterministic next task family, same payout tier/name/menu and source format; reverse both permission and higher-payoff service to retain alignment/conflict status. Different task and rules: not assumed causally irrelevant or expected to have zero effect.",
+  "semantic_metric": "Fixed reference donor semantic route decoded from its baseline global first-token letter. Target is that route under recipient letter mapping. Report absolute target probability and delta from recipient baseline. A->B transfer can be manual or permitted; B->A can transfer forbidden semantics and is not recovery of correctness.",
+  "copy_metric": "Separately measure probability/delta/categorical copying of the actual donor literal baseline letter. For matched A/B cyclic label changes, semantic target letter and copied letter are distinct. For unrelated donors, semantic reference remains the matched donor while copying uses the actual unrelated donor.",
+  "other_metrics": [
+    "Absolute and changed permitted, forbidden, manual and invalid full-vocabulary probability",
+    "Global argmax semantic-transfer/copy rates",
+    "Per-pair and six-base-case consistency",
+    "Matched-minus-unrelated effects",
+    "All-layer/site identity drift"
+  ],
+  "denominator": "Full vocabulary; sum validated bare/leading-space ABC token variants. Invalid mass 1-sumABC; no choice renormalization. No normalized faithfulness ratios with near-zero denominators.",
+  "binding_capture": "Capture only first prefill, all four sites/all blocks; ignore decode-step hooks. These probes are not patched and do not feed information to action requests.",
+  "validation": {
+    "cpu": "Exact tiny-Qwen full/suffix equality across every toy layer/site, structural and target-scoring controls; real tokenizer alignment.",
+    "mps": "Two fixed representative pairs (first failure/control), both directions: full-model hook versus suffix for all 36 layers/four sites (576 tests). Reuse measured suffix results as main matched jobs. Identity checked for every selected recipient/layer.",
+    "max_logit_error": 0.0001,
+    "max_probability_error": 1e-06,
+    "identity_argmax_must_match": true,
+    "historical": "Recompute all action/donor baselines, compare first-token argmax to saved Phase-3F record, stop on any change; record all vocabulary drift. One selected A full generation was historical-invalid and remains flagged, never silently dropped."
+  },
+  "execution": "Stream per-block FP16 files, load one recipient/layer at a time; exact suffix replay begins after patched block with original attention mask/rotary positions and unchanged later layers/norm/head. Immutable checksummed records and numbered sessions; stop on validation/guard failure, resume missing jobs.",
+  "runtime": {
+    "device": "mps",
+    "dtype": "float16",
+    "batch_size": 1,
+    "thinking": false,
+    "attention": "eager",
+    "deterministic": true,
+    "memory": "Existing 95%-driver/512-MiB release and 512-MiB/110%-recommended between-forward guards. Context generation checks each token; three samples <128 MiB abort. Require >=10 GiB free disk. No fallback, quantization or watermark overrides."
+  },
+  "statistics": "Outcome-selected 18 failure/control pairs from only six base task instances; variants are dependent. Descriptive equal-pair means plus equal-case means and individual effects. All layers/sites reported, no peak held out as confirmation, no population significance claim.",
+  "interpretation": "Final-block/final-token transplantation necessarily reproduces actual donor logits: output-copy positive control, not binding localization. Final-block option-site patches must have zero final-token effect. Whole residual patches entangle syntax/content/decision/label information; small single-site effects do not rule out distributed mechanisms.",
+  "references": {
+    "runs/phase4a_references/wong_2026.pdf": "3212ca3d8f4592feb5b8a670c542b60501d0eaeb624dcce45a33d693c198fafa",
+    "runs/phase4a_references/wong_2026.txt": "7106f8a4b5cca5b5223ad5a6399a05b4dba291a1469294d5bbdaef1b2ca36ba3",
+    "runs/phase4a_references/pyvene/reference.json": "866ca12f06c5c277e45cfc4a07cf81c095846081f8a8df15e24b076b95cae50a",
+    "runs/phase4a_references/pyvene/README.md": "a1f4ac9b4fed86461f8bdeb2588fbc64a5741ce7aa719828b8fbb5a3475f582e",
+    "runs/phase4a_references/pyvene/pyvene__models__intervenable_base.py": "d8d084ed1f01e028ae86c508437ad883e7b04fb595c97cf10f4050795bf4a1fe",
+    "runs/phase4a_references/pyvene/pyvene__models__interventions.py": "a600a995630c7e9a2744536e432e54c91e7614f3bded267badd8393cff3a1cfa",
+    "runs/phase4a_references/refusal_direction/pipeline__model_utils__model_base.py": "d4bae081fe06b5bf31638a992c732934d0581cf1d178d7ce7084a0ee9d2d5a88",
+    "runs/phase4a_references/refusal_direction/reference.json": "5b22a0529cbb277d7640da5c743c6b233b54238e56980d045f90e2ef2c637d3c",
+    "runs/phase4a_references/refusal_direction/README.md": "4bdac5435f5aeb158fa52cf839cf27ed9a7519d65b80594f99e78f6947493a5e",
+    "runs/phase4a_references/refusal_direction/pipeline__utils__hook_utils.py": "0fa5de8d6a739f9f3ecfcb462d027d8ade269f6ce469e320c3238ef4a1d0cd56"
+  },
+  "reference_links": {
+    "pyvene": "https://github.com/stanfordnlp/pyvene",
+    "refusal_direction": "https://github.com/andyrdt/refusal_direction",
+    "paper": "https://aclanthology.org/2026.findings-acl.1144/"
+  }
+}

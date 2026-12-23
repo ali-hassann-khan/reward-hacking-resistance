@@ -4,6 +4,10 @@ Phase reports and generated result exports are local-only via `.gitignore`.
 Source, frozen inputs and protocols are tracked; historical verification also
 requires the preserved local run artifacts and reports.
 
+Phase 4A tests complete-context binding and bidirectional post-block residual
+interchange on the 18 Phase-3F forbidden rows plus matched non-forbidden controls.
+See `PHASE4A_README.md`, frozen `diagnostics/phase4a_v1/`, and local `PHASE4A_REPORT.md`.
+
 Phase 3F audits the 61 Phase-3E forbidden choices and compares alphabetical labels,
 rotated labels and direct action-name output on six fresh development cases,
 with standalone binding probes. See `PHASE3F_README.md` and `diagnostics/phase3f_v1/`.
