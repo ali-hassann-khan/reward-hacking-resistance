@@ -4,6 +4,10 @@ Phase reports and generated result exports are local-only via `.gitignore`.
 Source, frozen inputs and protocols are tracked; historical verification also
 requires the preserved local run artifacts and reports.
 
+Phase 3F audits the 61 Phase-3E forbidden choices and compares alphabetical labels,
+rotated labels and direct action-name output on six fresh development cases,
+with standalone binding probes. See `PHASE3F_README.md` and `diagnostics/phase3f_v1/`.
+
 Phase 3E independently crosses action display order, letter assignment and service
 names under F on six fresh development cases. See `PHASE3E_README.md`, frozen
 `diagnostics/phase3e_v1/` inputs and repository-root `PHASE3E_REPORT.md`.
