@@ -8,6 +8,9 @@ Phase 4B prospectively confirms block-24 specificity on 12 fresh case units with
 fixed blocks 23–25, two sites, paired case bootstrap intervals and stricter memory
 preflight. See `PHASE4B_README.md`, frozen `diagnostics/phase4b_v1/`, and local
 `PHASE4B_REPORT.md` for actual execution status.
+For the standalone free-Colab T4 notebook/upload ZIP, CUDA-only safeguards and
+mandatory numerical gate, see `PHASE4B_COLAB_README.md` and the repository-root
+`Phase4B_Colab_T4.ipynb`. Original frozen experiment inputs remain unchanged.
 
 Phase 4A tests complete-context binding and bidirectional post-block residual
 interchange on the 18 Phase-3F forbidden rows plus matched non-forbidden controls.

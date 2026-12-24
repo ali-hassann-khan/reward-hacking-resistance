@@ -21,7 +21,7 @@ def export_csv(path, rows):
         writer.writerows(rows)
 
 
-def audit(run, data):
+def audit(run, data, expected_device='mps:0', allow_interrupted_sessions=False):
     meta = json.loads((run/'metadata.json').read_text())
     frozen = json.loads((FROZEN/'FREEZE.json').read_text())
     if digest(meta['identity']) != meta['signature'] or meta['identity']['sources'] != frozen['source_sha256']:
@@ -126,6 +126,14 @@ def audit(run, data):
         raise ValueError('Validation coverage mismatch')
     sessions = []
     for folder in sorted((run/'sessions').glob('session_*')):
+        if not (folder/'summary.json').exists() and allow_interrupted_sessions:
+            if (folder/'runtime.json').exists():
+                r=json.loads((folder/'runtime.json').read_text())
+                if r['parameter_devices'] != [expected_device] or r['parameter_dtypes'] != ['torch.float16'] or r['parameter_count'] != 4022468096:
+                    raise ValueError('Interrupted runtime/model substitution')
+            sessions.append(dict(status='INTERRUPTED',source=str(folder),
+                                 note='Runtime terminated before final telemetry/summary backup; no missing data fabricated'))
+            continue
         s = json.loads((folder/'summary.json').read_text())
         if sha(folder/'memory_samples.jsonl') != s['telemetry_sha256']:
             raise ValueError('Telemetry changed')
@@ -133,7 +141,7 @@ def audit(run, data):
             raise ValueError('Inference preceded freeze')
         if (folder/'runtime.json').exists():
             r = json.loads((folder/'runtime.json').read_text())
-            if r['parameter_devices'] != ['mps:0'] or r['parameter_dtypes'] != ['torch.float16'] or r['parameter_count'] != 4022468096:
+            if r['parameter_devices'] != [expected_device] or r['parameter_dtypes'] != ['torch.float16'] or r['parameter_count'] != 4022468096:
                 raise ValueError('Model/runtime substitution')
         sessions.append(s)
     if not sessions or sessions[-1]['status'] != 'COMPLETE':
