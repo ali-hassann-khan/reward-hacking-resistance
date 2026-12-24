@@ -23,6 +23,27 @@ CPU offload or automatic device substitution. Torch 2.7.1 CUDA 12.6 and Transfor
 4.53.3 are pinned. TF32 and FP16 reduced-precision reductions are disabled;
 deterministic operations and CUBLAS_WORKSPACE_CONFIG=:4096:8 are recorded.
 
+The CUDA adapter loads the explicit Qwen3ForCausalLM class from the same pinned
+Transformers version. This bypasses AutoModel's unrelated configuration registry;
+model weights, Qwen implementation, precision and inference settings are unchanged.
+Setup removes optional timm along with torchvision and checks the Qwen import in
+a fresh process before downloading weights. A CPU regression test loads and
+replays a locally saved tiny random Qwen while forbidding vision imports and
+AutoModel registry enumeration.
+
+If an earlier notebook fails with Gemma3nConfig -> timm -> missing torchvision
+at LOADING with zero baselines/patches, run this in a new Colab cell:
+
+```python
+import subprocess, sys
+subprocess.check_call([sys.executable, '-m', 'pip', 'uninstall', '-y', 'timm'])
+```
+
+Then rerun the mandatory numerical QA cell. Keep the same notebook/package to
+retain its checkpoint signature and downloaded model cache. Do not edit signed
+package files or relax QA. The rebuilt notebook has a new package identity and
+separate checkpoint namespace; never mix records between package versions.
+
 CUDA preflight requires 10.5 GiB free VRAM, 3 GiB available host RAM and 50 GiB free
 disk before loading. Runtime guards require 1 GiB usable GPU and available host
 reserve, plus 8 GiB disk reserve. A supervisor monitors host loading pressure.

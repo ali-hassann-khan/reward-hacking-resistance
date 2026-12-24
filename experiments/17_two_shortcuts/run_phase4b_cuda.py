@@ -46,9 +46,15 @@ def checked_difference(left, right, groups, top_required=False):
     return dict(logits=diff, probability_error=probability)
 
 
+def qwen_model_class():
+    # The pinned AutoModel registry enumerates unrelated configurations on load.
+    # Use the exact same Qwen implementation without importing vision models.
+    from transformers import Qwen3ForCausalLM
+    return Qwen3ForCausalLM
+
+
 def load_cuda_model(torch):
-    from transformers import AutoModelForCausalLM
-    net = AutoModelForCausalLM.from_pretrained(MODEL, revision=REVISION, token=False,
+    net = qwen_model_class().from_pretrained(MODEL, revision=REVISION, token=False,
         local_files_only=True, trust_remote_code=False, use_safetensors=True,
         torch_dtype=torch.float16, low_cpu_mem_usage=True, device_map={'':'cuda:0'},
         attn_implementation='eager').eval()
@@ -278,11 +284,14 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('run_dir',type=Path)
     p.add_argument('--download',action='store_true')
+    p.add_argument('--check-imports',action='store_true',help='Check Qwen imports without downloading/loading weights')
     p.add_argument('--qualify-only',action='store_true')
     p.add_argument('--backup-dir',type=Path)
     p.add_argument('--worker',type=int,help=argparse.SUPPRESS)
     a=p.parse_args()
     os.environ.setdefault('HF_HUB_CACHE',str(ROOT/'hf_cache'))
+    if a.check_imports:
+        print('Text-only model import PASS: '+qwen_model_class().__name__); return
     if a.download:
         os.environ['HF_HUB_OFFLINE']='0'; download_model(); return
     os.environ['HF_HUB_OFFLINE']='1'

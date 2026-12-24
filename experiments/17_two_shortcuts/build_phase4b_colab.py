@@ -118,14 +118,17 @@ del EMBEDDED_PAYLOAD,raw
     code("""
     #@title Install pinned text-only CUDA dependencies
     import importlib.metadata, subprocess
-    # Avoid incompatible optional media binaries after the Torch version change.
+    # Remove timm too: its presence makes the AutoModel registry import torchvision.
     subprocess.check_call([sys.executable,'-m','pip','uninstall','-y',
-                           'torchvision','torchaudio','torchtext','librosa'])
+                           'timm','torchvision','torchaudio','torchtext','librosa'])
     subprocess.check_call([sys.executable,'-m','pip','install','--no-cache-dir','--quiet',
                            'torch==2.7.1','--index-url','https://download.pytorch.org/whl/cu126'])
     subprocess.check_call([sys.executable,'-m','pip','install','--no-cache-dir','--quiet',
                            '-r',str(HERE/'requirements-phase4b-t4.txt')])
     print('Torch:',importlib.metadata.version('torch'))
+    # Fail here, before the model download, if the text-only import path is broken.
+    subprocess.check_call([sys.executable,str(HERE/'run_phase4b_cuda.py'),str(RUN),
+                           '--check-imports'],cwd=BASE)
     # Workers run in fresh processes: notebook kernel does not retain model VRAM.
     """)
     code("""
@@ -318,6 +321,7 @@ def main():
         qa='Supplemental outputs excluded from estimand; canonical original execution order unchanged. Same logit 1e-4/probability 1e-6 bounds; no relaxation.',
         resume='Use identical package; software/model signature fixed. Driver/UUID logged per session; repeat QA and exact saved activation checks before resuming.',
         history='Original preservation manifest retained; historical arrays omitted and not claimed audited in Colab.',
+        model_loader='Explicit Qwen3ForCausalLM; same pinned implementation, bypass unrelated AutoModel registry. Text-only setup removes timm; import check precedes downloads.',
         sources={n:sha(HERE/n) for n in sorted(selected) if n not in SOURCES})
     files[prefix+'CUDA_ADAPTER.json']=json.dumps(adapter,indent=2,sort_keys=True).encode()
     manifest=dict(schema=1,files={n:hashlib.sha256(b).hexdigest() for n,b in sorted(files.items())})
