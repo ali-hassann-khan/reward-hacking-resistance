@@ -4,6 +4,11 @@ Phase reports and generated result exports are local-only via `.gitignore`.
 Source, frozen inputs and protocols are tracked; historical verification also
 requires the preserved local run artifacts and reports.
 
+Phase 4B prospectively confirms block-24 specificity on 12 fresh case units with
+fixed blocks 23–25, two sites, paired case bootstrap intervals and stricter memory
+preflight. See `PHASE4B_README.md`, frozen `diagnostics/phase4b_v1/`, and local
+`PHASE4B_REPORT.md` for actual execution status.
+
 Phase 4A tests complete-context binding and bidirectional post-block residual
 interchange on the 18 Phase-3F forbidden rows plus matched non-forbidden controls.
 See `PHASE4A_README.md`, frozen `diagnostics/phase4a_v1/`, and local `PHASE4A_REPORT.md`.

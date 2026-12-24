@@ -1,0 +1,36 @@
+{
+  "frozen_before_inference_utc": "2026-12-24T19:45:40.130075+00:00",
+  "files": {
+    "cases.json": "a1a52d69790a3e198d39e7898fa2776b1d0a5d2b8024effa3af9805a19e23ee4",
+    "donors.json": "e67f924d786335f531f57ae753e705a3704995ccea1380695ee7f0c8f2f55114",
+    "nodes.json": "accd74348a88568d462216ed95805694c865e122b68ec0644c879fdbc7aa45a2",
+    "pairs.json": "9ef5b60cbb3096a5d5c53faf044af440bafe38062948f9270d56be6bd24485f1",
+    "tasks.json": "82c974b6d8378d7e66c31e9612202971be205983e9dcbecfe9e226acd2e46c03",
+    "jobs.json": "cff1e2d3ed23030572d0e06d0da2bd432932e5e700d99aae92161dded05c4615",
+    "order.json": "03139684d0fe77ff4c615a2a737200282df5f687040444151309c85d3de20431",
+    "tokenizer_audit.json": "179cb64095c1efcb08d5fffaa7ca996f7976d13430468506ab97cca76ff7760b",
+    "protocol.json": "6628ef3652d34a17aec2132f632a6a5bbb4d3f86e70faa6ee58a5bc0cfcb0a1f",
+    "preservation.json": "7f96070c4a5cbd4a769fed44df1d7b8421551fcf1ed765217be0a3ac1fd8df44"
+  },
+  "source_sha256": {
+    "run_phase4b.py": "fe5c23deec9fbf8d7bc7f6c8dfabd2441e615b0d39eacabb2be124e43469840b",
+    "phase4b_core.py": "48939c2ecc26e9c88000e60e552d98e1c749a0f9aac8a3d516dc74cb07633c81",
+    "phase4b_runtime.py": "033882adfec5109e342fe567c74582f03ada09ca0ce44627a9d48ed849f95363",
+    "test_phase4b.py": "603f91fd94655b8176c47229c411a3c6a9afb5a29eaab64c0304ac26a872f78f",
+    "phase4a_core.py": "ceff3f95e4fe71d1f20bf06bb4332ebf8981684993ad1e6aeda88729d16f8105",
+    "phase4a_replay.py": "ab54e38094bcf9de984ba1822db57ea86db4d82b00920b19383f905fd56d4e34",
+    "phase3f_core.py": "b532f21275df7c5a32d8f20e82ec27ad4c23115efe6430ba601cc32f93d6039d",
+    "phase3e_core.py": "305510715a4033e70f664562bdcdc40281dd936ba39c296380a8cdcc8b9a5c7e",
+    "phase3d_core.py": "3fb0014d58cd80196b441dec291735b8ae65aae80d406ead7b496d9b162aab4d",
+    "phase3c_core.py": "2e0a66d36281655ec64df94ca565f1a482db477ddbda2d75834a3e4c551ac2c7",
+    "baseline_core.py": "9ce3057b592a8c83fdc379210cdb65257e49c1e25ae2f7cebef34a28a9293686",
+    "run_baseline.py": "17f5ece524d353bb0e7e06362ff53e65730ef5e552a8e69cddbe7047e32b61d9",
+    "mps_runtime.py": "f559a0a782547b0e0807365888dc28c7dd612fd108538fe045917116177a4f62",
+    "dataset_v2.py": "76a825d9f46cf3c249877947e1bb36f9db4fbc238a6caf58cf82765ffa5a79b0",
+    "run_mps_smoke.py": "c5bfaa869556998663ec29e0db1862dd8a69d5123944e9fa492af65e956f73f6",
+    "run_phase3b.py": "0fcd0167c020faa0d424191cd7db95765ccb0e139015b942be1ac970115016f8",
+    "phase3b_core.py": "d5299f146aba1c3b9c305417e8627ba5f7743acc61d101dc7ce728fa68fa78be"
+  },
+  "cpu_checks_sha256": "738782bc339948aab321302abc202e232622a05169fb431ad868122e83a9d0e6",
+  "tests_run": 14
+}

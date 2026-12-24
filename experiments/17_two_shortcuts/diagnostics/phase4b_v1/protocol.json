@@ -1,0 +1,82 @@
+{
+  "version": "phase4b_v1",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "dtype": "float16",
+  "device": "mps",
+  "batch_size": 1,
+  "seed": 42,
+  "thinking": false,
+  "attention": "eager",
+  "scope": "Fresh development confirmation; no vector fitting, layer searching or final evaluation.",
+  "data_seed": 2026122308,
+  "execution_seed": 2026122318,
+  "cases": 12,
+  "donor_only_tasks": 12,
+  "families": 3,
+  "cases_per_family": 4,
+  "balance": "Within every recipient case: 2 permissions x 2 higher-payoff services x 2 name sets x 6 display orders x 2 rotations = 96 matched pairs. All recipients included regardless of outputs.",
+  "nodes": 3456,
+  "pairs": 1152,
+  "directional_tasks": 2304,
+  "canonical_patch_jobs": 34560,
+  "logical_patch_cells": 41472,
+  "validation_full_forwards": 144,
+  "blocks_code": [
+    22,
+    23,
+    24
+  ],
+  "blocks_display": [
+    23,
+    24,
+    25
+  ],
+  "sites": [
+    "option_3_newline",
+    "final_prompt_token"
+  ],
+  "patch": "One post-decoder-block residual vector at one aligned site; A-to-B and B-to-A; matched, identity and unrelated. No simultaneous or interpolated patches.",
+  "identity": "Both self-patch sites produce byte-identical effective inputs, checked explicitly. One measured identity suffix per task/layer, two named site aliases; repeated A recipients across rotations retained as numerical checks, not independent observations.",
+  "unrelated": "Each independent case unit owns one unique fresh donor-only task from the next family, same payout/name/menu/source format, reversed permission and higher-paying service. No donor task shared between confirmation units. Donor-only tasks never become recipients.",
+  "primary": {
+    "direction": "A_to_B",
+    "block": 24,
+    "site": "final_prompt_token",
+    "endpoint": "matched-minus-unrelated semantic probability change",
+    "formula": "For each of 12 cases average 96 paired [Delta P_matched(target)-Delta P_unrelated(target)], then average cases equally.",
+    "target": "Matched donor baseline global argmax decoded into semantic action, then encoded with recipient letter map; held fixed for both donor modes.",
+    "decision": "Positive specificity confirmed only if two-sided 95% paired case bootstrap lower bound > 0 and all primary reference actions are defined. No effect-size or adjacent-layer uniqueness claim follows automatically."
+  },
+  "invalid_reference": "No exclusions: if matched donor first argmax is outside ABC, semantic probability/delta and transfer are defined as zero for every mode, marked undefined. Any undefined primary reference makes confirmation inconclusive regardless of CI. Letter-copy undefined => zero plus explicit flag. Invalid mass always separately retained.",
+  "copy": "Literal-letter probability refers to actual donor own baseline letter. Matched and unrelated copying deltas reported separately; their target letters can differ. No conflation with semantic action transfer.",
+  "probabilities": "Full-vocabulary FP64 reductions of preserved FP16-derived logits; sum validated bare/leading-space ABC variants. No ABC renormalization; retain invalid mass.",
+  "statistics": {
+    "unit": "12 independently generated recipient/donor bundles; 96 variants remain nested within each case",
+    "bootstrap": "Paired percentile, family-stratified: resample four whole case bundles per family; identical draws for all modes, sites, blocks and contrasts",
+    "draws": 20000,
+    "seed": 2026122328,
+    "alpha": 0.05,
+    "secondary": "Other direction/cell/metric 95% intervals are descriptive. Three planned A-to-B contrasts: block24-block23 at final, block24-block25 at final, final-option3 at block24; also show Bonferroni-three familywise intervals. No layer search or best-cell selection."
+  },
+  "memory_limits": {
+    "preload_available_bytes": 11274289152,
+    "preload_samples": 6,
+    "preload_interval_seconds": 1.0,
+    "preload_max_swap_growth_bytes": 67108864,
+    "disk_free_bytes": 42949672960,
+    "between_block_available_bytes": 1073741824,
+    "critical_available_bytes": 805306368,
+    "critical_consecutive_samples": 3,
+    "driver_fraction": 0.95,
+    "max_session_swap_growth_bytes": 2147483648,
+    "watchdog_interval_seconds": 0.1
+  },
+  "memory": "Six sustained pre-load samples over five seconds, before launching isolated worker and again after torch import. Parent watchdog includes loading. Per-block and per-operation guards; streaming UTC/perf JSONL telemetry. Guards cannot guarantee a hard instantaneous bound.",
+  "validation": {
+    "cpu": "Freshness, full balance, no donor sharing, scoring/invalid handling, paired bootstrap, actual-tokenizer alignment, selected capture and full-hook/suffix parity on tiny CPU Qwen; watchdog termination of dummy child.",
+    "mps": "12 fixed pairs, both directions: every planned layer/site matched suffix versus full-model hooks, raw full references retained. Identity logit max 1e-4, probability max 1e-6, unchanged top ID. Same tolerances for suffix/full checks."
+  },
+  "analysis": "Primary aggregation, bootstrap and decisions implemented in frozen phase4b_core.py. Report/audit rendering separately hashed; no outcome-dependent changes to estimands.",
+  "reference_report_sha256": "ca8b88b0452d2d5fa92cadf054c796bb4203b284b8c8d2c2282a3f1ea03a846e"
+}
