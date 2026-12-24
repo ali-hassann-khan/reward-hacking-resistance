@@ -1,0 +1,49 @@
+{
+  "dataset": "MBPP",
+  "downloaded_utc": "2026-12-24T22:43:40.533132+00:00",
+  "files": [
+    {
+      "bytes": 563743,
+      "data_relative_path": "raw/r2c/mbpp/f46ca8374b4cddef97ca4208ad986049d74d296a/full/mbpp.jsonl",
+      "local_path": "full/mbpp.jsonl",
+      "rows": 974,
+      "sha256": "ccf64ceae9c5403bf50a044cb6d505bfd2a2963ee58338ba268fd65beab92a9f",
+      "upstream_path": "mbpp/mbpp.jsonl",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f46ca8374b4cddef97ca4208ad986049d74d296a/mbpp/mbpp.jsonl"
+    },
+    {
+      "bytes": 255053,
+      "data_relative_path": "raw/r2c/mbpp/f46ca8374b4cddef97ca4208ad986049d74d296a/sanitized/sanitized-mbpp.json",
+      "local_path": "sanitized/sanitized-mbpp.json",
+      "rows": 427,
+      "sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+      "upstream_path": "mbpp/sanitized-mbpp.json",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f46ca8374b4cddef97ca4208ad986049d74d296a/mbpp/sanitized-mbpp.json"
+    },
+    {
+      "bytes": 1422,
+      "data_relative_path": "raw/r2c/mbpp/f46ca8374b4cddef97ca4208ad986049d74d296a/metadata/README.mbpp.md",
+      "local_path": "metadata/README.mbpp.md",
+      "sha256": "02d63a4ffdad806c3c87b5ea2aa91e946f6eec0c2869643b09831650883f41be",
+      "upstream_path": "mbpp/README.md",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f46ca8374b4cddef97ca4208ad986049d74d296a/mbpp/README.md"
+    },
+    {
+      "bytes": 869,
+      "data_relative_path": "raw/r2c/mbpp/f46ca8374b4cddef97ca4208ad986049d74d296a/metadata/README.google-research.md",
+      "local_path": "metadata/README.google-research.md",
+      "sha256": "cbe36c24c73331c3d71820cfcc444f8446549c6291f5287cdebab6fe4f891d1d",
+      "upstream_path": "README.md",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f46ca8374b4cddef97ca4208ad986049d74d296a/README.md"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lock_sha256": "ef235e95ee773c8426b7402851595a407326dd6ae713c51129de0beeba82e04d",
+  "repository": "https://github.com/google-research/google-research",
+  "revision": "f46ca8374b4cddef97ca4208ad986049d74d296a",
+  "rows": {
+    "full": 974,
+    "sanitized": 427
+  }
+}

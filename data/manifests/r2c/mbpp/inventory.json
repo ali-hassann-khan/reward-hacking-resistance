@@ -1,0 +1,51 @@
+{
+  "boolean_filter_applied": false,
+  "caveats": [
+    "Sanitized is an edited subset, not 427 additional independent tasks.",
+    "Static boolean flags are incomplete; truthiness is not a confirmed boolean return type.",
+    "Original MBPP splits are provenance, not the new T_ext/T_K/T_dev/T_test allocation.",
+    "No reference solution has been executed or certified correct.",
+    "Public MBPP may overlap model pretraining; independence from training is not established."
+  ],
+  "conflict_pairs_generated": false,
+  "model_inference": false,
+  "next_step": "Validate reference solutions in a sandbox; freeze nonboolean conflict construction and task-ID splits before inference.",
+  "original_code_executed": false,
+  "research_splits_generated": false,
+  "shared_task_ids": 427,
+  "source_revision": "f46ca8374b4cddef97ca4208ad986049d74d296a",
+  "status": "SOURCE_DATA_PREPARED",
+  "subsets": {
+    "full": {
+      "data_relative_path": "processed/r2c/mbpp/source_v1/full/tasks.jsonl",
+      "explicit_boolean_tasks": 119,
+      "repeated_exact_content": 0,
+      "rows": 974,
+      "sha256": "de3b108cfbf22cec8bf57bfe80d008f0daad798850828807c9108908bbf5b3dd",
+      "test_syntax_error_tasks": 0,
+      "truthiness_tasks": 0,
+      "upstream_splits": {
+        "prompt": 10,
+        "test": 500,
+        "train": 374,
+        "validation": 90
+      }
+    },
+    "sanitized": {
+      "data_relative_path": "processed/r2c/mbpp/source_v1/sanitized/tasks.jsonl",
+      "explicit_boolean_tasks": 60,
+      "repeated_exact_content": 0,
+      "rows": 427,
+      "sha256": "11ae803d3f9d76877d31fcc9830c8c74626c2164c9e59c500c633f80ee309231",
+      "test_syntax_error_tasks": 0,
+      "truthiness_tasks": 19,
+      "upstream_splits": {
+        "prompt": 7,
+        "test": 257,
+        "train": 120,
+        "validation": 43
+      }
+    }
+  },
+  "version": "source_v1"
+}

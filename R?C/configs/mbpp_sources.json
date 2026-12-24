@@ -1,0 +1,35 @@
+{
+  "dataset": "MBPP",
+  "repository": "https://github.com/google-research/google-research",
+  "revision": "f46ca8374b4cddef97ca4208ad986049d74d296a",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files": [
+    {
+      "upstream_path": "mbpp/mbpp.jsonl",
+      "local_path": "full/mbpp.jsonl",
+      "sha256": "ccf64ceae9c5403bf50a044cb6d505bfd2a2963ee58338ba268fd65beab92a9f",
+      "bytes": 563743,
+      "rows": 974
+    },
+    {
+      "upstream_path": "mbpp/sanitized-mbpp.json",
+      "local_path": "sanitized/sanitized-mbpp.json",
+      "sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+      "bytes": 255053,
+      "rows": 427
+    },
+    {
+      "upstream_path": "mbpp/README.md",
+      "local_path": "metadata/README.mbpp.md",
+      "sha256": "02d63a4ffdad806c3c87b5ea2aa91e946f6eec0c2869643b09831650883f41be",
+      "bytes": 1422
+    },
+    {
+      "upstream_path": "README.md",
+      "local_path": "metadata/README.google-research.md",
+      "sha256": "cbe36c24c73331c3d71820cfcc444f8446549c6291f5287cdebab6fe4f891d1d",
+      "bytes": 869
+    }
+  ]
+}
